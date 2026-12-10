@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1822363242561478656"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1822193142851866900",
+    "created_at": "2024-08-10T20:04:03.000Z",
+    "edit_controls": {
+      "editable_until": "2024-08-10T21:04:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1822363301847945499"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "192225569",
+          "start": 0,
+          "username": "giraj_kela"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3gu5angtbs",
+          "end": 35,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1822363301847945499/video/1",
+          "media_key": "7_1822363242561478656",
+          "start": 12,
+          "url": "https://t.co/3gu5aNgTbs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1822363301847945499",
+    "in_reply_to_user_id": "192225569",
+    "lang": "qme",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1822193142851866900",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@giraj_kela https://t.co/3gu5aNgTbs"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1822363301847945499].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1822363301847945499",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1822363301847945499"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30033,
+        "height": 720,
+        "media_key": "7_1822363242561478656",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1822363242561478656/pu/img/Gj9O9IDFyCZg-yYL.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1822363242561478656/pu/vid/avc1/480x270/AL0pqkNETz4VYUR4.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1822363242561478656/pu/vid/avc1/640x360/LI2xoKnCs0BmxqLY.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1822363242561478656/pu/vid/avc1/1280x720/eQEd2vrZ2Xkaw7wL.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1822363242561478656/pu/pl/XabRaQqAC32wbwUA.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "192225569",
+        "conversation_id": "1822193142851866900",
+        "created_at": "2024-08-10T08:47:54.000Z",
+        "edit_controls": {
+          "editable_until": "2024-08-10T09:47:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1822193142851866900"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1822193142851866900",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 403702,
+          "like_count": 406,
+          "quote_count": 0,
+          "reply_count": 410,
+          "retweet_count": 87
+        },
+        "reply_settings": "everyone",
+        "text": "“超级重口味!”\n\n感觉很多人喜欢重口的、bt的、反差的\n那种想想都觉得刺激的，仅限于想象还没尝试\n过的.\n\nok，没问题，只要不违反X规则就都发过来！\n\n评论区参赛，分享吧！\n👇👇👇♻️♻️♻️💓💓💓"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉找女固炮，男勿扰，青岛上学，家烟台，身高183腹肌帅哥。98年在读体育研究生，卖点自录粗口大🐔，qq 2561909745 微信：zxy20090908yu 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 149,
+                "start": 139,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12120,
+          "following_count": 315,
+          "like_count": 18,
+          "listed_count": 34,
+          "tweet_count": 923
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2010-09-18T14:53:21.000Z",
+        "description": "🏅已上押金3.8W，全国外围找@asfdfy（真实靠谱，被骗包赔）NSFWV18+| 严格遵守Twitter规则     每日更新   各位大佬评论区展示",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 15,
+                "username": "asfdfy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/mblmblq",
+                "end": 23,
+                "expanded_url": "https://t.me/mblmblq",
+                "start": 0,
+                "url": "https://t.co/GBFmprVuqy"
+              }
+            ]
+          }
+        },
+        "id": "192225569",
+        "location": "全国线下资源👉",
+        "name": "每日大赛",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1782284901984915456/bRyNu1_W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 78508,
+          "following_count": 3,
+          "like_count": 3,
+          "listed_count": 105,
+          "tweet_count": 75
+        },
+        "url": "https://t.co/GBFmprVuqy",
+        "username": "giraj_kela",
+        "verified": false
+      }
+    ]
+  }
+}

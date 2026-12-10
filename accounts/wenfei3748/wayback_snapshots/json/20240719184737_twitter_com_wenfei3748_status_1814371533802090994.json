@@ -1,0 +1,156 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "828302957514997764",
+    "conversation_id": "1814371533802090994",
+    "created_at": "2024-07-19T18:47:37.000Z",
+    "edit_controls": {
+      "editable_until": "2024-07-19T19:47:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1814371533802090994"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1325285645070168064",
+          "start": 3,
+          "username": "Peterrr_97"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1814371533802090994",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3621
+    },
+    "referenced_tweets": [
+      {
+        "id": "1782913637382058372",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Peterrr_97: 【让女生一晚上高潮35次】Fingering高潮对技术要求很高，但只要严格按照视频里的去做，就跟公式一样，一定会高潮🫶 福利发放给盆友们～之后会出完整版教程🥺\n\n注意：不是每个女生都是“高潮体质”，不一定都能35次，但是8-10次一定可以😌 ht…"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1814371533802090994].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1814371533802090994",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1814371533802090994"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "13_1782913512366559232"
+          ]
+        },
+        "author_id": "1325285645070168064",
+        "conversation_id": "1782913637382058372",
+        "created_at": "2024-04-23T23:25:10.000Z",
+        "edit_controls": {
+          "editable_until": "2024-04-24T00:25:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1782913637382058372"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.twitter.com/efyr4GRdT8",
+              "end": 144,
+              "expanded_url": "https://twitter.com/Peterrr_97/status/1782913637382058372/video/1",
+              "media_key": "13_1782913512366559232",
+              "start": 121,
+              "url": "https://t.co/efyr4GRdT8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1782913637382058372",
+        "lang": "zh",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 7962,
+          "impression_count": 2743882,
+          "like_count": 26684,
+          "quote_count": 125,
+          "reply_count": 308,
+          "retweet_count": 3621
+        },
+        "reply_settings": "everyone",
+        "text": "【让女生一晚上高潮35次】Fingering高潮对技术要求很高，但只要严格按照视频里的去做，就跟公式一样，一定会高潮🫶 福利发放给盆友们～之后会出完整版教程🥺\n\n注意：不是每个女生都是“高潮体质”，不一定都能35次，但是8-10次一定可以😌 https://t.co/efyr4GRdT8"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "（接推广版）男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，卖点自录粗口大🐔，qq 2561909745 微信：zxy20090908yu   口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11040,
+          "following_count": 264,
+          "like_count": 15,
+          "listed_count": 29,
+          "tweet_count": 802
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2020-11-08T03:55:05.000Z",
+        "description": "🇺🇸加州｜Dom/S｜收小🐶｜ 指奸/做爱技术分享 ｜🚪购买指奸高潮秘籍私｜你将学会一晚上让女生高潮35次🥵｜学术性H推博主",
+        "id": "1325285645070168064",
+        "location": "San Francisco, CA",
+        "name": "加州Peterrr",
+        "pinned_tweet_id": "1782913637382058372",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1786160324867211265/WuhvTeZw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35177,
+          "following_count": 260,
+          "like_count": 1547,
+          "listed_count": 66,
+          "tweet_count": 329
+        },
+        "username": "Peterrr_97",
+        "verified": true
+      }
+    ]
+  }
+}

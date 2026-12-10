@@ -1,0 +1,189 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "828302957514997764",
+    "conversation_id": "1818207128781467941",
+    "created_at": "2024-07-31T05:00:31.000Z",
+    "edit_controls": {
+      "editable_until": "2024-07-31T06:00:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1818512039087948098"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1343920971430854656",
+          "start": 0,
+          "username": "Cisurm1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1818512039087948098",
+    "in_reply_to_user_id": "1343920971430854656",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1818207128781467941",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Cisurm1 不发也是怕社死吧，私聊当然可以看"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "828302957514997764",
+        "conversation_id": "1818207128781467941",
+        "created_at": "2024-07-31T05:00:31.000Z",
+        "edit_controls": {
+          "editable_until": "2024-07-31T06:00:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1818512039087948098"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1343920971430854656",
+              "start": 0,
+              "username": "Cisurm1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1818512039087948098",
+        "in_reply_to_user_id": "1343920971430854656",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1818207128781467941",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cisurm1 不发也是怕社死吧，私聊当然可以看"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1343920971430854656",
+        "conversation_id": "1818207128781467941",
+        "created_at": "2024-07-30T08:48:54.000Z",
+        "edit_controls": {
+          "editable_until": "2024-07-30T09:48:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1818207128781467941"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1818207128781467941",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 16265,
+          "like_count": 251,
+          "quote_count": 15,
+          "reply_count": 70,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "你切记啊 社交平台不发脸的男的都丑"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉（接推广版）男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。研三体育生哥哥下学期博一了，卖点自录粗口大🐔，qq 2561909745 微信：zxy20090908yu 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 149,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11624,
+          "following_count": 292,
+          "like_count": 16,
+          "listed_count": 33,
+          "tweet_count": 835
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2020-12-29T14:05:11.000Z",
+        "description": "这是我的小号 会说一些难听的话@njswdfj1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 15,
+                "username": "njswdfj1"
+              }
+            ]
+          }
+        },
+        "id": "1343920971430854656",
+        "name": "Cisurm",
+        "pinned_tweet_id": "1769934390002635105",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1811317996369186816/ME8VkubO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35536,
+          "following_count": 454,
+          "like_count": 2904,
+          "listed_count": 74,
+          "tweet_count": 10280
+        },
+        "username": "Cisurm1",
+        "verified": false
+      }
+    ]
+  }
+}

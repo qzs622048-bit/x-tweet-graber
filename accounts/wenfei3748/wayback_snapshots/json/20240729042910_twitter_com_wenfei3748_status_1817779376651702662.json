@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1783495175513452544"
+      ],
+      "media_source_tweet_id": [
+        "1783495233545851382"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1817779376651702662",
+    "created_at": "2024-07-29T04:29:10.000Z",
+    "edit_controls": {
+      "editable_until": "2024-07-29T05:29:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1817779376651702662"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1617231569646665729",
+          "start": 3,
+          "username": "NicoSchwartz1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/bIKuHhLlOl",
+          "end": 58,
+          "expanded_url": "https://twitter.com/NicoSchwartz1/status/1783495233545851382/video/1",
+          "media_key": "7_1783495175513452544",
+          "start": 35,
+          "url": "https://t.co/bIKuHhLlOl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1817779376651702662",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 304
+    },
+    "referenced_tweets": [
+      {
+        "id": "1783495233545851382",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NicoSchwartz1: 无人的空旷广场 搏动的炽热欲望 https://t.co/bIKuHhLlOl"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1817779376651702662].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1817779376651702662",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1817779376651702662"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 55067,
+        "height": 960,
+        "media_key": "7_1783495175513452544",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1783495175513452544/pu/img/MkCVgEWp6jNWRedU.jpg",
+        "public_metrics": {
+          "view_count": 22311
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1783495175513452544/pu/vid/avc1/320x564/-GoU3_Q6RmJwI039.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1783495175513452544/pu/vid/avc1/480x846/JQMLHf3Cj4c3Fuh3.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1783495175513452544/pu/vid/avc1/544x960/_LzBXCGE35_8WJAc.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1783495175513452544/pu/pl/X-UJvdUdatA4nZG0.m3u8?tag=12"
+          }
+        ],
+        "width": 544
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1783495175513452544"
+          ]
+        },
+        "author_id": "1617231569646665729",
+        "conversation_id": "1783495233545851382",
+        "created_at": "2024-04-25T13:56:14.000Z",
+        "edit_controls": {
+          "editable_until": "2024-04-25T14:56:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1783495233545851382"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.twitter.com/bIKuHhLlOl",
+              "end": 39,
+              "expanded_url": "https://twitter.com/NicoSchwartz1/status/1783495233545851382/video/1",
+              "media_key": "7_1783495175513452544",
+              "start": 16,
+              "url": "https://t.co/bIKuHhLlOl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1783495233545851382",
+        "lang": "zh",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 255,
+          "impression_count": 126402,
+          "like_count": 1912,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 304
+        },
+        "reply_settings": "everyone",
+        "text": "无人的空旷广场 搏动的炽热欲望 https://t.co/bIKuHhLlOl"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉（接推广版）男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。研三体育生哥哥下学期博一了，卖点自录粗口大🐔，qq 2561909745 微信：zxy20090908yu 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 149,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11348,
+          "following_count": 281,
+          "like_count": 16,
+          "listed_count": 33,
+          "tweet_count": 823
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2023-01-22T18:43:58.000Z",
+        "description": "真体育生 0.5m 野裸 暴露 身材展示 调教\n  传武教练 武术指导 武术特长生 \n互推只推原创/推止于推 露脸完整版可进群 有门槛",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/akadazhuang",
+                "end": 23,
+                "expanded_url": "http://t.me/akadazhuang",
+                "start": 0,
+                "url": "https://t.co/1LjIr09mm6"
+              }
+            ]
+          }
+        },
+        "id": "1617231569646665729",
+        "location": "福建",
+        "name": "健身大壮",
+        "pinned_tweet_id": "1783495233545851382",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1815773746499887104/iliM6WyN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 66326,
+          "following_count": 1447,
+          "like_count": 3777,
+          "listed_count": 286,
+          "tweet_count": 473
+        },
+        "url": "https://t.co/1LjIr09mm6",
+        "username": "NicoSchwartz1",
+        "verified": false
+      }
+    ]
+  }
+}

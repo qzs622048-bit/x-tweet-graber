@@ -1,9 +1,9 @@
-## @1_048596_SG 的推文存档
+## @x-tweet-graber 的推文存档
 
-本仓库为 [@1_048596_SG](https://twitter.com/1_048596_SG) 的 Twitter/X 推文存档，
+本仓库为 [@x-tweet-graber](https://twitter.com/x-tweet-graber) 的 Twitter/X 推文存档，
 通过 [Wayback Machine](https://web.archive.org) 抓取，使用 GitHub Pages 自动部署。
 
-🔗 在线阅读：**https://SupernovaLLan.github.io/1_048596_SG/**
+🔗 在线阅读：**https://qzs622048-bit.github.io/x-tweet-graber/**
 
 ---
 

@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1825757766151188483"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1825575953000706428",
+    "created_at": "2024-08-20T04:57:30.000Z",
+    "edit_controls": {
+      "editable_until": "2024-08-20T05:57:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1825759040645087366"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1815795405348655104",
+          "start": 0,
+          "username": "b71777mytt78797"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dewldq679x",
+          "end": 40,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1825759040645087366/video/1",
+          "media_key": "7_1825757766151188483",
+          "start": 17,
+          "url": "https://t.co/DewLDQ679x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1825759040645087366",
+    "in_reply_to_user_id": "1815795405348655104",
+    "lang": "qme",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1825575953000706428",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@b71777mytt78797 https://t.co/DewLDQ679x"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1825759040645087366].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1825759040645087366",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1825759040645087366"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 93705,
+        "height": 720,
+        "media_key": "7_1825757766151188483",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1825757766151188483/pu/img/YMMZKl_ukFReP3VR.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1825757766151188483/pu/vid/avc1/480x270/60ZRx9jxZMmlF04R.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1825757766151188483/pu/vid/avc1/640x360/NXWtw-RFhEDvABAu.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1825757766151188483/pu/vid/avc1/1280x720/3fC2HE5hTYxFdrN6.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1825757766151188483/pu/pl/IGY4jWS1GZbTDh8b.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1815795405348655104",
+        "conversation_id": "1825575953000706428",
+        "created_at": "2024-08-19T16:49:59.000Z",
+        "edit_controls": {
+          "editable_until": "2024-08-19T17:49:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1825575953000706428"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1825575953000706428",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12483,
+          "like_count": 125,
+          "quote_count": 0,
+          "reply_count": 74,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "真的有每天晨勃的男人吗？"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉找女固炮，男勿扰，青岛上学，家烟台，身高183腹肌帅哥。98年在读体育研究生，卖点自录粗口大🐔，qq  3934205562 微信：wenfei3748 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 137,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12465,
+          "following_count": 319,
+          "like_count": 18,
+          "listed_count": 36,
+          "tweet_count": 1007
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2024-07-23T17:05:36.000Z",
+        "description": "单身妈妈 有性瘾 爱流水水 经常深夜自卫  寂寞的 #少妇 #同城线下  给妈妈点个小关注好么！ #无门槛  #无押金  #无任何费用",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 29,
+                "start": 26,
+                "tag": "少妇"
+              },
+              {
+                "end": 35,
+                "start": 30,
+                "tag": "同城线下"
+              },
+              {
+                "end": 53,
+                "start": 49,
+                "tag": "无门槛"
+              },
+              {
+                "end": 59,
+                "start": 55,
+                "tag": "无押金"
+              },
+              {
+                "end": 67,
+                "start": 61,
+                "tag": "无任何费用"
+              }
+            ]
+          }
+        },
+        "id": "1815795405348655104",
+        "location": "距离你3.8公里",
+        "name": "小姨",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1825562924393345025/LZIUkkHH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94,
+          "following_count": 0,
+          "like_count": 2,
+          "listed_count": 0,
+          "tweet_count": 1
+        },
+        "username": "b71777mytt78797",
+        "verified": false
+      }
+    ]
+  }
+}

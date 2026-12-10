@@ -1,0 +1,207 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1837544170673917953"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1837074536405291111",
+    "created_at": "2024-09-21T17:27:51.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-21T18:27:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1837544282716361113"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1594894138331496451",
+          "start": 0,
+          "username": "sngshngchun"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ejyccfmxas",
+          "end": 40,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1837544282716361113/video/1",
+          "media_key": "7_1837544170673917953",
+          "start": 17,
+          "url": "https://t.co/EJycCfMXAS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1837544282716361113",
+    "in_reply_to_user_id": "1594894138331496451",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1837074536405291111",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sngshngchun 让我来 https://t.co/EJycCfMXAS"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1837544282716361113].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1837544282716361113",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1837544282716361113"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 45001,
+        "height": 720,
+        "media_key": "7_1837544170673917953",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1837544170673917953/pu/img/AU3HQ0r3mkPNKNsL.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1837544170673917953/pu/vid/avc1/480x270/R28h12TzuAePMFi-.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1837544170673917953/pu/vid/avc1/640x360/VsxHrxJiYvA4NVvj.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1837544170673917953/pu/vid/avc1/1280x720/c9aTP7_zL-mshrQ3.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1837544170673917953/pu/pl/f3T09uVY5h3PqZd6.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1837074529824464896"
+          ]
+        },
+        "author_id": "1594894138331496451",
+        "conversation_id": "1837074536405291111",
+        "created_at": "2024-09-20T10:21:15.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-20T11:21:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1837074536405291111"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fy0yju8u8t",
+              "end": 37,
+              "expanded_url": "https://twitter.com/sngshngchun/status/1837074536405291111/photo/1",
+              "media_key": "3_1837074529824464896",
+              "start": 14,
+              "url": "https://t.co/FY0yju8U8T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1837074536405291111",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 56,
+          "impression_count": 106441,
+          "like_count": 1268,
+          "quote_count": 0,
+          "reply_count": 78,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "没打码的就只能给女孩子看了 https://t.co/FY0yju8U8T"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，看大屌➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（0535青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13482,
+          "following_count": 392,
+          "like_count": 19,
+          "listed_count": 42,
+          "tweet_count": 1368
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2022-11-22T03:23:06.000Z",
+        "description": "ENFP快乐傻狗/不要为打翻的牛奶哭泣/语言总是带来错觉与冲突 我觉得/看不惯我就屏蔽/没门槛不加v不闲聊/不能评论的是推广自辨",
+        "id": "1594894138331496451",
+        "location": "白日夢.日系男的怀里",
+        "name": "松上川",
+        "pinned_tweet_id": "1834197050034192465",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1830303252916690946/_Rj7XbTi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26516,
+          "following_count": 101,
+          "like_count": 18229,
+          "listed_count": 73,
+          "tweet_count": 7812
+        },
+        "username": "sngshngchun",
+        "verified": false
+      }
+    ]
+  }
+}

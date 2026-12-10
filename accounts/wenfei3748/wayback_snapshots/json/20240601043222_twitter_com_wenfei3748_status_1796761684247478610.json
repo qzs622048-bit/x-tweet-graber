@@ -1,0 +1,201 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1796761573975048192"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1796186330587668673",
+    "created_at": "2024-06-01T04:32:22.000Z",
+    "edit_controls": {
+      "editable_until": "2024-06-01T05:32:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1796761684247478610"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1598795462",
+          "start": 0,
+          "username": "jisol1977"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/4elCYj3F7O",
+          "end": 34,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1796761684247478610/video/1",
+          "media_key": "7_1796761573975048192",
+          "start": 11,
+          "url": "https://t.co/4elCYj3F7O"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1796761684247478610",
+    "in_reply_to_user_id": "1598795462",
+    "lang": "qme",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1796186330587668673",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jisol1977 https://t.co/4elCYj3F7O"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1796761684247478610].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1796761684247478610",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1796761684247478610"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 62845,
+        "height": 1280,
+        "media_key": "7_1796761573975048192",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1796761573975048192/pu/img/zcBnJcM7ONoM6w-a.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796761573975048192/pu/vid/avc1/320x568/1GtOuC-0M6tvfNu-.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796761573975048192/pu/vid/avc1/480x852/7ELRNIrpTfS6SKDW.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796761573975048192/pu/vid/avc1/720x1280/SQqVThZkkVAw2l0Z.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1796761573975048192/pu/pl/su2xAo1LqXlIK-lu.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1598795462",
+        "conversation_id": "1796186330587668673",
+        "created_at": "2024-05-30T14:26:07.000Z",
+        "edit_controls": {
+          "editable_until": "2024-05-30T15:26:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1796186330587668673"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1796186330587668673",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 56905,
+          "like_count": 566,
+          "quote_count": 0,
+          "reply_count": 461,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "加v免费瑟瑟！！    加v免费瑟瑟！！\n无门槛加 无门槛加 无门槛加\n点赞➕评论我看到就马上加"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "找女固炮，不操男，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，今年硕士毕业，兼职卖点自录粗口大🐔，qq 2561909745微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，只找固，喜欢无经验的女生，也接语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 154,
+                "start": 144,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8164,
+          "following_count": 162,
+          "like_count": 12,
+          "listed_count": 19,
+          "tweet_count": 506
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2013-07-16T16:34:07.000Z",
+        "description": "高冷的外表内心其实喜欢调教你，喜欢被强迫，喜欢一切刺激的东西，把世上所有男人搞虚，随便约 #无门槛",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 49,
+                "start": 45,
+                "tag": "无门槛"
+              }
+            ]
+          }
+        },
+        "id": "1598795462",
+        "location": "12.79km",
+        "name": "蒋婉婉",
+        "pinned_tweet_id": "1796565606063603848",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1791197381700284416/y_x7R-0q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3580,
+          "following_count": 28,
+          "like_count": 13,
+          "listed_count": 0,
+          "tweet_count": 37
+        },
+        "username": "jisol1977",
+        "verified": false
+      }
+    ]
+  }
+}

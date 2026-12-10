@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1837543360598515712"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1837499525054734736",
+    "created_at": "2024-09-21T17:24:33.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-21T18:24:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1837543450935546176"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1692492982187114497",
+          "start": 0,
+          "username": "JLSQ_kuxs"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cmig6jpovb",
+          "end": 44,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1837543450935546176/video/1",
+          "media_key": "7_1837543360598515712",
+          "start": 21,
+          "url": "https://t.co/cMig6jPOvB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1837543450935546176",
+    "in_reply_to_user_id": "1692492982187114497",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1837499525054734736",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JLSQ_kuxs 我的鸡吧可以参战吗 https://t.co/cMig6jPOvB"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1837543450935546176].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1837543450935546176",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1837543450935546176"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 140000,
+        "height": 544,
+        "media_key": "7_1837543360598515712",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1837543360598515712/pu/img/Kkw1OZ3fqVNKG19V.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1837543360598515712/pu/vid/avc1/476x270/EF2Mj14PiGATktrh.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1837543360598515712/pu/vid/avc1/634x360/R33zFHCUdA_OVO6k.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1837543360598515712/pu/vid/avc1/960x544/lAWTpydIGjDuFArI.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1837543360598515712/pu/pl/ZS7eNV78PXMSiPw4.m3u8?tag=12"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1837441478416846848",
+            "3_1837442037685407746",
+            "3_1837442037693796352",
+            "3_1837442094237208576"
+          ]
+        },
+        "author_id": "1692492982187114497",
+        "conversation_id": "1837499525054734736",
+        "created_at": "2024-09-21T14:30:00.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-21T15:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1837499525054734736"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ewrxo7oi0j",
+              "end": 170,
+              "expanded_url": "https://twitter.com/JLSQ_kuxs/status/1837499525054734736/video/1",
+              "media_key": "7_1837441478416846848",
+              "start": 147,
+              "url": "https://t.co/EwRxo7OI0j"
+            },
+            {
+              "display_url": "pic.x.com/ewrxo7oi0j",
+              "end": 170,
+              "expanded_url": "https://twitter.com/JLSQ_kuxs/status/1837499525054734736/video/1",
+              "media_key": "3_1837442037685407746",
+              "start": 147,
+              "url": "https://t.co/EwRxo7OI0j"
+            },
+            {
+              "display_url": "pic.x.com/ewrxo7oi0j",
+              "end": 170,
+              "expanded_url": "https://twitter.com/JLSQ_kuxs/status/1837499525054734736/video/1",
+              "media_key": "3_1837442037693796352",
+              "start": 147,
+              "url": "https://t.co/EwRxo7OI0j"
+            },
+            {
+              "display_url": "pic.x.com/ewrxo7oi0j",
+              "end": 170,
+              "expanded_url": "https://twitter.com/JLSQ_kuxs/status/1837499525054734736/video/1",
+              "media_key": "3_1837442094237208576",
+              "start": 147,
+              "url": "https://t.co/EwRxo7OI0j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1837499525054734736",
+        "lang": "zh",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 985,
+          "impression_count": 203599,
+          "like_count": 2691,
+          "quote_count": 0,
+          "reply_count": 187,
+          "retweet_count": 759
+        },
+        "reply_settings": "everyone",
+        "text": "呜呼~都知道用花活玩弄小妈了🫣还特意带着精油来,让小妈涂满全身自慰给他看😆臭不要脸的还趁我口的时候,抓着我的头就摁下去,强制深喉😭差点就被玩窒息了,娇躯一顿乱颤...呜呜~😣不得不说被长鸡鸡抓着双手后入,真会把小妈子宫顶坏掉的，太深了受不了🫣\n\n话说这种高空拍摄视角喜欢吗~快在评论区告诉我！ https://t.co/EwRxo7OI0j"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，看大屌➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（0535青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13481,
+          "following_count": 392,
+          "like_count": 19,
+          "listed_count": 42,
+          "tweet_count": 1364
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2023-08-18T11:05:58.000Z",
+        "description": "🧚‍♀️98年小仙女 💦储水量99.999% · 是个超级喷水娃：“你 能 掐 我 脖 子 吗”  ᴄᴀɴ ʏᴏᴜ ᴘɪɴᴄʜ ᴍʏ ɴᴇᴄᴋ  ·   🟣 喜欢梦幻且有快感的生活 · 如梦似幻才是人生🍷评论区报坐标年龄身高有机会抽到线下约啪 ~",
+        "id": "1692492982187114497",
+        "location": "距离：11.5km",
+        "name": "你的小妈",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1807098203667632128/E85kqGzZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 736476,
+          "following_count": 1,
+          "like_count": 110,
+          "listed_count": 1252,
+          "tweet_count": 9436
+        },
+        "username": "JLSQ_kuxs",
+        "verified": true
+      }
+    ]
+  }
+}

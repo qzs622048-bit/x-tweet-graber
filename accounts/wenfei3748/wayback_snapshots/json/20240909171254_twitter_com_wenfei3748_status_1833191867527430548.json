@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1833191834182684676"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1832423245892784536",
+    "created_at": "2024-09-09T17:12:54.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-09T18:12:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1833191867527430548"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1534571629061492736",
+          "start": 0,
+          "username": "secondaryceci"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fvqss7xs4z",
+          "end": 45,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1833191867527430548/video/1",
+          "media_key": "7_1833191834182684676",
+          "start": 22,
+          "url": "https://t.co/fvqSs7Xs4z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1833191867527430548",
+    "in_reply_to_user_id": "1534571629061492736",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1832423245892784536",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@secondaryceci 我的怎么样呀 https://t.co/fvqSs7Xs4z"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1833191867527430548].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1833191867527430548",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1833191867527430548"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10233,
+        "height": 1280,
+        "media_key": "7_1833191834182684676",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1833191834182684676/pu/img/J0fW3ykYQL9vMzk6.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1833191834182684676/pu/vid/avc1/320x568/NxCRwkyCdX-N8rSC.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1833191834182684676/pu/vid/avc1/480x852/cBZ4FKoEXIQjpZs5.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1833191834182684676/pu/vid/avc1/720x1280/9YvYDgDNoAutdNo9.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1833191834182684676/pu/pl/DR7HgYCLKMhqbwL5.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1534571629061492736",
+        "conversation_id": "1832423245892784536",
+        "created_at": "2024-09-07T14:18:41.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-07T15:18:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1832423245892784536"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1832423245892784536",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 114395,
+          "like_count": 161,
+          "quote_count": 0,
+          "reply_count": 33,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "今天看到了很大的鸟，很长的龟头，真的长见识了❗️我以为我不会再被点燃情绪，谁知道还是很难忘很激动。"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉找女固炮，男勿扰，青岛上学，家烟台，身高183腹肌帅哥。98年在读体育研究生，卖点自录粗口大🐔，qq 2561909745微信：wenfei3748 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 145,
+                "start": 135,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13004,
+          "following_count": 351,
+          "like_count": 18,
+          "listed_count": 37,
+          "tweet_count": 1103
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2022-06-08T16:22:56.000Z",
+        "description": "有咨询需求请留言，不免费唠嗑。 #咨询 #疗愈 #法律 #职场 #开放式关系 #NTR #币圈 #投资",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 19,
+                "start": 16,
+                "tag": "咨询"
+              },
+              {
+                "end": 23,
+                "start": 20,
+                "tag": "疗愈"
+              },
+              {
+                "end": 27,
+                "start": 24,
+                "tag": "法律"
+              },
+              {
+                "end": 31,
+                "start": 28,
+                "tag": "职场"
+              },
+              {
+                "end": 38,
+                "start": 32,
+                "tag": "开放式关系"
+              },
+              {
+                "end": 43,
+                "start": 39,
+                "tag": "NTR"
+              },
+              {
+                "end": 47,
+                "start": 44,
+                "tag": "币圈"
+              },
+              {
+                "end": 51,
+                "start": 48,
+                "tag": "投资"
+              }
+            ]
+          }
+        },
+        "id": "1534571629061492736",
+        "location": "Hong Kong",
+        "name": "CiiiCiii",
+        "pinned_tweet_id": "1832423245892784536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1734974904548921344/mEU0xvyt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33049,
+          "following_count": 9,
+          "like_count": 130,
+          "listed_count": 60,
+          "tweet_count": 767
+        },
+        "username": "secondaryceci",
+        "verified": false
+      }
+    ]
+  }
+}

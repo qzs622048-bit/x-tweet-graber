@@ -1,0 +1,232 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1805821810795331588"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1805528051947815142",
+    "created_at": "2024-06-26T04:34:49.000Z",
+    "edit_controls": {
+      "editable_until": "2024-06-26T05:34:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1805821996678496368"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1069795989341360129",
+          "start": 0,
+          "username": "meiridasai666"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/WnBCUq1aUR",
+          "end": 38,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1805821996678496368/video/1",
+          "media_key": "7_1805821810795331588",
+          "start": 15,
+          "url": "https://t.co/WnBCUq1aUR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1805821996678496368",
+    "in_reply_to_user_id": "1069795989341360129",
+    "lang": "qme",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1805528051947815142",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@meiridasai666 https://t.co/WnBCUq1aUR"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1805821996678496368].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1805821996678496368",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1805821996678496368"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 107238,
+        "height": 1280,
+        "media_key": "7_1805821810795331588",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1805821810795331588/pu/img/s4VXcB-M0qoTpmT9.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1805821810795331588/pu/vid/avc1/320x568/LoqKyqK81NWzXuSc.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1805821810795331588/pu/vid/avc1/480x852/skqCW7qGrJIXYd_l.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1805821810795331588/pu/vid/avc1/720x1280/hgdns_LEMgTtoMC7.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1805821810795331588/pu/pl/27FGYeWtkOyYZoDj.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1069795989341360129",
+        "conversation_id": "1805528051947815142",
+        "created_at": "2024-06-25T09:06:47.000Z",
+        "edit_controls": {
+          "editable_until": "2024-06-25T10:06:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1805528051947815142"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1805528051947815142",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 74,
+          "impression_count": 797934,
+          "like_count": 323,
+          "quote_count": 1,
+          "reply_count": 591,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "听说留学生玩的都很花，啥都不说了，想看看留学生的生活。"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "（接推广版）男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，卖点自录粗口大🐔，qq 2561909745 微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 146,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10382,
+          "following_count": 234,
+          "like_count": 13,
+          "listed_count": 30,
+          "tweet_count": 711
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2018-12-04T03:30:14.000Z",
+        "description": "🥇外围靠谱不翻车质量最高➡️@yunle999｜💯高端极品外围约会认准👉@HN_JSS｜高质量C圈线下🥇 @CHcos88｜阿斗高端外围全球私人💯@Adouwaiwei｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "yunle999"
+              },
+              {
+                "end": 43,
+                "start": 36,
+                "username": "HN_JSS"
+              },
+              {
+                "end": 61,
+                "start": 53,
+                "username": "CHcos88"
+              },
+              {
+                "end": 84,
+                "start": 73,
+                "username": "Adouwaiwei"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/meiridasai6",
+                "end": 23,
+                "expanded_url": "https://t.me/meiridasai6",
+                "start": 0,
+                "url": "https://t.co/POVyAiAYQR"
+              }
+            ]
+          }
+        },
+        "id": "1069795989341360129",
+        "name": "每日大赛",
+        "pinned_tweet_id": "1805528051947815142",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1610302061010386944/CVpJw80y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 965693,
+          "following_count": 10,
+          "like_count": 68,
+          "listed_count": 1682,
+          "tweet_count": 564
+        },
+        "url": "https://t.co/POVyAiAYQR",
+        "username": "meiridasai666",
+        "verified": true,
+        "withheld": {
+          "country_codes": [
+            "ID"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "828302957514997764",
+    "conversation_id": "1817600936325587294",
+    "created_at": "2024-07-28T16:40:07.000Z",
+    "edit_controls": {
+      "editable_until": "2024-07-28T17:40:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1817600936325587294"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "3170323308",
+          "start": 3,
+          "username": "shiqinghuana"
+        },
+        {
+          "end": 119,
+          "id": "1526018966707179520",
+          "start": 107,
+          "username": "RLWJ_kuking"
+        },
+        {
+          "end": 130,
+          "id": "1651581863851610112",
+          "start": 120,
+          "username": "JWCJ_kuxs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1817600936325587294",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 833
+    },
+    "referenced_tweets": [
+      {
+        "id": "1817514084935623002",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shiqinghuana: 🍁精品AV系列🍁\n\n平日里担任家教老师的端庄眼镜妈妈背地里实则是M属性的性奴母狗，被学生各种玩弄深喉暴肏内射还以为自己不知道当你把证据摆在她面前时你会怎么拿捏妈妈呢？\n投稿💌：\n@RLWJ_kuking\n@JWCJ_kuxs https://…"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1817600936325587294].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1817600936325587294",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1817600936325587294"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_1817432138096295936"
+          ]
+        },
+        "author_id": "3170323308",
+        "conversation_id": "1817514084935623002",
+        "created_at": "2024-07-28T10:55:00.000Z",
+        "edit_controls": {
+          "editable_until": "2024-07-28T11:55:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1817514084935623002"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 101,
+              "id": "1526018966707179520",
+              "start": 89,
+              "username": "RLWJ_kuking"
+            },
+            {
+              "end": 112,
+              "id": "1651581863851610112",
+              "start": 102,
+              "username": "JWCJ_kuxs"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.twitter.com/MNKs3sJSF6",
+              "end": 136,
+              "expanded_url": "https://twitter.com/shiqinghuana/status/1817514084935623002/video/1",
+              "media_key": "13_1817432138096295936",
+              "start": 113,
+              "url": "https://t.co/MNKs3sJSF6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1817514084935623002",
+        "lang": "zh",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1718,
+          "impression_count": 137766,
+          "like_count": 3333,
+          "quote_count": 5,
+          "reply_count": 6,
+          "retweet_count": 833
+        },
+        "reply_settings": "everyone",
+        "text": "🍁精品AV系列🍁\n\n平日里担任家教老师的端庄眼镜妈妈背地里实则是M属性的性奴母狗，被学生各种玩弄深喉暴肏内射还以为自己不知道当你把证据摆在她面前时你会怎么拿捏妈妈呢？\n投稿💌：\n@RLWJ_kuking\n@JWCJ_kuxs https://t.co/MNKs3sJSF6"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉（接推广版）男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。研三体育生哥哥下学期博一了，卖点自录粗口大🐔，qq 2561909745 微信：zxy20090908yu 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 149,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11329,
+          "following_count": 280,
+          "like_count": 16,
+          "listed_count": 33,
+          "tweet_count": 821
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2015-04-24T07:46:01.000Z",
+        "description": "NSFW18+🔞 | 请遵守twitter平台规则 | 分享美好 精彩不断 | 如有冒犯联系删除 不开评论皆为推广 推广自辩！！！同城约啪来这里👉",
+        "id": "3170323308",
+        "location": "不开评论皆为推广    推广自辩！推广自辩！！！",
+        "name": "糜废",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1670018905082056704/EPi-NLtJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 780259,
+          "following_count": 102,
+          "like_count": 3943,
+          "listed_count": 3255,
+          "tweet_count": 8391
+        },
+        "username": "shiqinghuana",
+        "verified": true
+      },
+      {
+        "created_at": "2022-05-16T01:57:41.000Z",
+        "description": "Cos圈和Ww质量最高@XiaolanCosX8｜高质量Cos外围线下找@QiYudiyiWw｜老字号经纪人主京沪深@dubble_48｜红娘💯极品外围约会找@HN_w_w｜橙子🍊主营北上广深杭@czjxww｜Cos圈和Ww真人真照@niuniucosww11",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "XiaolanCosX8"
+              },
+              {
+                "end": 47,
+                "start": 36,
+                "username": "QiYudiyiWw"
+              },
+              {
+                "end": 68,
+                "start": 58,
+                "username": "dubble_48"
+              },
+              {
+                "end": 86,
+                "start": 79,
+                "username": "HN_w_w"
+              },
+              {
+                "end": 104,
+                "start": 97,
+                "username": "czjxww"
+              },
+              {
+                "end": 130,
+                "start": 116,
+                "username": "niuniucosww11"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/riliwanji777",
+                "end": 23,
+                "expanded_url": "https://t.me/riliwanji777",
+                "start": 0,
+                "url": "https://t.co/rM3cLD8Ab5"
+              }
+            ]
+          }
+        },
+        "id": "1526018966707179520",
+        "location": "👇🏻日理万姬100%原创福利姬社区 - 💜",
+        "name": "日理万姬💕",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1629420639093391361/xzUvlZ-i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1455454,
+          "following_count": 672,
+          "like_count": 5655,
+          "listed_count": 1827,
+          "tweet_count": 45261
+        },
+        "url": "https://t.co/rM3cLD8Ab5",
+        "username": "RLWJ_kuking",
+        "verified": true
+      },
+      {
+        "created_at": "2023-04-27T13:40:32.000Z",
+        "description": "Cos圈和WW质量最高@XiaolanCosX8｜高质量Cos外围线下找@QiYudiyiWw｜老字号经纪人主京沪深@dubble_48｜红娘💯极品外围约会找@HN_w_w｜橙子🍊主营北上广深杭@czjxww｜Cos圈和Ww真人真照@niuniucosww11",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "XiaolanCosX8"
+              },
+              {
+                "end": 47,
+                "start": 36,
+                "username": "QiYudiyiWw"
+              },
+              {
+                "end": 68,
+                "start": 58,
+                "username": "dubble_48"
+              },
+              {
+                "end": 86,
+                "start": 79,
+                "username": "HN_w_w"
+              },
+              {
+                "end": 104,
+                "start": 97,
+                "username": "czjxww"
+              },
+              {
+                "end": 130,
+                "start": 116,
+                "username": "niuniucosww11"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/riliwanji777",
+                "end": 23,
+                "expanded_url": "https://t.me/riliwanji777",
+                "start": 0,
+                "url": "https://t.co/WrOX5scUOu"
+              }
+            ]
+          }
+        },
+        "id": "1651581863851610112",
+        "location": "👇🏻金屋藏娇100%原创福利姬社区 - 💜",
+        "name": "金屋藏娇💕",
+        "pinned_tweet_id": "1738838758471135428",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1730623427126661120/5mcfmchi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1156816,
+          "following_count": 13,
+          "like_count": 141,
+          "listed_count": 1237,
+          "tweet_count": 13333
+        },
+        "url": "https://t.co/WrOX5scUOu",
+        "username": "JWCJ_kuxs",
+        "verified": true
+      }
+    ]
+  }
+}

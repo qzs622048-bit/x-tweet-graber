@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1762343019808751616"
+      ],
+      "media_source_tweet_id": [
+        "1762343404204154910"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1836252194624147894",
+    "created_at": "2024-09-18T03:53:33.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-18T04:53:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1836252194624147894"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1725776699244109824",
+          "start": 3,
+          "username": "TheSigmaMan_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vs9kgiloy7",
+          "end": 64,
+          "expanded_url": "https://twitter.com/muscleguru_/status/1762343404204154910/video/1",
+          "media_key": "7_1762343019808751616",
+          "start": 41,
+          "url": "https://t.co/Vs9KgiloY7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1836252194624147894",
+    "lang": "en",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 215
+    },
+    "referenced_tweets": [
+      {
+        "id": "1762343404204154910",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TheSigmaMan_: Legs Exercises 🦵🏋️‍♀️🔥 https://t.co/Vs9KgiloY7"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 16346,
+        "height": 1280,
+        "media_key": "7_1762343019808751616",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1762343019808751616/pu/img/1V0Y-sDWL2vBwgYp.jpg",
+        "public_metrics": {
+          "view_count": 18019
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1762343019808751616/pu/vid/avc1/320x568/d-mCyFzzHpmmgAl-.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1762343019808751616/pu/vid/avc1/480x852/cRq9VlG8IFOosil-.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1762343019808751616/pu/vid/avc1/720x1280/xguwPqlZdVUtJnB0.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1762343019808751616/pu/pl/KqSZkd0eRnRJ1dJI.m3u8?tag=12&v=911"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1762343019808751616"
+          ],
+          "media_source_tweet_id": [
+            "1762343404204154910"
+          ]
+        },
+        "author_id": "828302957514997764",
+        "conversation_id": "1836252194624147894",
+        "created_at": "2024-09-18T03:53:33.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-18T04:53:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1836252194624147894"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1725776699244109824",
+              "start": 3,
+              "username": "TheSigmaMan_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vs9kgiloy7",
+              "end": 64,
+              "expanded_url": "https://twitter.com/muscleguru_/status/1762343404204154910/video/1",
+              "media_key": "7_1762343019808751616",
+              "start": 41,
+              "url": "https://t.co/Vs9KgiloY7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1836252194624147894",
+        "lang": "en",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 215
+        },
+        "referenced_tweets": [
+          {
+            "id": "1762343404204154910",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TheSigmaMan_: Legs Exercises 🦵🏋️‍♀️🔥 https://t.co/Vs9KgiloY7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1762343019808751616"
+          ]
+        },
+        "author_id": "1725776699244109824",
+        "conversation_id": "1762343404204154910",
+        "created_at": "2024-02-27T05:06:24.000Z",
+        "edit_controls": {
+          "editable_until": "2024-02-27T06:06:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1762343404204154910"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vs9kgiloy7",
+              "end": 46,
+              "expanded_url": "https://twitter.com/muscleguru_/status/1762343404204154910/video/1",
+              "media_key": "7_1762343019808751616",
+              "start": 23,
+              "url": "https://t.co/Vs9KgiloY7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1762343404204154910",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 506,
+          "impression_count": 74712,
+          "like_count": 870,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 215
+        },
+        "reply_settings": "everyone",
+        "text": "Legs Exercises 🦵🏋️‍♀️🔥 https://t.co/Vs9KgiloY7"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，聊骚➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 146,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13284,
+          "following_count": 380,
+          "like_count": 19,
+          "listed_count": 41,
+          "tweet_count": 1252
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2023-11-18T07:23:49.000Z",
+        "description": "I help lost men transform into motivated, disciplined powerhouses, reaching their goals 10x faster.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/thehelpmate",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/thehelpmate",
+                "start": 0,
+                "url": "https://t.co/qytgoRxi7K"
+              }
+            ]
+          }
+        },
+        "id": "1725776699244109824",
+        "location": "Conquer👉",
+        "name": "The Sigma Man",
+        "pinned_tweet_id": "1745315742600331290",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1811967049511366656/gHgAUB1i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12007,
+          "following_count": 13,
+          "like_count": 3109,
+          "listed_count": 106,
+          "tweet_count": 2765
+        },
+        "url": "https://t.co/qytgoRxi7K",
+        "username": "TheSigmaMan_",
+        "verified": false
+      }
+    ]
+  }
+}

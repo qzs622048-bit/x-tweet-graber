@@ -1,0 +1,218 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1796424010101862400"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1796390468965822465",
+    "created_at": "2024-05-31T06:10:40.000Z",
+    "edit_controls": {
+      "editable_until": "2024-05-31T07:10:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1796424033334169903"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1583483724007559168",
+          "start": 0,
+          "username": "meiridasai119"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/MKW01BIEpZ",
+          "end": 47,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1796424033334169903/video/1",
+          "media_key": "7_1796424010101862400",
+          "start": 24,
+          "url": "https://t.co/MKW01BIEpZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1796424033334169903",
+    "in_reply_to_user_id": "1583483724007559168",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1796390468965822465",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@meiridasai119 想要18岁的姑娘 https://t.co/MKW01BIEpZ"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1796424033334169903].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1796424033334169903",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1796424033334169903"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14111,
+        "height": 960,
+        "media_key": "7_1796424010101862400",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1796424010101862400/pu/img/puPBOMOidz7Tqhif.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796424010101862400/pu/vid/avc1/320x568/tC6SxLcD08kpPKUC.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796424010101862400/pu/vid/avc1/480x852/NhGkltM362HTB7fl.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796424010101862400/pu/vid/avc1/540x960/G3XTdKF2u94AHy5b.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1796424010101862400/pu/pl/jTRF6xYxkkFNpaug.m3u8?tag=12"
+          }
+        ],
+        "width": 540
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1583483724007559168",
+        "conversation_id": "1796390468965822465",
+        "created_at": "2024-05-31T03:57:17.000Z",
+        "edit_controls": {
+          "editable_until": "2024-05-31T04:57:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1796390468965822465"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1796390468965822465",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 35787,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 278,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "到点了，开始整活吧\n\n爆草06后 的高光时刻\n\n现在零六后都已经长大了，初中、高中生都玩的非常开，喜欢刺激！\n在学校里就约过很多男同学，玩校园激情、小树林探索，学校周边的酒店挨打卡！\n\n谁能拒绝18岁的姑娘呢？个子小小的，正是需要你呵护的时候！\n麻烦把她抱起来草，这一定超刺激的！"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "找女固炮，不操男，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，今年硕士毕业，兼职卖点自录粗口大🐔，qq 2561909745微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，只找固，喜欢无经验的女生，也接语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 154,
+                "start": 144,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8093,
+          "following_count": 160,
+          "like_count": 12,
+          "listed_count": 22,
+          "tweet_count": 496
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2022-10-21T15:42:02.000Z",
+        "description": "严格遵守Twitter 规则 原创投稿请@cuteeeee11 @euteeeee",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 20,
+                "username": "cuteeeee11"
+              },
+              {
+                "end": 41,
+                "start": 32,
+                "username": "euteeeee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "app.shixi.love/index/invite/i…",
+                "end": 23,
+                "expanded_url": "https://app.shixi.love/index/invite/index/?from=104651",
+                "start": 0,
+                "url": "https://t.co/9rhb1CFmms"
+              }
+            ]
+          }
+        },
+        "id": "1583483724007559168",
+        "location": "外围嫩模网红一对一视频裸聊",
+        "name": "每日大赛|每日比赛",
+        "pinned_tweet_id": "1768241582774333477",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1760636320316362752/kRpIywAp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 81474,
+          "following_count": 16,
+          "like_count": 169,
+          "listed_count": 160,
+          "tweet_count": 91
+        },
+        "url": "https://t.co/9rhb1CFmms",
+        "username": "meiridasai119",
+        "verified": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,554 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "828302957514997764",
+    "conversation_id": "1835310053005426801",
+    "created_at": "2024-09-16T03:48:30.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-16T04:48:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1835526145024110833"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1549692164527239168",
+          "start": 0,
+          "username": "PiTaoSss"
+        },
+        {
+          "end": 18,
+          "id": "1537352275290644481",
+          "start": 10,
+          "username": "ToBulma"
+        },
+        {
+          "end": 28,
+          "id": "1552529965371236352",
+          "start": 19,
+          "username": "ToBulaer"
+        },
+        {
+          "end": 41,
+          "id": "1591137880688144384",
+          "start": 29,
+          "username": "KawasawaSen"
+        },
+        {
+          "end": 52,
+          "id": "1732486642525474816",
+          "start": 42,
+          "username": "BulmaList"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1835526145024110833",
+    "in_reply_to_user_id": "1549692164527239168",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1835310053005426801",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@PiTaoSss @ToBulma @ToBulaer @KawasawaSen @BulmaList 这小玩具"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "828302957514997764",
+        "conversation_id": "1835310053005426801",
+        "created_at": "2024-09-16T03:48:30.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-16T04:48:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1835526145024110833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1549692164527239168",
+              "start": 0,
+              "username": "PiTaoSss"
+            },
+            {
+              "end": 18,
+              "id": "1537352275290644481",
+              "start": 10,
+              "username": "ToBulma"
+            },
+            {
+              "end": 28,
+              "id": "1552529965371236352",
+              "start": 19,
+              "username": "ToBulaer"
+            },
+            {
+              "end": 41,
+              "id": "1591137880688144384",
+              "start": 29,
+              "username": "KawasawaSen"
+            },
+            {
+              "end": 52,
+              "id": "1732486642525474816",
+              "start": 42,
+              "username": "BulmaList"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1835526145024110833",
+        "in_reply_to_user_id": "1549692164527239168",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1835310053005426801",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PiTaoSss @ToBulma @ToBulaer @KawasawaSen @BulmaList 这小玩具"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1835309952358842368"
+          ]
+        },
+        "author_id": "1549692164527239168",
+        "conversation_id": "1835310053005426801",
+        "created_at": "2024-09-15T13:29:49.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-15T14:29:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1835310053005426801"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 83,
+              "start": 80,
+              "tag": "龟责"
+            },
+            {
+              "end": 87,
+              "start": 84,
+              "tag": "丝责"
+            },
+            {
+              "end": 93,
+              "start": 88,
+              "tag": "武汉女s"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 42,
+              "id": "1537352275290644481",
+              "start": 34,
+              "username": "ToBulma"
+            },
+            {
+              "end": 53,
+              "id": "1552529965371236352",
+              "start": 44,
+              "username": "ToBulaer"
+            },
+            {
+              "end": 67,
+              "id": "1591137880688144384",
+              "start": 55,
+              "username": "KawasawaSen"
+            },
+            {
+              "end": 79,
+              "id": "1732486642525474816",
+              "start": 69,
+              "username": "BulmaList"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9yqdamzf5m",
+              "end": 117,
+              "expanded_url": "https://twitter.com/PiTaoSss/status/1835310053005426801/video/1",
+              "media_key": "7_1835309952358842368",
+              "start": 94,
+              "url": "https://t.co/9YqdAMZf5m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1835310053005426801",
+        "lang": "zh",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 33,
+          "impression_count": 13134,
+          "like_count": 140,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "小🐶第一次玩手丝责，小粉肠还挺耐磨，感觉好爽好刺激～\n\n♥️投稿：\n@ToBulma \n@ToBulaer \n@KawasawaSen \n@BulmaList\n#龟责 #丝责 #武汉女s https://t.co/9YqdAMZf5m"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，聊骚➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 146,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13175,
+          "following_count": 369,
+          "like_count": 18,
+          "listed_count": 41,
+          "tweet_count": 1196
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2022-07-20T09:48:13.000Z",
+        "description": "已过大v认证，原创推主 | 常驻深圳/苏州 | 温柔反差女s 160 90 🦶36 | 约足 轻调 🈚性无口舌 | 喜龟责 丝责 榨精 足交 | Vx🚪199 / 私信或qq(505931892)🚪52 | 不卖视频 不接互推 | 小号: @PiPiTaoS",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 129,
+                "start": 120,
+                "username": "PiPiTaoS"
+              }
+            ]
+          }
+        },
+        "id": "1549692164527239168",
+        "location": "电报：t.me//pitaossss",
+        "name": "屁桃 (武汉）",
+        "pinned_tweet_id": "1816334794349015298",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1693149885854617600/cm9h09sp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39499,
+          "following_count": 39,
+          "like_count": 163,
+          "listed_count": 211,
+          "tweet_count": 249
+        },
+        "username": "PiTaoSss",
+        "verified": false
+      },
+      {
+        "created_at": "2022-06-16T08:32:00.000Z",
+        "description": "【 Bulma强力推荐靠谱中介 】高质量Cos外围线下找@foofo503311｜十年🏅️经纪Cos圈Ww质量顶尖找 @jiajia3211 ｜原创榜单 ➤ @BulmaList｜cos圈ww真人真照 @niuniucosww5",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "foofo503311"
+              },
+              {
+                "end": 70,
+                "start": 59,
+                "username": "jiajia3211"
+              },
+              {
+                "end": 89,
+                "start": 79,
+                "username": "BulmaList"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "niuniucosww5"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/tobulaer?s=21",
+                "end": 23,
+                "expanded_url": "https://x.com/tobulaer?s=21",
+                "start": 0,
+                "url": "https://t.co/iyejBndjw6"
+              }
+            ]
+          }
+        },
+        "id": "1537352275290644481",
+        "location": "↓↓布拉尔未关注的皆是未验证的↓↓ ——请谨慎消费——",
+        "name": "布尔玛",
+        "pinned_tweet_id": "1806116560630960312",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1819500499546394629/iGb0G9Dy_normal.png",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 1049985,
+          "following_count": 193,
+          "like_count": 17,
+          "listed_count": 3966,
+          "tweet_count": 10973
+        },
+        "url": "https://t.co/iyejBndjw6",
+        "username": "ToBulma",
+        "verified": true,
+        "withheld": {
+          "country_codes": [
+            "ID"
+          ]
+        }
+      },
+      {
+        "created_at": "2022-07-28T05:42:48.000Z",
+        "description": "💎高质量Cos外围线下找@foofo503311 ｜☞原创榜单 @BulmaList｜雪羽💗C圈最高质量线下@xueyucos｜十年🏅️Cos圈Ww质量顶尖找 @jiajia3211",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 12,
+                "username": "foofo503311"
+              },
+              {
+                "end": 42,
+                "start": 32,
+                "username": "BulmaList"
+              },
+              {
+                "end": 63,
+                "start": 54,
+                "username": "xueyucos"
+              },
+              {
+                "end": 91,
+                "start": 80,
+                "username": "jiajia3211"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Bulma_list",
+                "end": 23,
+                "expanded_url": "https://t.me/Bulma_list",
+                "start": 0,
+                "url": "https://t.co/6J5YgdRYco"
+              }
+            ]
+          }
+        },
+        "id": "1552529965371236352",
+        "location": "⥥TG社区营业福利姬🈚皮下男⥥ ❗❗我未关注则是未验证❗❗",
+        "name": "布拉尔（漏推私信）",
+        "pinned_tweet_id": "1801344744452460772",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1806105515971530752/f4UTu1uo_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 837119,
+          "following_count": 675,
+          "like_count": 3,
+          "listed_count": 3260,
+          "tweet_count": 9986
+        },
+        "url": "https://t.co/6J5YgdRYco",
+        "username": "ToBulaer",
+        "verified": true,
+        "withheld": {
+          "country_codes": [
+            "ID"
+          ]
+        }
+      },
+      {
+        "created_at": "2022-11-11T18:36:48.000Z",
+        "description": "全国高端外围严选基地@YLM__003 ｜高质量Cos外围线下找@foofo503311｜全网最高质量外围👉@Amingww1｜十年🏅️经纪C圈Ww顶尖找@jiajia3211｜老牌最靠谱外围推荐@pkqCos888 ｜🎖️高端经纪靠谱真人@qingziwaiwe｜cos圈ww真人真照 @niuniucosww5",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 10,
+                "username": "YLM__003"
+              },
+              {
+                "end": 44,
+                "start": 32,
+                "username": "foofo503311"
+              },
+              {
+                "end": 63,
+                "start": 54,
+                "username": "Amingww1"
+              },
+              {
+                "end": 88,
+                "start": 77,
+                "username": "jiajia3211"
+              },
+              {
+                "end": 108,
+                "start": 98,
+                "username": "pkqCos888"
+              },
+              {
+                "end": 132,
+                "start": 120,
+                "username": "qingziwaiwe"
+              },
+              {
+                "end": 157,
+                "start": 144,
+                "username": "niuniucosww5"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Bulma_list",
+                "end": 23,
+                "expanded_url": "http://t.me/Bulma_list",
+                "start": 0,
+                "url": "https://t.co/UbdhSf2jbC"
+              }
+            ]
+          }
+        },
+        "id": "1591137880688144384",
+        "location": "⇩⇩TG二次验证的妹妹聊天群(无皮下男/🔞/举报必查)⇩⇩",
+        "name": "川泽森｜原创认证请私信",
+        "pinned_tweet_id": "1808425472096915468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1819489015659483137/h-82b1A6_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1068383,
+          "following_count": 92,
+          "like_count": 10,
+          "listed_count": 4272,
+          "tweet_count": 7601
+        },
+        "url": "https://t.co/UbdhSf2jbC",
+        "username": "KawasawaSen",
+        "verified": true
+      },
+      {
+        "created_at": "2023-12-06T19:46:19.000Z",
+        "description": "💎高质量Cos外围线下找@foofo503311 ｜🔥全国靠谱c圈外围@beizhecos ｜ ♡持续更新♡《全网唯一100％保真优质原创合集》｜ ☻原创验证请私信@Kawasawasen ｜👉全国高质量靠谱c圈约会@WeilanCOS_｜十年🏅️Cos圈Ww质量顶尖找 @jiajia3211",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 12,
+                "username": "foofo503311"
+              },
+              {
+                "end": 45,
+                "start": 35,
+                "username": "beizhecos"
+              },
+              {
+                "end": 94,
+                "start": 82,
+                "username": "Kawasawasen"
+              },
+              {
+                "end": 119,
+                "start": 108,
+                "username": "WeilanCOS_"
+              },
+              {
+                "end": 147,
+                "start": 136,
+                "username": "jiajia3211"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MaecZzz/118",
+                "end": 23,
+                "expanded_url": "https://t.me/MaecZzz/118",
+                "start": 0,
+                "url": "https://t.co/3ojsVJ1j7Z"
+              }
+            ]
+          }
+        },
+        "id": "1732486642525474816",
+        "location": "纯享版点“媒体”   |   新人必订阅✈️频道→→",
+        "name": "原创榜单",
+        "pinned_tweet_id": "1834957575382544643",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1807407658615627776/TUd-nIB7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 415676,
+          "following_count": 41,
+          "like_count": 0,
+          "listed_count": 966,
+          "tweet_count": 807
+        },
+        "url": "https://t.co/3ojsVJ1j7Z",
+        "username": "BulmaList",
+        "verified": true
+      }
+    ]
+  }
+}

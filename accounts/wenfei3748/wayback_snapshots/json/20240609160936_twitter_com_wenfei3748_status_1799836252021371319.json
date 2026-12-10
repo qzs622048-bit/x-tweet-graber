@@ -1,0 +1,497 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1799826124085862400"
+      ],
+      "media_source_tweet_id": [
+        "1799826247540961713"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1799836252021371319",
+    "created_at": "2024-06-09T16:09:36.000Z",
+    "edit_controls": {
+      "editable_until": "2024-06-09T17:09:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1799836252021371319"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1798571718631731200",
+          "start": 3,
+          "username": "luobo133"
+        },
+        {
+          "end": 56,
+          "id": "1083283299756175361",
+          "start": 45,
+          "username": "cuteeeee11"
+        },
+        {
+          "end": 67,
+          "id": "1606662101275414528",
+          "start": 58,
+          "username": "euteeeee"
+        },
+        {
+          "end": 83,
+          "id": "1395159813349314571",
+          "start": 69,
+          "username": "slutbroadcast"
+        },
+        {
+          "end": 97,
+          "id": "1427499053227466756",
+          "start": 85,
+          "username": "wqganenshi_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/K97PJGNvtC",
+          "end": 121,
+          "expanded_url": "https://twitter.com/luobo133/status/1799826247540961713/video/1",
+          "media_key": "7_1799826124085862400",
+          "start": 98,
+          "url": "https://t.co/K97PJGNvtC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1799836252021371319",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "1799826247540961713",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @luobo133: 在我骚逼后面快把我的逼干废掉了\n不过看我的样子是不是好爽妈的\n@cuteeeee11 \n@euteeeee \n@slutbroadcast \n@wqganenshi_ https://t.co/K97PJGNvtC"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1799836252021371319].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1799836252021371319",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1799836252021371319"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 24033,
+        "height": 1280,
+        "media_key": "7_1799826124085862400",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1799826124085862400/pu/img/kg6GkADc1v8_0UcM.jpg",
+        "public_metrics": {
+          "view_count": 56
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1799826124085862400/pu/vid/avc1/320x568/eK8ubpb6zW5r82ha.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1799826124085862400/pu/vid/avc1/480x852/Zt-Pco5KznwR-Hcd.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1799826124085862400/pu/vid/avc1/720x1280/uVVEDsh-iuwEVRs-.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1799826124085862400/pu/pl/Ene5U-od8G8qYhWr.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "7_1799826124085862400"
+          ]
+        },
+        "author_id": "1798571718631731200",
+        "conversation_id": "1799826247540961713",
+        "created_at": "2024-06-09T15:29:51.000Z",
+        "edit_controls": {
+          "editable_until": "2024-06-09T16:29:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1799826247540961713"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 42,
+              "id": "1083283299756175361",
+              "start": 31,
+              "username": "cuteeeee11"
+            },
+            {
+              "end": 53,
+              "id": "1606662101275414528",
+              "start": 44,
+              "username": "euteeeee"
+            },
+            {
+              "end": 69,
+              "id": "1395159813349314571",
+              "start": 55,
+              "username": "slutbroadcast"
+            },
+            {
+              "end": 83,
+              "id": "1427499053227466756",
+              "start": 71,
+              "username": "wqganenshi_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.twitter.com/K97PJGNvtC",
+              "end": 107,
+              "expanded_url": "https://twitter.com/luobo133/status/1799826247540961713/video/1",
+              "media_key": "7_1799826124085862400",
+              "start": 84,
+              "url": "https://t.co/K97PJGNvtC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1799826247540961713",
+        "lang": "zh",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 176,
+          "like_count": 11,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "在我骚逼后面快把我的逼干废掉了\n不过看我的样子是不是好爽妈的\n@cuteeeee11 \n@euteeeee \n@slutbroadcast \n@wqganenshi_ https://t.co/K97PJGNvtC"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，兼职卖点自录粗口大🐔，qq 2561909745 微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，只找固，喜欢清纯性经验少的女生，也接语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 155,
+                "start": 145,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9371,
+          "following_count": 202,
+          "like_count": 12,
+          "listed_count": 21,
+          "tweet_count": 579
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2024-06-06T04:25:05.000Z",
+        "description": "累计10万粉大号被封，不认识这么多年推白上了，北京，不太好驾驭型，屁股有点大，🚪388 ➕联系方式🉑聊线下，",
+        "id": "1798571718631731200",
+        "location": "Beijing",
+        "name": "北京萝卜",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1799445997380407296/QWAIeq-o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1987,
+          "following_count": 18,
+          "like_count": 1,
+          "listed_count": 0,
+          "tweet_count": 31
+        },
+        "username": "luobo133",
+        "verified": false
+      },
+      {
+        "created_at": "2019-01-10T08:43:59.000Z",
+        "description": "接原创投稿 初次投稿需视频举牌验证：@cuteeeee11 @euteeeee ＃进出可关注｜＃商业合作请私信 每日大赛:@meiriavdasai @meiridasai119",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 46,
+                "start": 40,
+                "tag": "进出可关注"
+              },
+              {
+                "end": 55,
+                "start": 47,
+                "tag": "商业合作请私信"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 29,
+                "start": 18,
+                "username": "cuteeeee11"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "euteeeee"
+              },
+              {
+                "end": 74,
+                "start": 61,
+                "username": "meiriavdasai"
+              },
+              {
+                "end": 89,
+                "start": 75,
+                "username": "meiridasai119"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "app.shixi.love/index/invite/i…",
+                "end": 23,
+                "expanded_url": "https://app.shixi.love/index/invite/index/?from=104651",
+                "start": 0,
+                "url": "https://t.co/CvsCjMZEzJ"
+              }
+            ]
+          }
+        },
+        "id": "1083283299756175361",
+        "location": "安全一对一视频果聊盯射平台",
+        "name": "小麋鹿🦌原创转推",
+        "pinned_tweet_id": "1749398750572040409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1529474131002937344/9T_CgK7I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 139701,
+          "following_count": 649,
+          "like_count": 2206,
+          "listed_count": 438,
+          "tweet_count": 20472
+        },
+        "url": "https://t.co/CvsCjMZEzJ",
+        "username": "cuteeeee11",
+        "verified": true
+      },
+      {
+        "created_at": "2022-12-24T14:44:38.000Z",
+        "description": "接原创投稿 初次投稿需视频举牌验证：@cuteeeee11 @euteeeee＃进出可关注｜＃商业合作请私信 每日大赛:@lspdasai @meiriavdasai",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 54,
+                "start": 46,
+                "tag": "商业合作请私信"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 29,
+                "start": 18,
+                "username": "cuteeeee11"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "euteeeee"
+              },
+              {
+                "end": 69,
+                "start": 60,
+                "username": "lspdasai"
+              },
+              {
+                "end": 83,
+                "start": 70,
+                "username": "meiriavdasai"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "app.shixi.love/index/invite/i…",
+                "end": 23,
+                "expanded_url": "https://app.shixi.love/index/invite/index/?from=104651",
+                "start": 0,
+                "url": "https://t.co/UuUgnDXJMY"
+              }
+            ]
+          }
+        },
+        "id": "1606662101275414528",
+        "location": "一对一视频盯射平台⏬",
+        "name": "大麋鹿🦌原创转推",
+        "pinned_tweet_id": "1749405127155634329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1687300119518167040/YDQ8S-Yz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 89401,
+          "following_count": 257,
+          "like_count": 1394,
+          "listed_count": 207,
+          "tweet_count": 7472
+        },
+        "url": "https://t.co/UuUgnDXJMY",
+        "username": "euteeeee",
+        "verified": true,
+        "withheld": {
+          "country_codes": [
+            "ID"
+          ]
+        }
+      },
+      {
+        "created_at": "2021-05-19T23:30:02.000Z",
+        "description": "ℕ𝕊𝔽𝕎 18+ | 接投稿！！！ 投稿举牌照验证\n 投稿格式：@slutbroadcast   | 超1天没转请私信我",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "slutbroadcast"
+              }
+            ]
+          }
+        },
+        "id": "1395159813349314571",
+        "location": "纽约",
+        "name": "小新の日常",
+        "pinned_tweet_id": "1684760881060876288",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1620382440408911874/25GmdZUo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 89059,
+          "following_count": 126,
+          "like_count": 71,
+          "listed_count": 115,
+          "tweet_count": 1820
+        },
+        "username": "slutbroadcast",
+        "verified": false
+      },
+      {
+        "created_at": "2021-08-17T05:14:45.000Z",
+        "description": "NSFW18+ ｜接投稿！！！投稿格式：@wqganenshi_中文翻译：wq感恩石_|超1天没转私信我｜#进出可关注｜🔥每日大賽🔥請求出戰@MEIRI_DAZUOZHAN🔥 ｜🥇认证线下全国安排👉🏻@jinchencos666｜✨超高质量C圈线下约会@ggcos002｜#商业合作请私信",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 59,
+                "start": 53,
+                "tag": "进出可关注"
+              },
+              {
+                "end": 144,
+                "start": 136,
+                "tag": "商业合作请私信"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 32,
+                "start": 20,
+                "username": "wqganenshi_"
+              },
+              {
+                "end": 86,
+                "start": 70,
+                "username": "MEIRI_DAZUOZHAN"
+              },
+              {
+                "end": 114,
+                "start": 100,
+                "username": "jinchencos666"
+              },
+              {
+                "end": 135,
+                "start": 126,
+                "username": "ggcos002"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+gULO_xwx1Jo0M…",
+                "end": 23,
+                "expanded_url": "https://t.me/+gULO_xwx1Jo0M2Rl",
+                "start": 0,
+                "url": "https://t.co/BLtUTCdvtV"
+              }
+            ]
+          }
+        },
+        "id": "1427499053227466756",
+        "location": "有稿投💨💦小群👇",
+        "name": "有稿投😁（接推广）",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1482978871964225537/zQoKqgXc_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 246999,
+          "following_count": 65,
+          "like_count": 28307,
+          "listed_count": 369,
+          "tweet_count": 20280
+        },
+        "url": "https://t.co/BLtUTCdvtV",
+        "username": "wqganenshi_",
+        "verified": false,
+        "withheld": {
+          "country_codes": [
+            "ID"
+          ]
+        }
+      }
+    ]
+  }
+}

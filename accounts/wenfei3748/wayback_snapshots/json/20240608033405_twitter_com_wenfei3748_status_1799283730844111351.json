@@ -1,0 +1,210 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1799283628922601472"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1799111163730698549",
+    "created_at": "2024-06-08T03:34:05.000Z",
+    "edit_controls": {
+      "editable_until": "2024-06-08T04:34:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1799283730844111351"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "946582553900679168",
+          "start": 0,
+          "username": "tteoooz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/RV2bXD3JSt",
+          "end": 36,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1799283730844111351/video/1",
+          "media_key": "7_1799283628922601472",
+          "start": 13,
+          "url": "https://t.co/RV2bXD3JSt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1799283730844111351",
+    "in_reply_to_user_id": "946582553900679168",
+    "lang": "ja",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1799111163730698549",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tteoooz 打射了 https://t.co/RV2bXD3JSt"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1799283730844111351].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1799283730844111351",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1799283730844111351"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 60436,
+        "height": 1280,
+        "media_key": "7_1799283628922601472",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1799283628922601472/pu/img/nqKQy7IWJMHskx-z.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1799283628922601472/pu/vid/avc1/320x568/gAbXmOOBIHyyDjub.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1799283628922601472/pu/vid/avc1/480x852/oqFtWLKLNNSuPiJR.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1799283628922601472/pu/vid/avc1/720x1280/HhxjGqJ_YO_yy3is.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1799283628922601472/pu/pl/i9e5Wr91MWqJ6VdD.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "946582553900679168",
+        "conversation_id": "1799111163730698549",
+        "created_at": "2024-06-07T16:08:21.000Z",
+        "edit_controls": {
+          "editable_until": "2024-06-07T17:08:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1799111163730698549"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1799111163730698549",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 65139,
+          "like_count": 337,
+          "quote_count": 0,
+          "reply_count": 680,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "有人想打飞机嘛！ 扣1发给你照片or视屏，对着我打"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，兼职卖点自录粗口大🐔，qq 2561909745 微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，只找固，喜欢无经验的女生，也接语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 152,
+                "start": 142,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9292,
+          "following_count": 200,
+          "like_count": 12,
+          "listed_count": 20,
+          "tweet_count": 562
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2017-12-29T03:24:02.000Z",
+        "description": "媛媛跟别的推主不一样，不谋利，在这里没有任何收费的东东，喜欢就多多点赞啦 #无门槛 #无费用 #约啪 ，没有关注我的，一律不回私信",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 41,
+                "start": 37,
+                "tag": "无门槛"
+              },
+              {
+                "end": 46,
+                "start": 42,
+                "tag": "无费用"
+              },
+              {
+                "end": 50,
+                "start": 47,
+                "tag": "约啪"
+              }
+            ]
+          }
+        },
+        "id": "946582553900679168",
+        "location": "5.5km",
+        "name": "小母狗媛媛",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1793960142528204801/26ZC6mOC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2333,
+          "following_count": 12,
+          "like_count": 6,
+          "listed_count": 0,
+          "tweet_count": 21
+        },
+        "username": "tteoooz",
+        "verified": false
+      }
+    ]
+  }
+}

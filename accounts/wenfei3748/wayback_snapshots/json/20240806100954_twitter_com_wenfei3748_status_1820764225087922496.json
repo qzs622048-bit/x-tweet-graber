@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1820764079302057984"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1756504807639290205",
+    "created_at": "2024-08-06T10:09:54.000Z",
+    "edit_controls": {
+      "editable_until": "2024-08-06T11:09:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1820764225087922496"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1195417028300926976",
+          "start": 0,
+          "username": "mywife8888"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/Q6CER6xKAl",
+          "end": 38,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1820764225087922496/video/1",
+          "media_key": "7_1820764079302057984",
+          "start": 15,
+          "url": "https://t.co/Q6CER6xKAl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1820764225087922496",
+    "in_reply_to_user_id": "1195417028300926976",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1756504807639290205",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mywife8888 想绿 https://t.co/Q6CER6xKAl"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1820764225087922496].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1820764225087922496",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1820764225087922496"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 140000,
+        "height": 1280,
+        "media_key": "7_1820764079302057984",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1820764079302057984/pu/img/oVZ5T8zefT6ErrNU.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1820764079302057984/pu/vid/avc1/320x568/BH7aTuhJlwfjVyYR.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1820764079302057984/pu/vid/avc1/480x852/qUVtzl-o_es3Rpu6.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1820764079302057984/pu/vid/avc1/720x1280/3dqCI4CNqwUKqVEE.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1820764079302057984/pu/pl/SbQtveGN9ftU3Mxp.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1756504783215788032"
+          ]
+        },
+        "author_id": "1195417028300926976",
+        "conversation_id": "1756504807639290205",
+        "created_at": "2024-02-11T02:25:55.000Z",
+        "edit_controls": {
+          "editable_until": "2024-02-11T03:25:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1756504807639290205"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.twitter.com/2uA481e02y",
+              "end": 184,
+              "expanded_url": "https://twitter.com/mywife8888/status/1756504807639290205/video/1",
+              "media_key": "7_1756504783215788032",
+              "start": 161,
+              "url": "https://t.co/2uA481e02y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1756504807639290205",
+        "lang": "zh",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 416,
+          "impression_count": 1550013,
+          "like_count": 1983,
+          "quote_count": 5,
+          "reply_count": 281,
+          "retweet_count": 238
+        },
+        "reply_settings": "everyone",
+        "text": "绿帽比武大会✅龙年第一期🏆\n\n1⃣夫妻or情侣，【原创】照片or视频\n2⃣推文格式：城市，要求，想说的话\n3⃣圈内交流比武大会，秀秀老婆女朋友\n4⃣让更多优秀人士看到你们吧\n\n❤️参与者请在评论区留言跟帖\n. 　╭══╮ ┌══════┐ \n  ╭╯绿帽       快上车，GOGO~\n  ╰⊙═⊙ ╯└═⊙═⊙══⊙ https://t.co/2uA481e02y"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉找女固炮，男勿扰，青岛上学，家烟台，身高183腹肌帅哥。98年在读体育研究生，卖点自录粗口大🐔，qq 2561909745 微信：zxy20090908yu 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 149,
+                "start": 139,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11901,
+          "following_count": 311,
+          "like_count": 16,
+          "listed_count": 34,
+          "tweet_count": 878
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2019-11-15T19:03:30.000Z",
+        "description": "绿帽夫妻，三十左右，离百人斩，距离大半，加油！！骚妻👉💃小喵呜@lollipop_8888  哦耶，淫妻实在是泰裤辣🤟!!!",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 31,
+                "username": "lollipop_8888"
+              }
+            ]
+          }
+        },
+        "id": "1195417028300926976",
+        "location": "江浙沪包邮",
+        "name": "一休哥夫妻",
+        "pinned_tweet_id": "1820740828215816240",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1205138748792422403/jnLVzSMM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 481075,
+          "following_count": 414,
+          "like_count": 71,
+          "listed_count": 1840,
+          "tweet_count": 1774
+        },
+        "username": "mywife8888",
+        "verified": true
+      }
+    ]
+  }
+}

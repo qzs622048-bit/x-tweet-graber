@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1834980112368123905"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1834592746734236117",
+    "created_at": "2024-09-14T15:39:00.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-14T16:39:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1834980172791255223"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1504090019971010562",
+          "start": 0,
+          "username": "Meiridasaill"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qs4yoqrlqm",
+          "end": 44,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1834980172791255223/video/1",
+          "media_key": "7_1834980112368123905",
+          "start": 21,
+          "url": "https://t.co/QS4YoqrLqM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1834980172791255223",
+    "in_reply_to_user_id": "1504090019971010562",
+    "lang": "ja",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1834592746734236117",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Meiridasaill 想与女高交配 https://t.co/QS4YoqrLqM"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1834980172791255223].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1834980172791255223",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1834980172791255223"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 18303,
+        "height": 1280,
+        "media_key": "7_1834980112368123905",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1834980112368123905/pu/img/SB0rE_azUyCIAxBc.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834980112368123905/pu/vid/avc1/320x568/Ua8eKmcXktQbCkHL.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834980112368123905/pu/vid/avc1/480x852/VLsiFICDehktQulX.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834980112368123905/pu/vid/avc1/720x1280/mybD-auQl2egbw1S.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1834980112368123905/pu/pl/8FHqZrYgrGYmogY9.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1504090019971010562",
+        "conversation_id": "1834592746734236117",
+        "created_at": "2024-09-13T13:59:30.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-13T14:59:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1834592746734236117"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1834592746734236117",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 128,
+          "impression_count": 575343,
+          "like_count": 201,
+          "quote_count": 0,
+          "reply_count": 198,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "女高！\n\n千万别小瞧了那些O5后，\n当年在大人眼中的9O后都望尘莫及啊！\n\n长江后浪推前浪，一代要比一代浪啊！😂"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "➕微信wenfei3748 ➕小号qq2561909745，找女固炮，付费也不玩男，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 122,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13109,
+          "following_count": 362,
+          "like_count": 18,
+          "listed_count": 41,
+          "tweet_count": 1173
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2022-03-16T13:39:52.000Z",
+        "description": "国产大赛，只接受国产作品\n最专业的大赛，和大赛题目不符，全部拉黑处理\n禁止任何广告!没有撸点请勿参赛",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/guochanfulishe",
+                "end": 23,
+                "expanded_url": "https://t.me/guochanfulishe",
+                "start": 0,
+                "url": "https://t.co/k6Q7sGmpWn"
+              }
+            ]
+          }
+        },
+        "id": "1504090019971010562",
+        "location": "专注于推特原创博主资源群",
+        "name": "每日大赛",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1757510564400844800/KIeclpPL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94754,
+          "following_count": 4,
+          "like_count": 28,
+          "listed_count": 180,
+          "tweet_count": 200
+        },
+        "url": "https://t.co/k6Q7sGmpWn",
+        "username": "Meiridasaill",
+        "verified": true
+      }
+    ]
+  }
+}

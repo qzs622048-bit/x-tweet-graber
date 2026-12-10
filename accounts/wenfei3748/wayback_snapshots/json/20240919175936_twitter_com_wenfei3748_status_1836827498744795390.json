@@ -1,0 +1,191 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1836827442109108225"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1836775734184120381",
+    "created_at": "2024-09-19T17:59:36.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-19T18:59:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1836827498744795390"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1298695230745653248",
+          "start": 0,
+          "username": "chutney_bb"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2nzgquj6mt",
+          "end": 39,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1836827498744795390/video/1",
+          "media_key": "7_1836827442109108225",
+          "start": 16,
+          "url": "https://t.co/2NzgquJ6mt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1836827498744795390",
+    "in_reply_to_user_id": "1298695230745653248",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1836775734184120381",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chutney_bb 这个呢 https://t.co/2NzgquJ6mt"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1836827498744795390].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1836827498744795390",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1836827498744795390"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19468,
+        "height": 1280,
+        "media_key": "7_1836827442109108225",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1836827442109108225/pu/img/7lVUJ4sEUAldBWRL.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836827442109108225/pu/vid/avc1/320x568/wU9faYxU0KRO_FW2.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836827442109108225/pu/vid/avc1/480x852/0H13MTrPos2SUgy8.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836827442109108225/pu/vid/avc1/720x1280/doqHtMYc1KEvqZb8.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1836827442109108225/pu/pl/HuUaVWuIj0mqEpPm.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1298695230745653248",
+        "conversation_id": "1836775734184120381",
+        "created_at": "2024-09-19T14:33:55.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-19T15:33:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1836775734184120381"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1836775734184120381",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 16338,
+          "like_count": 53,
+          "quote_count": 0,
+          "reply_count": 116,
+          "retweet_count": 35
+        },
+        "reply_settings": "everyone",
+        "text": "丁丁勃起的硬度分四个等级，来看看最强硬度！\n\n国际分级，级越高，硬度越好\n\n一级：受到刺激只有轻微胀大反应，如豆腐的硬度；\n二级：虽有胀大但疲软，有如剥了皮的香蕉；\n三级：虽硬，但达不到最好，有如鼻尖的硬度；\n四级：较好的勃起硬度，与手指碰触前额感受到的硬度相当！\n\n来人帮忙补充图例！"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，看大屌➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（0535青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13390,
+          "following_count": 388,
+          "like_count": 19,
+          "listed_count": 42,
+          "tweet_count": 1307
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2020-08-26T18:54:12.000Z",
+        "description": "这里有大舞台和观众，来这里展示你最美、最光鲜亮丽的一面。 这里将会是最精彩的主题推文大舞台！快来这里展示自己吧",
+        "id": "1298695230745653248",
+        "location": "Northampton, MA",
+        "name": "朋友圈",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1769327017319886848/cw6SFDB7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12910,
+          "following_count": 60,
+          "like_count": 58,
+          "listed_count": 39,
+          "tweet_count": 95
+        },
+        "username": "chutney_bb",
+        "verified": true
+      }
+    ]
+  }
+}

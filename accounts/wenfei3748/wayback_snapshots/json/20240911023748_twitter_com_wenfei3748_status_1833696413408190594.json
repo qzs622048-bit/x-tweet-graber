@@ -1,0 +1,407 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1833696356206329856"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1833513257706938532",
+    "created_at": "2024-09-11T02:37:48.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-11T03:37:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1833696413408190594"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1692492982187114497",
+          "start": 0,
+          "username": "JLSQ_kuxs"
+        },
+        {
+          "end": 23,
+          "id": "1526018966707179520",
+          "start": 11,
+          "username": "RLWJ_kuking"
+        },
+        {
+          "end": 34,
+          "id": "1651581863851610112",
+          "start": 24,
+          "username": "JWCJ_kuxs"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ttyrlrb8sx",
+          "end": 65,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1833696413408190594/video/1",
+          "media_key": "7_1833696356206329856",
+          "start": 42,
+          "url": "https://t.co/ttyrlrB8sx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1833696413408190594",
+    "in_reply_to_user_id": "1692492982187114497",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1833513257706938532",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JLSQ_kuxs @RLWJ_kuking @JWCJ_kuxs 让我鸡吧试试 https://t.co/ttyrlrB8sx"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1833696413408190594].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1833696413408190594",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1833696413408190594"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 140000,
+        "height": 960,
+        "media_key": "7_1833696356206329856",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1833696356206329856/pu/img/UJtH8skPkFOsx5FK.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1833696356206329856/pu/vid/avc1/320x564/w4diTW0BptZwF-78.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1833696356206329856/pu/vid/avc1/480x846/FD1bxkNx0ksokG4i.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1833696356206329856/pu/vid/avc1/544x960/opWJPyh1rOnXDDu4.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1833696356206329856/pu/pl/3HR6BW6ujgz--BW-.m3u8?tag=12"
+          }
+        ],
+        "width": 544
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1833399451794477057",
+            "3_1833399463085543425",
+            "3_1833399463106514948",
+            "3_1833399463119097859"
+          ]
+        },
+        "author_id": "1692492982187114497",
+        "conversation_id": "1833513257706938532",
+        "created_at": "2024-09-10T14:30:00.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-10T15:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1833513257706938532"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 142,
+              "id": "1526018966707179520",
+              "start": 130,
+              "username": "RLWJ_kuking"
+            },
+            {
+              "end": 153,
+              "id": "1651581863851610112",
+              "start": 143,
+              "username": "JWCJ_kuxs"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mg3imwl5og",
+              "end": 177,
+              "expanded_url": "https://twitter.com/JLSQ_kuxs/status/1833513257706938532/video/1",
+              "media_key": "7_1833399451794477057",
+              "start": 154,
+              "url": "https://t.co/Mg3IMWl5og"
+            },
+            {
+              "display_url": "pic.x.com/mg3imwl5og",
+              "end": 177,
+              "expanded_url": "https://twitter.com/JLSQ_kuxs/status/1833513257706938532/video/1",
+              "media_key": "3_1833399463085543425",
+              "start": 154,
+              "url": "https://t.co/Mg3IMWl5og"
+            },
+            {
+              "display_url": "pic.x.com/mg3imwl5og",
+              "end": 177,
+              "expanded_url": "https://twitter.com/JLSQ_kuxs/status/1833513257706938532/video/1",
+              "media_key": "3_1833399463106514948",
+              "start": 154,
+              "url": "https://t.co/Mg3IMWl5og"
+            },
+            {
+              "display_url": "pic.x.com/mg3imwl5og",
+              "end": 177,
+              "expanded_url": "https://twitter.com/JLSQ_kuxs/status/1833513257706938532/video/1",
+              "media_key": "3_1833399463119097859",
+              "start": 154,
+              "url": "https://t.co/Mg3IMWl5og"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1833513257706938532",
+        "lang": "zh",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 2474,
+          "impression_count": 519499,
+          "like_count": 6532,
+          "quote_count": 3,
+          "reply_count": 260,
+          "retweet_count": 1554
+        },
+        "reply_settings": "everyone",
+        "text": "这几天排卵期小妈痒的不行😳外面套着风衣里面穿着镂空女仆装就跑弟弟家里去了😋假借东西掉地上趴着捡东西勾引他😆没想到弟弟这就把持不住了😜真的是女仆装有奇效呀🫣弟弟都操出残影了,小妈被操的合不拢腿,求饶叫爸爸都不管用🥹在评论区报简介让我找找新的“臭弟弟”\n\n投稿💌：@RLWJ_kuking｜@JWCJ_kuxs https://t.co/Mg3IMWl5og"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "约线下➕微信WF20220513DD做爱视频经女主同意，是推特女粉，找女固炮，男勿扰，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，出自录粗口大🐔福利qq 2561909745 微信：wenfei3748 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 149,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12997,
+          "following_count": 354,
+          "like_count": 18,
+          "listed_count": 37,
+          "tweet_count": 1128
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2023-08-18T11:05:58.000Z",
+        "description": "🧚‍♀️98年小仙女 💦储水量99.999% · 是个超级喷水娃：“你 能 掐 我 脖 子 吗”  ᴄᴀɴ ʏᴏᴜ ᴘɪɴᴄʜ ᴍʏ ɴᴇᴄᴋ  ·   🟣 喜欢梦幻且有快感的生活 · 如梦似幻才是人生🍷评论区报坐标年龄身高有机会抽到线下约啪 ~",
+        "id": "1692492982187114497",
+        "location": "距离：12.4km",
+        "name": "你的小妈",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1807098203667632128/E85kqGzZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 680220,
+          "following_count": 1,
+          "like_count": 112,
+          "listed_count": 1113,
+          "tweet_count": 9621
+        },
+        "username": "JLSQ_kuxs",
+        "verified": false
+      },
+      {
+        "created_at": "2022-05-16T01:57:41.000Z",
+        "description": "全球cos外围找梵高👉@miinciic｜Cos圈Ww真人真照@niuniucosww5｜高质量Cos外围线下找@QiYudiyiWw｜橙子🍊主营北上广深杭@siyanmiyu｜💯靠谱全国外围精选@Xixi1102771｜🥇超高端外围靠谱首选@yunle999｜推特最佳Cos外围中介@tianxin5572｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 11,
+                "username": "miinciic"
+              },
+              {
+                "end": 44,
+                "start": 31,
+                "username": "niuniucosww5"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "QiYudiyiWw"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "siyanmiyu"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "Xixi1102771"
+              },
+              {
+                "end": 130,
+                "start": 121,
+                "username": "yunle999"
+              },
+              {
+                "end": 154,
+                "start": 142,
+                "username": "tianxin5572"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/riliwanji777",
+                "end": 23,
+                "expanded_url": "https://t.me/riliwanji777",
+                "start": 0,
+                "url": "https://t.co/rM3cLD8Ab5"
+              }
+            ]
+          }
+        },
+        "id": "1526018966707179520",
+        "location": "👇🏻日理万姬100%原创福利姬社区 - 💜",
+        "name": "日理万姬💕",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1629420639093391361/xzUvlZ-i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1530291,
+          "following_count": 688,
+          "like_count": 5657,
+          "listed_count": 2007,
+          "tweet_count": 49081
+        },
+        "url": "https://t.co/rM3cLD8Ab5",
+        "username": "RLWJ_kuking",
+        "verified": true
+      },
+      {
+        "created_at": "2023-04-27T13:40:32.000Z",
+        "description": "全球C圈外围找@miinciic｜C圈Ww真人真照@niuniucosww5｜高质量C圈外围找@QiYudiyiWw｜橙子主营北上广深@siyanmiyu｜靠谱全国外围精选@Xixi1102771｜超高端外围靠谱选@yunle999｜C圈真人真照青雨墙@Qingyu_888｜推特最佳C圈外围中介@tianxin5572",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 7,
+                "username": "miinciic"
+              },
+              {
+                "end": 38,
+                "start": 25,
+                "username": "niuniucosww5"
+              },
+              {
+                "end": 58,
+                "start": 47,
+                "username": "QiYudiyiWw"
+              },
+              {
+                "end": 77,
+                "start": 67,
+                "username": "siyanmiyu"
+              },
+              {
+                "end": 98,
+                "start": 86,
+                "username": "Xixi1102771"
+              },
+              {
+                "end": 116,
+                "start": 107,
+                "username": "yunle999"
+              },
+              {
+                "end": 137,
+                "start": 126,
+                "username": "Qingyu_888"
+              },
+              {
+                "end": 160,
+                "start": 148,
+                "username": "tianxin5572"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/riliwanji777",
+                "end": 23,
+                "expanded_url": "https://t.me/riliwanji777",
+                "start": 0,
+                "url": "https://t.co/WrOX5scUOu"
+              }
+            ]
+          }
+        },
+        "id": "1651581863851610112",
+        "location": "👇🏻金屋藏娇100%原创福利姬社区 - 💜",
+        "name": "金屋藏娇💕",
+        "pinned_tweet_id": "1827273283131355285",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1730623427126661120/5mcfmchi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1210764,
+          "following_count": 14,
+          "like_count": 168,
+          "listed_count": 1374,
+          "tweet_count": 17606
+        },
+        "url": "https://t.co/WrOX5scUOu",
+        "username": "JWCJ_kuxs",
+        "verified": true
+      }
+    ]
+  }
+}

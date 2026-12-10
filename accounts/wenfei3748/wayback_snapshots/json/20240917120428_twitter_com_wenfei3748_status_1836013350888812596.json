@@ -1,0 +1,207 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1836012973300822016"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1835705783365009779",
+    "created_at": "2024-09-17T12:04:28.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-17T13:04:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1836013350888812596"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1504295723277631489",
+          "start": 0,
+          "username": "dongxiaojie99"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/btckbagmtg",
+          "end": 49,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1836013350888812596/video/1",
+          "media_key": "7_1836012973300822016",
+          "start": 26,
+          "url": "https://t.co/BTcKbaGMTG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1836013350888812596",
+    "in_reply_to_user_id": "1504295723277631489",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1835705783365009779",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dongxiaojie99 让我操，我可是你铁粉 https://t.co/BTcKbaGMTG"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1836013350888812596].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1836013350888812596",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1836013350888812596"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 58303,
+        "height": 1280,
+        "media_key": "7_1836012973300822016",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1836012973300822016/pu/img/WH8lG5TMNB5A0cs3.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836012973300822016/pu/vid/avc1/320x568/csM7u_PW0CGcXgIq.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836012973300822016/pu/vid/avc1/480x852/ef7de67C5stlBIPY.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836012973300822016/pu/vid/avc1/720x1280/v7mZ-9Y5SE5OzqA_.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1836012973300822016/pu/pl/Dy53Wn_6Iz0_Wznl.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1504295723277631489",
+        "conversation_id": "1835705783365009779",
+        "created_at": "2024-09-16T15:42:19.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-16T16:42:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1835705783365009779"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1835705783365009779",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 184217,
+          "like_count": 241,
+          "quote_count": 0,
+          "reply_count": 153,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "你们仔细看啊，这次是真露b了"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，聊骚➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 146,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13239,
+          "following_count": 376,
+          "like_count": 19,
+          "listed_count": 41,
+          "tweet_count": 1221
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2022-03-17T03:17:55.000Z",
+        "description": "杭州人\n\n小号 @dongfupo773\n\n广告真假自辩哦！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 8,
+                "username": "dongfupo773"
+              }
+            ]
+          }
+        },
+        "id": "1504295723277631489",
+        "name": "董小姐的日常",
+        "pinned_tweet_id": "1823623017651462178",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1504297795658072067/U_UpJL-3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 129379,
+          "following_count": 28,
+          "like_count": 1419,
+          "listed_count": 147,
+          "tweet_count": 8552
+        },
+        "username": "dongxiaojie99",
+        "verified": true,
+        "withheld": {
+          "country_codes": [
+            "ID"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1837458621195866112"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1837436560867770524",
+    "created_at": "2024-09-21T11:47:50.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-21T12:47:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1837458714657480768"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1686359193744543744",
+          "start": 0,
+          "username": "Wywq736214"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/b1benyrpxl",
+          "end": 39,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1837458714657480768/video/1",
+          "media_key": "7_1837458621195866112",
+          "start": 16,
+          "url": "https://t.co/B1BenyRpxL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1837458714657480768",
+    "in_reply_to_user_id": "1686359193744543744",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1837436560867770524",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Wywq736214 爹来了 https://t.co/B1BenyRpxL"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1837458714657480768].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1837458714657480768",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1837458714657480768"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 52976,
+        "height": 1280,
+        "media_key": "7_1837458621195866112",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1837458621195866112/pu/img/Vufy4LNFRFI5Q9VT.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1837458621195866112/pu/vid/avc1/320x568/6S7kMNntID61VXgE.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1837458621195866112/pu/vid/avc1/480x852/H8hNzyz_aUNF2bRD.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1837458621195866112/pu/vid/avc1/720x1280/aqA2_LGAkhh2ec7p.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1837458621195866112/pu/pl/ge1bx3VQqrK4AIKO.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1837436532988293120"
+          ]
+        },
+        "author_id": "1686359193744543744",
+        "conversation_id": "1837436560867770524",
+        "created_at": "2024-09-21T10:19:48.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-21T11:19:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1837436560867770524"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 9,
+              "start": 6,
+              "tag": "鸡巴"
+            },
+            {
+              "end": 13,
+              "start": 10,
+              "tag": "精液"
+            },
+            {
+              "end": 18,
+              "start": 15,
+              "tag": "肉棒"
+            },
+            {
+              "end": 23,
+              "start": 20,
+              "tag": "骚货"
+            },
+            {
+              "end": 28,
+              "start": 24,
+              "tag": "反差婊"
+            },
+            {
+              "end": 32,
+              "start": 29,
+              "tag": "鸡吧"
+            },
+            {
+              "end": 36,
+              "start": 33,
+              "tag": "屌照"
+            },
+            {
+              "end": 40,
+              "start": 37,
+              "tag": "鉴屌"
+            },
+            {
+              "end": 44,
+              "start": 41,
+              "tag": "聊骚"
+            },
+            {
+              "end": 48,
+              "start": 45,
+              "tag": "撸射"
+            },
+            {
+              "end": 52,
+              "start": 49,
+              "tag": "大屌"
+            },
+            {
+              "end": 57,
+              "start": 54,
+              "tag": "反差"
+            },
+            {
+              "end": 61,
+              "start": 58,
+              "tag": "母狗"
+            },
+            {
+              "end": 66,
+              "start": 62,
+              "tag": "男菩萨"
+            },
+            {
+              "end": 70,
+              "start": 67,
+              "tag": "互看"
+            },
+            {
+              "end": 75,
+              "start": 72,
+              "tag": "处男"
+            },
+            {
+              "end": 79,
+              "start": 76,
+              "tag": "色色"
+            },
+            {
+              "end": 84,
+              "start": 80,
+              "tag": "女菩萨"
+            },
+            {
+              "end": 88,
+              "start": 85,
+              "tag": "黑丝"
+            },
+            {
+              "end": 92,
+              "start": 89,
+              "tag": "足控"
+            },
+            {
+              "end": 96,
+              "start": 93,
+              "tag": "粉鸡"
+            },
+            {
+              "end": 100,
+              "start": 97,
+              "tag": "男高"
+            },
+            {
+              "end": 104,
+              "start": 101,
+              "tag": "晨勃"
+            },
+            {
+              "end": 108,
+              "start": 105,
+              "tag": "看鸡"
+            },
+            {
+              "end": 112,
+              "start": 109,
+              "tag": "盯射"
+            },
+            {
+              "end": 116,
+              "start": 113,
+              "tag": "涩涩"
+            },
+            {
+              "end": 121,
+              "start": 118,
+              "tag": "母狗"
+            },
+            {
+              "end": 126,
+              "start": 122,
+              "tag": "反差婊"
+            },
+            {
+              "end": 130,
+              "start": 127,
+              "tag": "骚穴"
+            },
+            {
+              "end": 135,
+              "start": 131,
+              "tag": "肉便器"
+            },
+            {
+              "end": 139,
+              "start": 136,
+              "tag": "口交"
+            },
+            {
+              "end": 143,
+              "start": 140,
+              "tag": "意淫"
+            },
+            {
+              "end": 147,
+              "start": 144,
+              "tag": "精厕"
+            },
+            {
+              "end": 151,
+              "start": 148,
+              "tag": "调教"
+            },
+            {
+              "end": 155,
+              "start": 152,
+              "tag": "骚货"
+            },
+            {
+              "end": 159,
+              "start": 156,
+              "tag": "制服"
+            },
+            {
+              "end": 163,
+              "start": 160,
+              "tag": "性奴"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/djytxbu0h0",
+              "end": 187,
+              "expanded_url": "https://twitter.com/Wywq736214/status/1837436560867770524/video/1",
+              "media_key": "7_1837436532988293120",
+              "start": 164,
+              "url": "https://t.co/dJYTxBU0h0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1837436560867770524",
+        "lang": "zh",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 150,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有爸爸吗\n #鸡巴 #精液  #肉棒  #骚货 #反差婊 #鸡吧 #屌照 #鉴屌 #聊骚 #撸射 #大屌  #反差 #母狗 #男菩萨 #互看  #处男 #色色 #女菩萨 #黑丝 #足控 #粉鸡 #男高 #晨勃 #看鸡 #盯射 #涩涩  #母狗 #反差婊 #骚穴 #肉便器 #口交 #意淫 #精厕 #调教 #骚货 #制服 #性奴 https://t.co/dJYTxBU0h0"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，看大屌➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（0535青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13456,
+          "following_count": 390,
+          "like_count": 19,
+          "listed_count": 42,
+          "tweet_count": 1357
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2023-08-01T12:52:28.000Z",
+        "description": "母🐶，喜欢被语音羞辱，媚男，媚屌，屌奴，语音骂我好不好",
+        "id": "1686359193744543744",
+        "name": "Wywq",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1686359381338894336/uWa2y9iL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1095,
+          "following_count": 222,
+          "like_count": 718,
+          "listed_count": 1,
+          "tweet_count": 30
+        },
+        "username": "Wywq736214",
+        "verified": false
+      }
+    ]
+  }
+}

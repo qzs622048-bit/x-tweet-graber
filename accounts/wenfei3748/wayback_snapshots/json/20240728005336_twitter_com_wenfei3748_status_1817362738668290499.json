@@ -1,0 +1,191 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1817362337562853376"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1817243341077295355",
+    "created_at": "2024-07-28T00:53:36.000Z",
+    "edit_controls": {
+      "editable_until": "2024-07-28T01:53:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1817362738668290499"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1228842736113025024",
+          "start": 0,
+          "username": "ALLANMA07598061"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/PmdX0Ae5fr",
+          "end": 48,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1817362738668290499/video/1",
+          "media_key": "7_1817362337562853376",
+          "start": 25,
+          "url": "https://t.co/PmdX0Ae5fr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1817362738668290499",
+    "in_reply_to_user_id": "1228842736113025024",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1817243341077295355",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ALLANMA07598061 我想挑战留学生 https://t.co/PmdX0Ae5fr"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1817362738668290499].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1817362738668290499",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1817362738668290499"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 140000,
+        "height": 1280,
+        "media_key": "7_1817362337562853376",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1817362337562853376/pu/img/IWUY1yC1S3iod1zq.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1817362337562853376/pu/vid/avc1/320x568/9FiYSKVlYtwTDyU2.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1817362337562853376/pu/vid/avc1/480x852/6xjJxJvmgXpaE_K0.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1817362337562853376/pu/vid/avc1/720x1280/-JUobxS1Jho9z4_s.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1817362337562853376/pu/pl/A7PT7IVycb1jxOsR.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1228842736113025024",
+        "conversation_id": "1817243341077295355",
+        "created_at": "2024-07-27T16:59:09.000Z",
+        "edit_controls": {
+          "editable_until": "2024-07-27T17:59:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1817243341077295355"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1817243341077295355",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 89002,
+          "like_count": 223,
+          "quote_count": 0,
+          "reply_count": 253,
+          "retweet_count": 49
+        },
+        "reply_settings": "everyone",
+        "text": "婬乱留学生 \n\n听说留学生最会玩，主打一个乱！一日三餐、顿顿不一样，早餐吃国产、午餐大白棒、晚餐必须大黑棒！\n不仅学到了新知识，还开了洋荤！\n\n快快快！让我们见见世面吧……"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉（接推广版）男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。研三体育生哥哥下学期博一了，卖点自录粗口大🐔，qq 2561909745 微信：zxy20090908yu 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 149,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11233,
+          "following_count": 276,
+          "like_count": 16,
+          "listed_count": 33,
+          "tweet_count": 818
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2020-02-16T00:45:24.000Z",
+        "description": "",
+        "id": "1228842736113025024",
+        "location": "Porto Alegre, Brazil",
+        "name": "涩批大赛",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1798052894631153664/Gn8l7Wi__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6720,
+          "following_count": 58,
+          "like_count": 1,
+          "listed_count": 12,
+          "tweet_count": 42
+        },
+        "username": "ALLANMA07598061",
+        "verified": true
+      }
+    ]
+  }
+}

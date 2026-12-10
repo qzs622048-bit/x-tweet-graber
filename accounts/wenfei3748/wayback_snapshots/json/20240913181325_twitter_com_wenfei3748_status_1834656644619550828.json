@@ -1,0 +1,595 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1834656432316465154",
+        "7_1834656432190636032",
+        "7_1834656432182247425",
+        "7_1834656432182247427"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1834656644619550828",
+    "created_at": "2024-09-13T18:13:25.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-13T19:13:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "1834656644619550828"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 34,
+          "start": 31,
+          "tag": "青岛"
+        },
+        {
+          "end": 38,
+          "start": 35,
+          "tag": "烟台"
+        },
+        {
+          "end": 42,
+          "start": 39,
+          "tag": "济南"
+        },
+        {
+          "end": 46,
+          "start": 43,
+          "tag": "山东"
+        },
+        {
+          "end": 50,
+          "start": 47,
+          "tag": "女高"
+        },
+        {
+          "end": 55,
+          "start": 52,
+          "tag": "反差"
+        },
+        {
+          "end": 62,
+          "start": 57,
+          "tag": "女大学生"
+        },
+        {
+          "end": 69,
+          "start": 65,
+          "tag": "体育生"
+        },
+        {
+          "end": 73,
+          "start": 70,
+          "tag": "反差"
+        },
+        {
+          "end": 79,
+          "start": 74,
+          "tag": "反差女大"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 91,
+          "id": "1252372982",
+          "start": 82,
+          "username": "007share"
+        },
+        {
+          "end": 105,
+          "id": "1427499053227466756",
+          "start": 93,
+          "username": "wqganenshi_"
+        },
+        {
+          "end": 117,
+          "id": "1359532608334356483",
+          "start": 108,
+          "username": "RR750918"
+        },
+        {
+          "end": 128,
+          "id": "1606662101275414528",
+          "start": 119,
+          "username": "euteeeee"
+        },
+        {
+          "end": 141,
+          "id": "1083283299756175361",
+          "start": 130,
+          "username": "cuteeeee11"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rusfulnwrx",
+          "end": 165,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1834656644619550828/video/1",
+          "media_key": "7_1834656432316465154",
+          "start": 142,
+          "url": "https://t.co/rUSfuLnWrX"
+        },
+        {
+          "display_url": "pic.x.com/rusfulnwrx",
+          "end": 165,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1834656644619550828/video/1",
+          "media_key": "7_1834656432190636032",
+          "start": 142,
+          "url": "https://t.co/rUSfuLnWrX"
+        },
+        {
+          "display_url": "pic.x.com/rusfulnwrx",
+          "end": 165,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1834656644619550828/video/1",
+          "media_key": "7_1834656432182247425",
+          "start": 142,
+          "url": "https://t.co/rUSfuLnWrX"
+        },
+        {
+          "display_url": "pic.x.com/rusfulnwrx",
+          "end": 165,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1834656644619550828/video/1",
+          "media_key": "7_1834656432182247427",
+          "start": 142,
+          "url": "https://t.co/rUSfuLnWrX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1834656644619550828",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "美好的肉体需要分享，分享给有需要的人。只是一个男菩萨而已。  #青岛 #烟台 #济南 #山东 #女高  #反差  #女大学生   #体育生 #反差 #反差女大  \n@007share  @wqganenshi_   @RR750918 \n@euteeeee \n@cuteeeee11 https://t.co/rUSfuLnWrX"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1834656644619550828].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1834656644619550828",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1834656644619550828"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 27835,
+        "height": 720,
+        "media_key": "7_1834656432316465154",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1834656432316465154/pu/img/cLeRDsm0zm-r4Q1u.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432316465154/pu/vid/avc1/480x270/56uA44x7dsFXuxZo.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432316465154/pu/vid/avc1/640x360/XljFa09CjNjNQ_Gc.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432316465154/pu/vid/avc1/1280x720/MnhSrekTIEYl_ISy.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432316465154/pu/pl/z5LGrEC9ziozEbhq.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 45601,
+        "height": 720,
+        "media_key": "7_1834656432190636032",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1834656432190636032/pu/img/sp0sLD99KsLel9u1.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432190636032/pu/vid/avc1/480x270/KkqBDvu8qd5HCF4x.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432190636032/pu/vid/avc1/640x360/GMDGgjh4QCtppsOr.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432190636032/pu/vid/avc1/1280x720/HSQWnpBLPJ9913LM.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432190636032/pu/pl/dMcYP63KLtuwWCIq.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 53470,
+        "height": 720,
+        "media_key": "7_1834656432182247425",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1834656432182247425/pu/img/-Iy8V7WoUQECa3IF.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432182247425/pu/vid/avc1/480x270/5DTDnyMIfzrrMEWu.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432182247425/pu/vid/avc1/640x360/H1RGzIwI9ea7YB5-.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432182247425/pu/vid/avc1/1280x720/NBEJLS84rKuhKY8T.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432182247425/pu/pl/Adjw69pBOHq7M1f9.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 27101,
+        "height": 720,
+        "media_key": "7_1834656432182247427",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1834656432182247427/pu/img/7NDEbnA4PNIY8IpS.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432182247427/pu/vid/avc1/480x270/vrBRZv_o627_pbMS.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432182247427/pu/vid/avc1/640x360/F1rv5od_RIdTmbrm.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432182247427/pu/vid/avc1/1280x720/8HAc3HMdE3ikq2d4.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1834656432182247427/pu/pl/35O4IGz0TGBQkBs9.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "➕微信wenfei3748 ➕小号qq2561909745，找女固炮，付费也不玩男，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 122,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13102,
+          "following_count": 362,
+          "like_count": 18,
+          "listed_count": 39,
+          "tweet_count": 1155
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2013-03-08T18:00:46.000Z",
+        "description": "#老粉回归 分享美好 🔞#树洞真人搞黄圈子 #关注投稿每日转推 推文中 @007share 就转/投稿私信入群👇 另一个我 @xx007share/代发推荐版 @006share",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 0,
+                "tag": "老粉回归"
+              },
+              {
+                "end": 21,
+                "start": 12,
+                "tag": "树洞真人搞黄圈子"
+              },
+              {
+                "end": 31,
+                "start": 22,
+                "tag": "关注投稿每日转推"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 45,
+                "start": 36,
+                "username": "007share"
+              },
+              {
+                "end": 73,
+                "start": 62,
+                "username": "xx007share"
+              },
+              {
+                "end": 89,
+                "start": 80,
+                "username": "006share"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/gaozhenshe007",
+                "end": 23,
+                "expanded_url": "https://t.me/gaozhenshe007",
+                "start": 0,
+                "url": "https://t.co/FbRUm9ueeh"
+              }
+            ]
+          }
+        },
+        "id": "1252372982",
+        "location": "同好交流电报群",
+        "name": "007𝕏🟡（转推版）",
+        "pinned_tweet_id": "1761031204864999810",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1754128487634411520/eQEHUU7D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28048,
+          "following_count": 64,
+          "like_count": 391,
+          "listed_count": 75,
+          "tweet_count": 11772
+        },
+        "url": "https://t.co/FbRUm9ueeh",
+        "username": "007share",
+        "verified": true
+      },
+      {
+        "created_at": "2021-08-17T05:14:45.000Z",
+        "description": "NSFW18+ ｜接投稿！！！投稿格式：@wqganenshi_中文翻译：wq感恩石_|超1天没转私我｜#进出可关注｜💗每日大賽💗請求出戰@MEIRI_DAZUOZHAN💗 ｜🥇认证线下全国安排👉🏻@jinchencos18｜🏆简介位招商",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 58,
+                "start": 52,
+                "tag": "进出可关注"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 32,
+                "start": 20,
+                "username": "wqganenshi_"
+              },
+              {
+                "end": 85,
+                "start": 69,
+                "username": "MEIRI_DAZUOZHAN"
+              },
+              {
+                "end": 112,
+                "start": 99,
+                "username": "jinchencos18"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+gULO_xwx1Jo0M…",
+                "end": 23,
+                "expanded_url": "https://t.me/+gULO_xwx1Jo0M2Rl",
+                "start": 0,
+                "url": "https://t.co/BLtUTCdvtV"
+              }
+            ]
+          }
+        },
+        "id": "1427499053227466756",
+        "location": "有稿投💨💦小群👇",
+        "name": "有稿投😁（接推广）",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1482978871964225537/zQoKqgXc_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 261962,
+          "following_count": 74,
+          "like_count": 32414,
+          "listed_count": 363,
+          "tweet_count": 26321
+        },
+        "url": "https://t.co/BLtUTCdvtV",
+        "username": "wqganenshi_",
+        "verified": false,
+        "withheld": {
+          "country_codes": [
+            "ID"
+          ]
+        }
+      },
+      {
+        "created_at": "2021-02-10T16:00:18.000Z",
+        "description": "真假自辨，擦亮眼睛（关注+发文@）",
+        "id": "1359532608334356483",
+        "name": "寒先森🇨🇳［关注+推文@］出号",
+        "pinned_tweet_id": "1791014050131832926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1614597667065323523/O2poZF0o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40102,
+          "following_count": 196,
+          "like_count": 1419,
+          "listed_count": 115,
+          "tweet_count": 29612
+        },
+        "username": "RR750918",
+        "verified": false,
+        "withheld": {
+          "country_codes": [
+            "ID"
+          ]
+        }
+      },
+      {
+        "created_at": "2022-12-24T14:44:38.000Z",
+        "description": "接原创投稿 初次投稿需视频举牌验证：@cuteeeee11 @euteeeee #进出可关注｜＃商业合作请私信",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 46,
+                "start": 40,
+                "tag": "进出可关注"
+              },
+              {
+                "end": 55,
+                "start": 47,
+                "tag": "商业合作请私信"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 29,
+                "start": 18,
+                "username": "cuteeeee11"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "euteeeee"
+              }
+            ]
+          }
+        },
+        "id": "1606662101275414528",
+        "name": "大麋鹿🦌原创转推",
+        "pinned_tweet_id": "1834612015958249482",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1687300119518167040/YDQ8S-Yz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 92206,
+          "following_count": 316,
+          "like_count": 1083,
+          "listed_count": 218,
+          "tweet_count": 7931
+        },
+        "username": "euteeeee",
+        "verified": true,
+        "withheld": {
+          "country_codes": [
+            "ID"
+          ]
+        }
+      },
+      {
+        "created_at": "2019-01-10T08:43:59.000Z",
+        "description": "接原创投稿 初次投稿需视频举牌验证：@cuteeeee11 @euteeeee #转推 |#原创转推|#进出可关注｜＃商业合作请私信",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 43,
+                "start": 40,
+                "tag": "转推"
+              },
+              {
+                "end": 50,
+                "start": 45,
+                "tag": "原创转推"
+              },
+              {
+                "end": 57,
+                "start": 51,
+                "tag": "进出可关注"
+              },
+              {
+                "end": 66,
+                "start": 58,
+                "tag": "商业合作请私信"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 29,
+                "start": 18,
+                "username": "cuteeeee11"
+              },
+              {
+                "end": 39,
+                "start": 30,
+                "username": "euteeeee"
+              }
+            ]
+          }
+        },
+        "id": "1083283299756175361",
+        "name": "小麋鹿🦌",
+        "pinned_tweet_id": "1832607785361797136",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1529474131002937344/9T_CgK7I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 145829,
+          "following_count": 688,
+          "like_count": 1878,
+          "listed_count": 449,
+          "tweet_count": 19702
+        },
+        "username": "cuteeeee11",
+        "verified": true
+      }
+    ]
+  }
+}

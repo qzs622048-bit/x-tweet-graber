@@ -1,0 +1,204 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1788539804571111424"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1788433281937207399",
+    "created_at": "2024-05-09T12:02:09.000Z",
+    "edit_controls": {
+      "editable_until": "2024-05-09T13:02:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1788539957440856153"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1770743901055229952",
+          "start": 0,
+          "username": "Baibaieveonly1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/qXquCtZosK",
+          "end": 44,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1788539957440856153/video/1",
+          "media_key": "7_1788539804571111424",
+          "start": 21,
+          "url": "https://t.co/qXquCtZosK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1788539957440856153",
+    "in_reply_to_user_id": "1770743901055229952",
+    "lang": "ja",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1788433281937207399",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Baibaieveonly1 体育生在 https://t.co/qXquCtZosK"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1788539957440856153].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1788539957440856153",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1788539957440856153"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 138165,
+        "height": 1280,
+        "media_key": "7_1788539804571111424",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1788539804571111424/pu/img/a6aBbfIdgBEbWtqY.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1788539804571111424/pu/vid/avc1/320x568/tTQltdxoZ6EGcvIP.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1788539804571111424/pu/vid/avc1/480x852/nurpjOkwY1o80VHi.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1788539804571111424/pu/vid/avc1/720x1280/ME8g9VmyvQbfeoDE.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1788539804571111424/pu/pl/_3Tktk7ixuZoiCaX.m3u8?tag=12&container=cmaf"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1788433272726532096"
+          ]
+        },
+        "author_id": "1770743901055229952",
+        "conversation_id": "1788433281937207399",
+        "created_at": "2024-05-09T04:58:16.000Z",
+        "edit_controls": {
+          "editable_until": "2024-05-09T05:58:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1788433281937207399"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.twitter.com/cuH8KuJ8VB",
+              "end": 52,
+              "expanded_url": "https://twitter.com/Baibaieveonly1/status/1788433281937207399/photo/1",
+              "media_key": "3_1788433272726532096",
+              "start": 29,
+              "url": "https://t.co/cuH8KuJ8VB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1788433281937207399",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 19590,
+          "like_count": 213,
+          "quote_count": 5,
+          "reply_count": 34,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "我路过纯理科班/一堆体育生/啥也不做干站在走廊的男生时： https://t.co/cuH8KuJ8VB"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "找女固炮，不操男，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，今年硕士毕业，兼职卖点自录粗口大🐔，qq 1643191907 微信：zxy20090908yu 语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，只找固，喜欢无经验的女生，也接语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 149,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6168,
+          "following_count": 117,
+          "like_count": 12,
+          "listed_count": 16,
+          "tweet_count": 367
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2024-03-21T09:27:05.000Z",
+        "description": "可怜的白白/高三/🚪100/188（区别在态度 ）无福利/老子不线下/只回复口令红包",
+        "id": "1770743901055229952",
+        "name": "白",
+        "pinned_tweet_id": "1783779193274372535",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1783131121162780672/_igaOzIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12520,
+          "following_count": 175,
+          "like_count": 192,
+          "listed_count": 22,
+          "tweet_count": 303
+        },
+        "username": "Baibaieveonly1",
+        "verified": false
+      }
+    ]
+  }
+}

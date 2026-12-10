@@ -1,0 +1,191 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1833022617995120640"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1832650573252063468",
+    "created_at": "2024-09-09T06:01:01.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-09T07:01:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1833022778934714390"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1785718884164907008",
+          "start": 0,
+          "username": "huyen9745076443"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/u06t5rp1yf",
+          "end": 40,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1833022778934714390/video/1",
+          "media_key": "7_1833022617995120640",
+          "start": 17,
+          "url": "https://t.co/U06t5Rp1Yf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1833022778934714390",
+    "in_reply_to_user_id": "1785718884164907008",
+    "lang": "qme",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1832650573252063468",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@huyen9745076443 https://t.co/U06t5Rp1Yf"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1833022778934714390].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1833022778934714390",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1833022778934714390"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 96538,
+        "height": 720,
+        "media_key": "7_1833022617995120640",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1833022617995120640/pu/img/FIrUMUhG3IZIxEsg.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1833022617995120640/pu/vid/avc1/480x270/BoCUyJzQX0BE-PnP.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1833022617995120640/pu/vid/avc1/640x360/sqbXsLqpHqofNluF.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1833022617995120640/pu/vid/avc1/1280x720/-C6ueLjXvqm-D5hs.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1833022617995120640/pu/pl/S72BekiiymjyPvmA.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1785718884164907008",
+        "conversation_id": "1832650573252063468",
+        "created_at": "2024-09-08T05:22:00.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-08T06:22:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1832650573252063468"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1832650573252063468",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 115034,
+          "like_count": 240,
+          "quote_count": 0,
+          "reply_count": 77,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在宿舍自慰   想看鸡巴"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉找女固炮，男勿扰，青岛上学，家烟台，身高183腹肌帅哥。98年在读体育研究生，卖点自录粗口大🐔，qq 2561909745微信：wenfei3748 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 145,
+                "start": 135,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12979,
+          "following_count": 344,
+          "like_count": 18,
+          "listed_count": 37,
+          "tweet_count": 1086
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2024-05-01T17:12:33.000Z",
+        "description": "处",
+        "id": "1785718884164907008",
+        "name": "芋圆",
+        "pinned_tweet_id": "1805832015616335916",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1830886181208309763/f_Bvuydl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1242,
+          "following_count": 8,
+          "like_count": 42,
+          "listed_count": 1,
+          "tweet_count": 7
+        },
+        "username": "huyen9745076443",
+        "verified": false
+      }
+    ]
+  }
+}

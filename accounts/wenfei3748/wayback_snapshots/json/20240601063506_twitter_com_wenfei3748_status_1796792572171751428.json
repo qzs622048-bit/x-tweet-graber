@@ -1,0 +1,203 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1796792474469556224"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1796550124912734275",
+    "created_at": "2024-06-01T06:35:06.000Z",
+    "edit_controls": {
+      "editable_until": "2024-06-01T07:35:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1796792572171751428"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1651256176984866816",
+          "start": 0,
+          "username": "yb230806"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/aYpSO572bD",
+          "end": 41,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1796792572171751428/video/1",
+          "media_key": "7_1796792474469556224",
+          "start": 18,
+          "url": "https://t.co/aYpSO572bD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1796792572171751428",
+    "in_reply_to_user_id": "1651256176984866816",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1796550124912734275",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yb230806 直接看着我的喷 https://t.co/aYpSO572bD"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1796792572171751428].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1796792572171751428",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1796792572171751428"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 52010,
+        "height": 1280,
+        "media_key": "7_1796792474469556224",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1796792474469556224/pu/img/0eX2yAudDvBRNAAH.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796792474469556224/pu/vid/avc1/320x568/jGE0gb33XS6F5Y4w.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796792474469556224/pu/vid/avc1/480x852/naZHamBCZoJ4PCUg.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796792474469556224/pu/vid/avc1/720x1280/2MxbfoACOS7p0geS.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1796792474469556224/pu/pl/FwCJxDdNEhfIZ9Pz.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1796550118608609280"
+          ]
+        },
+        "author_id": "1651256176984866816",
+        "conversation_id": "1796550124912734275",
+        "created_at": "2024-05-31T14:31:42.000Z",
+        "edit_controls": {
+          "editable_until": "2024-05-31T15:31:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1796550124912734275"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.twitter.com/003hoqBgJU",
+              "end": 27,
+              "expanded_url": "https://twitter.com/yb230806/status/1796550124912734275/photo/1",
+              "media_key": "3_1796550118608609280",
+              "start": 4,
+              "url": "https://t.co/003hoqBgJU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1796550124912734275",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20314,
+          "like_count": 112,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🥵🥵🥵 https://t.co/003hoqBgJU"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "找女固炮，不操男，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，今年硕士毕业，兼职卖点自录粗口大🐔，qq 1643191907  微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，只找固，喜欢无经验的女生，也接语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 146,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8166,
+          "following_count": 162,
+          "like_count": 12,
+          "listed_count": 19,
+          "tweet_count": 509
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2023-04-26T16:05:35.000Z",
+        "description": "仅记录生活",
+        "id": "1651256176984866816",
+        "name": "在桃公主💗",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1794384687684845568/9BkaoTh__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 562,
+          "following_count": 142,
+          "like_count": 164,
+          "listed_count": 1,
+          "tweet_count": 36
+        },
+        "username": "yb230806",
+        "verified": false
+      }
+    ]
+  }
+}

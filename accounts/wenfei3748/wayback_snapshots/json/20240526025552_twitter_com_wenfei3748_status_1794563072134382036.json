@@ -1,0 +1,203 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1794562946473021440"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1794337096418938933",
+    "created_at": "2024-05-26T02:55:52.000Z",
+    "edit_controls": {
+      "editable_until": "2024-05-26T03:55:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1794563072134382036"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "83616362",
+          "start": 0,
+          "username": "YYSG88"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/RdbL80mozr",
+          "end": 31,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1794563072134382036/video/1",
+          "media_key": "7_1794562946473021440",
+          "start": 8,
+          "url": "https://t.co/RdbL80mozr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1794563072134382036",
+    "in_reply_to_user_id": "83616362",
+    "lang": "qme",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1794337096418938933",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YYSG88 https://t.co/RdbL80mozr"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1794563072134382036].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1794563072134382036",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1794563072134382036"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 61345,
+        "height": 1280,
+        "media_key": "7_1794562946473021440",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1794562946473021440/pu/img/gXfyWszFynAELv7-.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1794562946473021440/pu/vid/avc1/320x568/WB7RXK7VW3Bo0BOa.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1794562946473021440/pu/vid/avc1/480x852/PNLzrUsUMFC02hCZ.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1794562946473021440/pu/vid/avc1/720x1280/SkV1FM4M4WbgrCY7.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1794562946473021440/pu/pl/j-TFuh8ehwUoZMCT.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "83616362",
+        "conversation_id": "1794337096418938933",
+        "created_at": "2024-05-25T11:57:55.000Z",
+        "edit_controls": {
+          "editable_until": "2024-05-25T12:57:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1794337096418938933"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1794337096418938933",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 41,
+          "impression_count": 167766,
+          "like_count": 87,
+          "quote_count": 0,
+          "reply_count": 133,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "兄弟们把管子拿出来准备好，\n\n我要让我的“片家军”上才艺了 ！"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "找女固炮，不操男，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，今年硕士毕业，兼职卖点自录粗口大🐔，qq 1643191907 微信：zxy20090908yu 语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，只找固，喜欢无经验的女生，也接语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 149,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7588,
+          "following_count": 146,
+          "like_count": 11,
+          "listed_count": 19,
+          "tweet_count": 449
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2009-10-19T14:52:37.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/zousifangbx",
+                "end": 23,
+                "expanded_url": "https://x.com/zousifangbx",
+                "start": 0,
+                "url": "https://t.co/rRTzKiUCyf"
+              }
+            ]
+          }
+        },
+        "id": "83616362",
+        "location": "今晚还导吗？",
+        "name": "夜夜笙歌",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766833543123226624/zbmbpRZF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39331,
+          "following_count": 14,
+          "like_count": 9,
+          "listed_count": 75,
+          "tweet_count": 6
+        },
+        "url": "https://t.co/rRTzKiUCyf",
+        "username": "YYSG88",
+        "verified": true
+      }
+    ]
+  }
+}

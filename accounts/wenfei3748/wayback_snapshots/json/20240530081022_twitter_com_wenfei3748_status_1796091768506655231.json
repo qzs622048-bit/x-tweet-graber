@@ -1,0 +1,206 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1796091593461747712"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1795759722252939606",
+    "created_at": "2024-05-30T08:10:22.000Z",
+    "edit_controls": {
+      "editable_until": "2024-05-30T09:10:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1796091768506655231"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1074863756377763845",
+          "start": 0,
+          "username": "shiyi2138"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/aZvhuO4Xof",
+          "end": 34,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1796091768506655231/video/1",
+          "media_key": "7_1796091593461747712",
+          "start": 11,
+          "url": "https://t.co/aZvhuO4Xof"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1796091768506655231",
+    "in_reply_to_user_id": "1074863756377763845",
+    "lang": "qme",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1795759722252939606",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@shiyi2138 https://t.co/aZvhuO4Xof"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1796091768506655231].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1796091768506655231",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1796091768506655231"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 140006,
+        "height": 1280,
+        "media_key": "7_1796091593461747712",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1796091593461747712/pu/img/MMlCE-882Z-hTVQU.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796091593461747712/pu/vid/avc1/320x568/CwUUKP30Ex8ABeJo.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796091593461747712/pu/vid/avc1/480x852/eb3dn3kjcSwFlt5P.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796091593461747712/pu/vid/avc1/720x1280/1dv0vCeAF39Bllxd.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1796091593461747712/pu/pl/HfZwjDd9DmYwCavu.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1074863756377763845",
+        "conversation_id": "1795759722252939606",
+        "created_at": "2024-05-29T10:10:56.000Z",
+        "edit_controls": {
+          "editable_until": "2024-05-29T11:10:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1795759722252939606"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1795759722252939606",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 79156,
+          "like_count": 982,
+          "quote_count": 0,
+          "reply_count": 944,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "谁还要我自慰视频撸一下的！点赞扣111直接私我 秒回！秒回"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "找女固炮，不操男，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，今年硕士毕业，兼职卖点自录粗口大🐔，qq 2561909745微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，只找固，喜欢无经验的女生，也接语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 154,
+                "start": 144,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7955,
+          "following_count": 156,
+          "like_count": 12,
+          "listed_count": 19,
+          "tweet_count": 481
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2018-12-18T03:07:44.000Z",
+        "description": "无聊中上x来玩，发现这里可以约拍挺好玩的 #无门槛 #免费约~~~不点关注不约不回信息噢",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 25,
+                "start": 21,
+                "tag": "无门槛"
+              },
+              {
+                "end": 30,
+                "start": 26,
+                "tag": "免费约"
+              }
+            ]
+          }
+        },
+        "id": "1074863756377763845",
+        "location": "9.58km",
+        "name": "顾诗怡",
+        "pinned_tweet_id": "1795759722252939606",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1792366794365440000/vOI2G3LH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1913,
+          "following_count": 0,
+          "like_count": 24,
+          "listed_count": 1,
+          "tweet_count": 29
+        },
+        "username": "shiyi2138",
+        "verified": false
+      }
+    ]
+  }
+}

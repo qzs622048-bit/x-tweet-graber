@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1837543171313881090"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1837316321937424634",
+    "created_at": "2024-09-21T17:23:47.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-21T18:23:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1837543260962935278"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1291988176496545792",
+          "start": 0,
+          "username": "Vox35112635"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ct4eelrnev",
+          "end": 43,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1837543260962935278/video/1",
+          "media_key": "7_1837543171313881090",
+          "start": 20,
+          "url": "https://t.co/cT4EELrneV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1837543260962935278",
+    "in_reply_to_user_id": "1291988176496545792",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1837316321937424634",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Vox35112635 毛遂自荐一下 https://t.co/cT4EELrneV"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1837543260962935278].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1837543260962935278",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1837543260962935278"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 44035,
+        "height": 1280,
+        "media_key": "7_1837543171313881090",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1837543171313881090/pu/img/qu-fB-I6Nb3t2uUR.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1837543171313881090/pu/vid/avc1/320x568/aat8_uhdpjxBX-c2.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1837543171313881090/pu/vid/avc1/480x852/h3sI_k-EJYb2OhaW.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1837543171313881090/pu/vid/avc1/720x1280/1Hp6KzmSuehYsasn.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1837543171313881090/pu/pl/opbcDeV2CxhXpAGF.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1291988176496545792",
+        "conversation_id": "1837316321937424634",
+        "created_at": "2024-09-21T02:22:01.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-21T03:22:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1837316321937424634"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1837316321937424634",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1307,
+          "impression_count": 1061619,
+          "like_count": 4067,
+          "quote_count": 4,
+          "reply_count": 463,
+          "retweet_count": 258
+        },
+        "reply_settings": "everyone",
+        "text": "大家推荐点好看的博主狠狠去关注！！"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，看大屌➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（0535青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13481,
+          "following_count": 392,
+          "like_count": 19,
+          "listed_count": 42,
+          "tweet_count": 1363
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2020-08-08T06:42:48.000Z",
+        "description": "抖音号：32625516049/没有小红书/现在会接一点有偿转发/付费线上交友委托/加vx随缘给门槛就好了/开了一家影视传媒公司有拍摄业务可以联系我/精品超A运动鞋，厂家直销@witness73859266",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 87,
+                "username": "witness73859266"
+              }
+            ]
+          }
+        },
+        "id": "1291988176496545792",
+        "location": "沙发床上",
+        "name": "跑调的毕加索",
+        "pinned_tweet_id": "1836989859275354542",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1523690111569117190/MeBry_Ku_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 193825,
+          "following_count": 512,
+          "like_count": 508,
+          "listed_count": 235,
+          "tweet_count": 10864
+        },
+        "username": "Vox35112635",
+        "verified": true
+      }
+    ]
+  }
+}

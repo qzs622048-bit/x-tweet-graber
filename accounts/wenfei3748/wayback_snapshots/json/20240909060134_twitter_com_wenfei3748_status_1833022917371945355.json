@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1833022873369546752"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1832832938733641981",
+    "created_at": "2024-09-09T06:01:34.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-09T07:01:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1833022917371945355"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1786001842931191808",
+          "start": 0,
+          "username": "naitang26"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dcacnxufuc",
+          "end": 34,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1833022917371945355/video/1",
+          "media_key": "7_1833022873369546752",
+          "start": 11,
+          "url": "https://t.co/dCAcNXUfUC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1833022917371945355",
+    "in_reply_to_user_id": "1786001842931191808",
+    "lang": "qme",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1832832938733641981",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@naitang26 https://t.co/dCAcNXUfUC"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1833022917371945355].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1833022917371945355",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1833022917371945355"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30945,
+        "height": 720,
+        "media_key": "7_1833022873369546752",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1833022873369546752/pu/img/8Pqlu3XsPaarqtfN.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1833022873369546752/pu/vid/avc1/480x270/DaHbZOrwqFE-zO0l.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1833022873369546752/pu/vid/avc1/640x360/9t8P3hnZD_iljcY_.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1833022873369546752/pu/vid/avc1/1280x720/QetCDaD2gWYOtrpi.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1833022873369546752/pu/pl/1x6XLwQZ6FisxmP6.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1786001842931191808",
+        "conversation_id": "1832832938733641981",
+        "created_at": "2024-09-08T17:26:39.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-08T18:26:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1832832938733641981"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1832832938733641981",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 68532,
+          "like_count": 62,
+          "quote_count": 0,
+          "reply_count": 55,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想看看大牛子"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉找女固炮，男勿扰，青岛上学，家烟台，身高183腹肌帅哥。98年在读体育研究生，卖点自录粗口大🐔，qq 2561909745微信：wenfei3748 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 145,
+                "start": 135,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12979,
+          "following_count": 344,
+          "like_count": 18,
+          "listed_count": 37,
+          "tweet_count": 1088
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2024-05-02T11:56:47.000Z",
+        "description": "记录日常生活碎片，喜欢淫趴/精液护肤/喜欢男人，没有任何小号 #约我线下免费",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 38,
+                "start": 31,
+                "tag": "约我线下免费"
+              }
+            ]
+          }
+        },
+        "id": "1786001842931191808",
+        "name": "小小小奶糖",
+        "pinned_tweet_id": "1832683444435857762",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1806882126731567104/3e1pOvMP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1845,
+          "following_count": 0,
+          "like_count": 25,
+          "listed_count": 1,
+          "tweet_count": 80
+        },
+        "username": "naitang26",
+        "verified": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1820009491439783936"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1819997044859113856",
+    "created_at": "2024-08-04T08:11:24.000Z",
+    "edit_controls": {
+      "editable_until": "2024-08-04T09:11:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1820009628274659794"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1729387981738520576",
+          "start": 0,
+          "username": "GovinduBes83800"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/nsWU4X1nlU",
+          "end": 62,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1820009628274659794/video/1",
+          "media_key": "7_1820009491439783936",
+          "start": 39,
+          "url": "https://t.co/nsWU4X1nlU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1820009628274659794",
+    "in_reply_to_user_id": "1729387981738520576",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1819997044859113856",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GovinduBes83800 只与已婚少妇在车里车震过一次，有且仅有一次 https://t.co/nsWU4X1nlU"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1820009628274659794].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1820009628274659794",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1820009628274659794"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 77933,
+        "height": 720,
+        "media_key": "7_1820009491439783936",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1820009491439783936/pu/img/VYAqrm5EKURNUDPg.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1820009491439783936/pu/vid/avc1/480x270/bvoo34rFKw5JXYP6.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1820009491439783936/pu/vid/avc1/640x360/KBx2tsCyw7SV1CCd.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1820009491439783936/pu/vid/avc1/1280x720/XfhxaQ_9SAoyYy6G.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1820009491439783936/pu/pl/pNMn2Gt6UtfFYhmh.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729387981738520576",
+        "conversation_id": "1819997044859113856",
+        "created_at": "2024-08-04T07:21:24.000Z",
+        "edit_controls": {
+          "editable_until": "2024-08-04T08:21:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1819997044859113856"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1819997044859113856",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4850,
+          "like_count": 189,
+          "quote_count": 0,
+          "reply_count": 228,
+          "retweet_count": 50
+        },
+        "reply_settings": "everyone",
+        "text": "少妇野战车震\n\n车震都是在豪车前提下，少妇美女才愿意玩\n能陪你野外车震，要么你钱威强，要么吊大帅气\n那种怕被看到，又希冀有人窥视的感觉真的那么爽吗\n野战要带上蚊香哦，被蚊子叮着鸡巴和小穴就不太好了\n晒晒这些紧张、让人热血沸腾的视频吧\n\n冲冲～"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉（接推广版）男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。研三体育生哥哥下学期博一了，卖点自录粗口大🐔，qq 2561909745 微信：zxy20090908yu 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 149,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11767,
+          "following_count": 306,
+          "like_count": 16,
+          "listed_count": 33,
+          "tweet_count": 864
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2023-11-28T06:33:33.000Z",
+        "description": "",
+        "id": "1729387981738520576",
+        "name": "经典大赛",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1779126221944602624/GIuy2OF6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2956,
+          "following_count": 24,
+          "like_count": 0,
+          "listed_count": 8,
+          "tweet_count": 60
+        },
+        "username": "GovinduBes83800",
+        "verified": false
+      }
+    ]
+  }
+}

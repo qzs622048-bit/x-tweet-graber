@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1820126720542068736"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1819691189525692539",
+    "created_at": "2024-08-04T15:57:32.000Z",
+    "edit_controls": {
+      "editable_until": "2024-08-04T16:57:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1820126937295319536"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "28940967",
+          "start": 0,
+          "username": "lidangzzz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/leF09brTS4",
+          "end": 34,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1820126937295319536/video/1",
+          "media_key": "7_1820126720542068736",
+          "start": 11,
+          "url": "https://t.co/leF09brTS4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1820126937295319536",
+    "in_reply_to_user_id": "28940967",
+    "lang": "qme",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1819691189525692539",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lidangzzz https://t.co/leF09brTS4"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1820126937295319536].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1820126937295319536",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1820126937295319536"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 140026,
+        "height": 1280,
+        "media_key": "7_1820126720542068736",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1820126720542068736/pu/img/NW2Ws7S2ECN1IWIT.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1820126720542068736/pu/vid/avc1/320x568/f8e0D6TaJbB-hzl6.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1820126720542068736/pu/vid/avc1/480x852/Y5P6hZ5rcI_O7nch.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1820126720542068736/pu/vid/avc1/720x1280/TYOJla0AItzl_F9l.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1820126720542068736/pu/pl/FbFvMN61hgH8TNP9.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "28940967",
+        "conversation_id": "1819691189525692539",
+        "created_at": "2024-08-03T11:06:02.000Z",
+        "edit_controls": {
+          "editable_until": "2024-08-03T12:06:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1819691189525692539"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1819691189525692539",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 760,
+          "impression_count": 1922099,
+          "like_count": 1101,
+          "quote_count": 0,
+          "reply_count": 382,
+          "retweet_count": 41
+        },
+        "reply_settings": "everyone",
+        "text": "进贡"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉找女固炮，男勿扰，青岛上学，家烟台，身高183腹肌帅哥。98年在读体育研究生，卖点自录粗口大🐔，qq 2561909745 微信：zxy20090908yu 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 149,
+                "start": 139,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11808,
+          "following_count": 307,
+          "like_count": 16,
+          "listed_count": 33,
+          "tweet_count": 869
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2009-04-05T04:33:19.000Z",
+        "description": "co-founder @HedgehogLabHQ @Project_DARC\n\n直接私信个人求助不会回复，私信刷屏/成人内容会拉黑，寻求帮助请付费咨询 https://t.co/u4mX2Aq4Uk ，提问前请阅读highlights、YouTube频道和往期推文。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 11,
+                "username": "HedgehogLabHQ"
+              },
+              {
+                "end": 39,
+                "start": 26,
+                "username": "Project_DARC"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "openask.me/lidangzzz",
+                "end": 100,
+                "expanded_url": "https://openask.me/lidangzzz",
+                "start": 77,
+                "url": "https://t.co/u4mX2Aq4Uk"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/lidang",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/lidang",
+                "start": 0,
+                "url": "https://t.co/R98hZRJzFO"
+              }
+            ]
+          }
+        },
+        "id": "28940967",
+        "location": "Houston, TX",
+        "name": "lidang 立党 （劝人卖房、劝人学CS计算机、劝人投美股SP500/纳斯达克100第一人）",
+        "pinned_tweet_id": "1806640806452744310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1589854626282618880/Pl_kF0yY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1484996,
+          "following_count": 2614,
+          "like_count": 22755,
+          "listed_count": 3450,
+          "tweet_count": 32446
+        },
+        "url": "https://t.co/R98hZRJzFO",
+        "username": "lidangzzz",
+        "verified": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1836777725677412352"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "id": "1129067985451118593",
+          "name": "Physical Education"
+        }
+      }
+    ],
+    "conversation_id": "1836300965164781877",
+    "created_at": "2024-09-19T14:42:26.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-19T15:42:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1836777877871948018"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1509935014795874310",
+          "start": 0,
+          "username": "dengdengabc"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ph2hso4au0",
+          "end": 48,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1836777877871948018/video/1",
+          "media_key": "7_1836777725677412352",
+          "start": 25,
+          "url": "https://t.co/Ph2hSo4aU0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1836777877871948018",
+    "in_reply_to_user_id": "1509935014795874310",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1836300965164781877",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dengdengabc 体育研究生，够不够优质 https://t.co/Ph2hSo4aU0"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1836777877871948018].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1836777877871948018",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1836777877871948018"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 81571,
+        "height": 1280,
+        "media_key": "7_1836777725677412352",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1836777725677412352/pu/img/zmAQjXLE-3SuuODs.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836777725677412352/pu/vid/avc1/320x568/4b_Eu1e2nGC_KmfW.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836777725677412352/pu/vid/avc1/480x852/VyFJmblAzzdblT_E.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836777725677412352/pu/vid/avc1/720x1280/Jjpmidji__zk9sxM.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1836777725677412352/pu/pl/qhHf3GpaFEsEHcEq.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1836300823036575744"
+          ]
+        },
+        "author_id": "1509935014795874310",
+        "conversation_id": "1836300965164781877",
+        "created_at": "2024-09-18T07:07:21.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-18T08:07:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1836300965164781877"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fsdkom1efi",
+              "end": 48,
+              "expanded_url": "https://twitter.com/dengdengabc/status/1836300965164781877/photo/1",
+              "media_key": "3_1836300823036575744",
+              "start": 25,
+              "url": "https://t.co/FSdkoM1eFi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1836300965164781877",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 15623,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 23,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "涨知识了，所以有这种绿主吗 位置黄岛 只能工作日 https://t.co/FSdkoM1eFi"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，看大屌➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（0535青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13353,
+          "following_count": 388,
+          "like_count": 19,
+          "listed_count": 41,
+          "tweet_count": 1301
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2022-04-01T16:45:47.000Z",
+        "description": "0532🚤  社区有门槛  夫妻情侣需要验证 各位都很优秀 私信的时候写全一点",
+        "id": "1509935014795874310",
+        "location": "2km",
+        "name": "岛城00后夫妻🎎筒子楼",
+        "pinned_tweet_id": "1717444209274409391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1717829196381388800/Bmo8RfPL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7850,
+          "following_count": 830,
+          "like_count": 405,
+          "listed_count": 15,
+          "tweet_count": 125
+        },
+        "username": "dengdengabc",
+        "verified": false
+      }
+    ]
+  }
+}

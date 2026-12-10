@@ -1,0 +1,241 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1796090716764172288"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1796020960895668468",
+    "created_at": "2024-05-30T08:06:35.000Z",
+    "edit_controls": {
+      "editable_until": "2024-05-30T09:06:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1796090819688214569"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "146120616",
+          "start": 0,
+          "username": "zbeye"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/uVqD8HkEN2",
+          "end": 39,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1796090819688214569/video/1",
+          "media_key": "7_1796090716764172288",
+          "start": 16,
+          "url": "https://t.co/uVqD8HkEN2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1796090819688214569",
+    "in_reply_to_user_id": "146120616",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1796020960895668468",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zbeye 体育生想干艺术生 https://t.co/uVqD8HkEN2"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1796090819688214569].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1796090819688214569",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1796090819688214569"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 95205,
+        "height": 1280,
+        "media_key": "7_1796090716764172288",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1796090716764172288/pu/img/ED8HnkmJmDiQkiNE.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796090716764172288/pu/vid/avc1/320x568/NNfH1jg2kdGUAG3o.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796090716764172288/pu/vid/avc1/480x852/gN2O2UOLShyMyUvj.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796090716764172288/pu/vid/avc1/720x1280/36Vdtb8SQL7CMjcB.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1796090716764172288/pu/pl/X3FYo9Nirxk6lVRr.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "146120616",
+        "conversation_id": "1796020960895668468",
+        "created_at": "2024-05-30T03:29:00.000Z",
+        "edit_controls": {
+          "editable_until": "2024-05-30T04:29:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1796020960895668468"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1796020960895668468",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 50182,
+          "like_count": 49,
+          "quote_count": 0,
+          "reply_count": 258,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "才艺两全的舞蹈生和艺术生\n\n这些女大生中的颜值天花板\n气质美貌才艺双全的白月光\n吸引人的不仅仅是外表的漂亮和优雅吧\n 睡不到明星，难道还睡不到这些未来的演员和明星吗\n\n厉害的，早就下手了！"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "找女固炮，不操男，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，今年硕士毕业，兼职卖点自录粗口大🐔，qq 2561909745微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，只找固，喜欢无经验的女生，也接语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 154,
+                "start": 144,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7954,
+          "following_count": 156,
+          "like_count": 12,
+          "listed_count": 19,
+          "tweet_count": 477
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2010-05-20T16:59:21.000Z",
+        "description": "魅力冻人|💯靠谱全国线下外围👉 @shuaibaowaiwei🔍极搜大片搜索想啥搜啥👉https://t.co/MSfNKS3IbJ 🥇每日大赛防走丢👉 @meirijinsai📮私言蜜语投稿👉https://t.co/ABxWs9RKyL外围总群 https://t.co/aSxQmxoZze",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 16,
+                "username": "shuaibaowaiwei"
+              },
+              {
+                "end": 89,
+                "start": 77,
+                "username": "meirijinsai"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/jisouqunzhu",
+                "end": 66,
+                "expanded_url": "https://t.me/jisouqunzhu",
+                "start": 43,
+                "url": "https://t.co/MSfNKS3IbJ"
+              },
+              {
+                "display_url": "t.me/siyanmiyu",
+                "end": 120,
+                "expanded_url": "https://t.me/siyanmiyu",
+                "start": 97,
+                "url": "https://t.co/ABxWs9RKyL"
+              },
+              {
+                "display_url": "t.me/chengzhiwaiwei",
+                "end": 148,
+                "expanded_url": "https://t.me/chengzhiwaiwei",
+                "start": 125,
+                "url": "https://t.co/aSxQmxoZze"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/dasailianmeng",
+                "end": 23,
+                "expanded_url": "https://t.me/dasailianmeng",
+                "start": 0,
+                "url": "https://t.co/Yp32QA9L6j"
+              }
+            ]
+          }
+        },
+        "id": "146120616",
+        "location": "大赛联盟交流群👉",
+        "name": "魅力冻人",
+        "pinned_tweet_id": "1790218780200845649",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1760865006890205184/wnGgpmi4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16044,
+          "following_count": 2,
+          "like_count": 121,
+          "listed_count": 57,
+          "tweet_count": 118
+        },
+        "url": "https://t.co/Yp32QA9L6j",
+        "username": "zbeye",
+        "verified": false
+      }
+    ]
+  }
+}

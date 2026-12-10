@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1833002379656249344"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1832782336179777983",
+    "created_at": "2024-09-09T04:40:01.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-09T05:40:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1833002394957005311"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1774346162235166720",
+          "start": 0,
+          "username": "simuhui1314"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mjag6o0d27",
+          "end": 42,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1833002394957005311/video/1",
+          "media_key": "7_1833002379656249344",
+          "start": 19,
+          "url": "https://t.co/Mjag6O0d27"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1833002394957005311",
+    "in_reply_to_user_id": "1774346162235166720",
+    "lang": "ja",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1832782336179777983",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@simuhui1314 青岛体育生 https://t.co/Mjag6O0d27"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1833002394957005311].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1833002394957005311",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1833002394957005311"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7230,
+        "height": 624,
+        "media_key": "7_1833002379656249344",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1833002379656249344/pu/img/YUxRx8rCtXPfVNeG.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1833002379656249344/pu/vid/avc1/320x542/moor30GA7w7_6RSU.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1833002379656249344/pu/vid/avc1/368x624/byyIfAEW1BqY7IU2.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1833002379656249344/pu/pl/cGH77awyhkrcBHSd.m3u8?tag=12"
+          }
+        ],
+        "width": 368
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1832782330076995584"
+          ]
+        },
+        "author_id": "1774346162235166720",
+        "conversation_id": "1832782336179777983",
+        "created_at": "2024-09-08T14:05:35.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-08T15:05:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1832782336179777983"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7nprcxgxvn",
+              "end": 52,
+              "expanded_url": "https://twitter.com/simuhui1314/status/1832782336179777983/photo/1",
+              "media_key": "3_1832782330076995584",
+              "start": 29,
+              "url": "https://t.co/7NprcXGxVN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1832782336179777983",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 23008,
+          "like_count": 53,
+          "quote_count": 0,
+          "reply_count": 100,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "上海高中老师 | 找个男s，喜欢的评论区留言，对方会看~ https://t.co/7NprcXGxVN"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉找女固炮，男勿扰，青岛上学，家烟台，身高183腹肌帅哥。98年在读体育研究生，卖点自录粗口大🐔，qq 2561909745微信：wenfei3748 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 145,
+                "start": 135,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12978,
+          "following_count": 344,
+          "like_count": 18,
+          "listed_count": 37,
+          "tweet_count": 1082
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2024-03-31T08:01:18.000Z",
+        "description": "字母圈圈友大本营，欢迎大家一起来交流。免费投稿，投稿请私信。",
+        "id": "1774346162235166720",
+        "name": "牛奶布丁不加咖啡",
+        "pinned_tweet_id": "1825549358206800035",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1774346355538030592/TwUaGqUR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3685,
+          "following_count": 78,
+          "like_count": 75,
+          "listed_count": 3,
+          "tweet_count": 691
+        },
+        "username": "simuhui1314",
+        "verified": false
+      }
+    ]
+  }
+}

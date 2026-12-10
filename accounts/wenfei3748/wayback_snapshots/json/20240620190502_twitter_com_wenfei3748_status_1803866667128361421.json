@@ -1,0 +1,199 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1803866622501031936"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1803821868769542581",
+    "created_at": "2024-06-20T19:05:02.000Z",
+    "edit_controls": {
+      "editable_until": "2024-06-20T20:05:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1803866667128361421"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1725572480918790145",
+          "start": 0,
+          "username": "dndn769372"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/oLT2N0Hjbj",
+          "end": 35,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1803866667128361421/video/1",
+          "media_key": "7_1803866622501031936",
+          "start": 12,
+          "url": "https://t.co/oLT2N0Hjbj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1803866667128361421",
+    "in_reply_to_user_id": "1725572480918790145",
+    "lang": "qme",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1803821868769542581",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dndn769372 https://t.co/oLT2N0Hjbj"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1803866667128361421].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1803866667128361421",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1803866667128361421"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 13735,
+        "height": 1280,
+        "media_key": "7_1803866622501031936",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1803866622501031936/pu/img/4TeOzFUln1k5vQWt.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1803866622501031936/pu/vid/avc1/320x568/mMu3cPZ64VoT0QS9.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1803866622501031936/pu/vid/avc1/480x852/2gvHeaIZQlE_M80B.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1803866622501031936/pu/vid/avc1/720x1280/-WntwW-A9lVoacKk.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1803866622501031936/pu/pl/sDzvNr8aX-wRaFeI.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1725572480918790145",
+        "conversation_id": "1803821868769542581",
+        "created_at": "2024-06-20T16:07:01.000Z",
+        "edit_controls": {
+          "editable_until": "2024-06-20T17:07:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1803821868769542581"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1803821868769542581",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13866,
+          "like_count": 33,
+          "quote_count": 1,
+          "reply_count": 60,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好久没看鸡巴大赛了，给我发点鸡巴看"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "（接推广版）男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，卖点自录粗口大🐔，qq 2561909745 微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 146,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10128,
+          "following_count": 223,
+          "like_count": 13,
+          "listed_count": 30,
+          "tweet_count": 662
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2023-11-17T17:52:03.000Z",
+        "description": "03浙师大在校生，浙师大不是浙大，我就是个臭要饭的，谁给我钱我跟谁聊，别拷打我了，小号吐槽私信的地方@doudou11722，🚪88/188/288，口令28.8私聊鉴🐔",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 62,
+                "start": 50,
+                "username": "doudou11722"
+              }
+            ]
+          }
+        },
+        "id": "1725572480918790145",
+        "name": "小暖",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1725719236772057088/moP2rFXW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 429,
+          "following_count": 12,
+          "like_count": 78,
+          "listed_count": 2,
+          "tweet_count": 194
+        },
+        "username": "dndn769372",
+        "verified": false
+      }
+    ]
+  }
+}

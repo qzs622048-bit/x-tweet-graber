@@ -1,0 +1,225 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1792369401142124544"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1792225763481235623",
+    "created_at": "2024-05-20T01:39:12.000Z",
+    "edit_controls": {
+      "editable_until": "2024-05-20T02:39:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1792369450572013628"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1480819922749976576",
+          "start": 0,
+          "username": "MeiRiDaZuoZhan"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/5SlbYB5t5M",
+          "end": 51,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1792369450572013628/video/1",
+          "media_key": "7_1792369401142124544",
+          "start": 28,
+          "url": "https://t.co/5SlbYB5t5M"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1792369450572013628",
+    "in_reply_to_user_id": "1480819922749976576",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1792225763481235623",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MeiRiDaZuoZhan 是这样玩吗，喜欢玩少妇 https://t.co/5SlbYB5t5M"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1792369450572013628].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1792369450572013628",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1792369450572013628"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 76433,
+        "height": 640,
+        "media_key": "7_1792369401142124544",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1792369401142124544/pu/img/E-D--0Yli17hW7oT.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1792369401142124544/pu/vid/avc1/320x556/89IoqAemJEmqdnWX.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1792369401142124544/pu/vid/avc1/368x640/9wOThP42VxiYIivt.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1792369401142124544/pu/pl/P3s1OsSfvIbALbL9.m3u8?tag=12&container=cmaf"
+          }
+        ],
+        "width": 368
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1480819922749976576",
+        "conversation_id": "1792225763481235623",
+        "created_at": "2024-05-19T16:08:14.000Z",
+        "edit_controls": {
+          "editable_until": "2024-05-19T17:08:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1792225763481235623"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1792225763481235623",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 121,
+          "impression_count": 521085,
+          "like_count": 230,
+          "quote_count": 1,
+          "reply_count": 475,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "手爱（ 指 J ）！\n\n说起这个，不得不提名震江湖的“加藤鹰金手指”！曾经几千女优为之倾倒，能在他手底下撑过10分钟都属罕见！听到“加藤鹰”这三个字，远在乡间的老母牛都要抖三抖！\n\n没错，这就是让女生潮喷的手法之一！G点最喜欢的方式就是按压，用两根手指抵住，连续做“过来”“过来”的勾引动作即可！"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "找女固炮，不操男，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，今年硕士毕业，兼职卖点自录粗口大🐔，qq 1643191907 微信：zxy20090908yu 语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，只找固，喜欢无经验的女生，也接语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 149,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6982,
+          "following_count": 130,
+          "like_count": 11,
+          "listed_count": 18,
+          "tweet_count": 421
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2022-01-11T08:32:50.000Z",
+        "description": "靠谱不翻车外围兼职@guoguo_ww 💯5K起高端极品约会👉@jianier_club 🎀老牌中介C圈素人线下@cos3133411047 🥇顶级高端外围认准鱼鱼@Rendor706 💥外围C圈质量最高@yeyuancos ☎️全国中端无门槛@k80503 🔥私人约会无定见人面付@migushipin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 9,
+                "username": "guoguo_ww"
+              },
+              {
+                "end": 44,
+                "start": 31,
+                "username": "jianier_club"
+              },
+              {
+                "end": 70,
+                "start": 56,
+                "username": "cos3133411047"
+              },
+              {
+                "end": 92,
+                "start": 82,
+                "username": "Rendor706"
+              },
+              {
+                "end": 112,
+                "start": 102,
+                "username": "yeyuancos"
+              },
+              {
+                "end": 129,
+                "start": 122,
+                "username": "k80503"
+              },
+              {
+                "end": 152,
+                "start": 141,
+                "username": "migushipin"
+              }
+            ]
+          }
+        },
+        "id": "1480819922749976576",
+        "location": "Los Angeles , CA",
+        "name": "每日大作战",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1613019212859211776/U5THpYAg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1624616,
+          "following_count": 4,
+          "like_count": 362,
+          "listed_count": 2765,
+          "tweet_count": 1116
+        },
+        "username": "MeiRiDaZuoZhan",
+        "verified": true
+      }
+    ]
+  }
+}

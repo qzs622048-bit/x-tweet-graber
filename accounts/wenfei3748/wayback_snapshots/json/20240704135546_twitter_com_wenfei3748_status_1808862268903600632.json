@@ -1,0 +1,210 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1808862151878266881"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1808834585473790145",
+    "created_at": "2024-07-04T13:55:46.000Z",
+    "edit_controls": {
+      "editable_until": "2024-07-04T14:55:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1808862268903600632"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1638979598779142146",
+          "start": 0,
+          "username": "qwrkk95817697"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/q9ZqaDEz1W",
+          "end": 47,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1808862268903600632/video/1",
+          "media_key": "7_1808862151878266881",
+          "start": 24,
+          "url": "https://t.co/q9ZqaDEz1W"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1808862268903600632",
+    "in_reply_to_user_id": "1638979598779142146",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1808834585473790145",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qwrkk95817697 体育生想干骚女人 https://t.co/q9ZqaDEz1W"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1808862268903600632].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1808862268903600632",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1808862268903600632"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 94701,
+        "height": 1280,
+        "media_key": "7_1808862151878266881",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1808862151878266881/pu/img/3Rv-t83WSXcBGDNu.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1808862151878266881/pu/vid/avc1/320x568/ODKiCrEWKl1ZaleM.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1808862151878266881/pu/vid/avc1/480x852/VgWHnn62qxuQW_wO.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1808862151878266881/pu/vid/avc1/720x1280/eo2I5j6YFnGOyi4w.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1808862151878266881/pu/pl/zeYCm6FU_WEDTNoi.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1638979598779142146",
+        "conversation_id": "1808834585473790145",
+        "created_at": "2024-07-04T12:05:46.000Z",
+        "edit_controls": {
+          "editable_until": "2024-07-04T13:05:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1808834585473790145"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1808834585473790145",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 7660,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 87,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "00后健身女VS体育生\n\n鲨鱼裤，网球袜，篮球鞋！\n\n当精力旺盛、身材矫健帅气体育生，遇到极品00后美女\n\n马甲线、A4腰、可以双膝过肩、反手摸肚脐，身材曲线优美的瑜伽裤健身辣妹，会发生怎样的激情碰撞呢？\n\n汇总一下，这些高素质人类男生女生，激情火热的趴趴！"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "（接推广版）男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，卖点自录粗口大🐔，qq 2561909745 微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 146,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10481,
+          "following_count": 241,
+          "like_count": 13,
+          "listed_count": 28,
+          "tweet_count": 741
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2023-03-23T19:02:58.000Z",
+        "description": "严格遵守推特规则，积极参赛！🍓每日大赛精选👉@meiridasai_11🥇每日看片分享👉 @huahun9🥇每日看片分享👉 @huahun15",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 22,
+                "username": "meiridasai_11"
+              },
+              {
+                "end": 53,
+                "start": 45,
+                "username": "huahun9"
+              },
+              {
+                "end": 71,
+                "start": 62,
+                "username": "huahun15"
+              }
+            ]
+          }
+        },
+        "id": "1638979598779142146",
+        "name": "我是个处女",
+        "pinned_tweet_id": "1808834585473790145",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1806607801160257536/Puituhym_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12,
+          "following_count": 7,
+          "like_count": 0,
+          "listed_count": 0,
+          "tweet_count": 14
+        },
+        "username": "qwrkk95817697",
+        "verified": false
+      }
+    ]
+  }
+}

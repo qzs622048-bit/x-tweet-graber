@@ -1,0 +1,207 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1837555431096700928"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1837530434160545804",
+    "created_at": "2024-09-21T18:12:32.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-21T19:12:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1837555527917953030"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1672995667210551296",
+          "start": 0,
+          "username": "kaisa11111111"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/oixmaifv9l",
+          "end": 49,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1837555527917953030/video/1",
+          "media_key": "7_1837555431096700928",
+          "start": 26,
+          "url": "https://t.co/OiXMAifv9l"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1837555527917953030",
+    "in_reply_to_user_id": "1672995667210551296",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1837530434160545804",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kaisa11111111 身材比我好，我嫉妒了 https://t.co/OiXMAifv9l"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1837555527917953030].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1837555527917953030",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1837555527917953030"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 140000,
+        "height": 544,
+        "media_key": "7_1837555431096700928",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1837555431096700928/pu/img/93Zu4oEG9J-yawyn.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1837555431096700928/pu/vid/avc1/476x270/z4wyubqKz9PWYUG2.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1837555431096700928/pu/vid/avc1/634x360/KJYWGKXPinp05to2.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1837555431096700928/pu/vid/avc1/960x544/60HV8t7VwbGnwrs4.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1837555431096700928/pu/pl/0QyfcTKRA4xoBTh-.m3u8?tag=12"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1837530422986919936"
+          ]
+        },
+        "author_id": "1672995667210551296",
+        "conversation_id": "1837530434160545804",
+        "created_at": "2024-09-21T16:32:49.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-21T17:32:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1837530434160545804"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ibh93ttbqv",
+              "end": 67,
+              "expanded_url": "https://twitter.com/kaisa11111111/status/1837530434160545804/photo/1",
+              "media_key": "3_1837530422986919936",
+              "start": 44,
+              "url": "https://t.co/ibH93TTbQV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1837530434160545804",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 36134,
+          "like_count": 712,
+          "quote_count": 0,
+          "reply_count": 25,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "其实我就是故意把裤子拉低给你看的，毕竟不扣角度怎么让你知道我身材还蛮好，吸引你注意呢？ https://t.co/ibH93TTbQV"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，看大屌➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（0535青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13485,
+          "following_count": 393,
+          "like_count": 19,
+          "listed_count": 42,
+          "tweet_count": 1374
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2023-06-25T15:50:37.000Z",
+        "description": "止于推\n\n尊重一切性别和爱好",
+        "id": "1672995667210551296",
+        "location": "墓地",
+        "name": "𝑲𝒂𝒊𝒔𝒂𝒂𝒂𝒂",
+        "pinned_tweet_id": "1834485095262310673",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1825092864864579584/vbfClpsy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8655,
+          "following_count": 222,
+          "like_count": 9687,
+          "listed_count": 33,
+          "tweet_count": 5479
+        },
+        "username": "kaisa11111111",
+        "verified": false
+      }
+    ]
+  }
+}

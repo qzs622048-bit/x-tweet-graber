@@ -1,0 +1,204 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1803215697658679296"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1802564076536803433",
+    "created_at": "2024-06-18T23:58:37.000Z",
+    "edit_controls": {
+      "editable_until": "2024-06-19T00:58:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1803215774846427434"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1555567467682217984",
+          "start": 0,
+          "username": "SmileYKi7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/jZDP9vS2Yb",
+          "end": 34,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1803215774846427434/video/1",
+          "media_key": "7_1803215697658679296",
+          "start": 11,
+          "url": "https://t.co/jZDP9vS2Yb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1803215774846427434",
+    "in_reply_to_user_id": "1555567467682217984",
+    "lang": "qme",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1802564076536803433",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SmileYKi7 https://t.co/jZDP9vS2Yb"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1803215774846427434].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1803215774846427434",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1803215774846427434"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 45003,
+        "height": 1280,
+        "media_key": "7_1803215697658679296",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1803215697658679296/pu/img/LSSZOcnIj-fA2UXQ.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1803215697658679296/pu/vid/avc1/320x568/j20ambr4rEYzwGmh.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1803215697658679296/pu/vid/avc1/480x852/Fxr-1iQRK7EUFiQ2.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1803215697658679296/pu/vid/avc1/720x1280/HC9UkyCfnobenEOi.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1803215697658679296/pu/pl/hzFOpKyoAyMoJz7P.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1802564062984974336"
+          ]
+        },
+        "author_id": "1555567467682217984",
+        "conversation_id": "1802564076536803433",
+        "created_at": "2024-06-17T04:49:00.000Z",
+        "edit_controls": {
+          "editable_until": "2024-06-17T05:49:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1802564076536803433"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.twitter.com/AwcNBQciq3",
+              "end": 28,
+              "expanded_url": "https://twitter.com/SmileYKi7/status/1802564076536803433/photo/1",
+              "media_key": "3_1802564062984974336",
+              "start": 5,
+              "url": "https://t.co/AwcNBQciq3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1802564076536803433",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 107571,
+          "like_count": 359,
+          "quote_count": 0,
+          "reply_count": 136,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "看图理解 https://t.co/AwcNBQciq3"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "（接推广版）男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，卖点自录粗口大🐔，qq 2561909745 微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 146,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10054,
+          "following_count": 220,
+          "like_count": 13,
+          "listed_count": 30,
+          "tweet_count": 640
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2022-08-05T14:52:58.000Z",
+        "description": "佛系慢热型中年阿姨～｜分享私密日常｜不约不闲聊｜喜欢有礼貌的人｜",
+        "id": "1555567467682217984",
+        "location": "♥️",
+        "name": "smile",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1792246047546458112/SdbnGX1K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2018,
+          "following_count": 14,
+          "like_count": 61,
+          "listed_count": 7,
+          "tweet_count": 372
+        },
+        "username": "SmileYKi7",
+        "verified": false
+      }
+    ]
+  }
+}

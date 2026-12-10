@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1834537813305593856"
+      ],
+      "media_source_tweet_id": [
+        "1834537953974178088"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1835160228876501483",
+    "created_at": "2024-09-15T03:34:28.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-15T04:34:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1835160228876501483"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "380237786",
+          "start": 3,
+          "username": "MNIMMM2006"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/eoowjibqpc",
+          "end": 69,
+          "expanded_url": "https://twitter.com/MNIMMM2006/status/1834537953974178088/video/1",
+          "media_key": "7_1834537813305593856",
+          "start": 46,
+          "url": "https://t.co/EoOWjibQPc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1835160228876501483",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 267
+    },
+    "referenced_tweets": [
+      {
+        "id": "1834537953974178088",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @MNIMMM2006: 十八岁的母狗肉便器你们会喜欢怎么使用啊，让它灌满精液好不好 https://t.co/EoOWjibQPc"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1835160228876501483].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1835160228876501483",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1835160228876501483"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 16346,
+        "height": 720,
+        "media_key": "7_1834537813305593856",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1834537813305593856/pu/img/NMGJxJj2Vl-QTt4c.jpg",
+        "public_metrics": {
+          "view_count": 17485
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834537813305593856/pu/vid/avc1/480x270/-OUJKGO4mB0bbrQx.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834537813305593856/pu/vid/avc1/640x360/2hzABEnu-98ieQJP.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834537813305593856/pu/vid/avc1/1280x720/17LOhRKlw1BYiJQX.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1834537813305593856/pu/pl/QHAEvhb_PoDOHMHn.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1834537813305593856"
+          ]
+        },
+        "author_id": "380237786",
+        "conversation_id": "1834537953974178088",
+        "created_at": "2024-09-13T10:21:46.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-13T11:21:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1834537953974178088"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eoowjibqpc",
+              "end": 53,
+              "expanded_url": "https://twitter.com/MNIMMM2006/status/1834537953974178088/video/1",
+              "media_key": "7_1834537813305593856",
+              "start": 30,
+              "url": "https://t.co/EoOWjibQPc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1834537953974178088",
+        "lang": "zh",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 267,
+          "impression_count": 60029,
+          "like_count": 846,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 267
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "十八岁的母狗肉便器你们会喜欢怎么使用啊，让它灌满精液好不好 https://t.co/EoOWjibQPc"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，聊骚➕小号微信wenfei3748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13117,
+          "following_count": 365,
+          "like_count": 18,
+          "listed_count": 41,
+          "tweet_count": 1179
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2011-09-26T09:37:32.000Z",
+        "description": "属性女M💃🏻留下你的精液脚印👣脾气不好有性瘾 不谈感情线下随缘，不是颜值控喜欢持久型，感觉到位可约长期 💜299R加微信，留zfb红包🧧",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "xb81.top",
+                "end": 23,
+                "expanded_url": "https://xb81.top",
+                "start": 0,
+                "url": "https://t.co/3XfGSNKySr"
+              }
+            ]
+          }
+        },
+        "id": "380237786",
+        "location": "线下报名入口👉",
+        "name": "咪妮",
+        "pinned_tweet_id": "1829575033762779638",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1829574148466589698/fHSQJjfe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3457,
+          "following_count": 0,
+          "like_count": 0,
+          "listed_count": 2,
+          "tweet_count": 10
+        },
+        "url": "https://t.co/3XfGSNKySr",
+        "username": "MNIMMM2006",
+        "verified": false
+      }
+    ]
+  }
+}

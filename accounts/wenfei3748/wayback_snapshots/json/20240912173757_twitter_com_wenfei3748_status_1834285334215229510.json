@@ -1,0 +1,210 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1834285161107914753"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1833877528462954591",
+    "created_at": "2024-09-12T17:37:57.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-12T18:37:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1834285334215229510"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1760222829667360768",
+          "start": 0,
+          "username": "MRdasai1688"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/o1rzjyqx1j",
+          "end": 50,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1834285334215229510/video/1",
+          "media_key": "7_1834285161107914753",
+          "start": 27,
+          "url": "https://t.co/o1rzjYQx1J"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1834285334215229510",
+    "in_reply_to_user_id": "1760222829667360768",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1833877528462954591",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MRdasai1688 在意淫体育生学长的鸡巴夹腿 https://t.co/o1rzjYQx1J"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1834285334215229510].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1834285334215229510",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1834285334215229510"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 139830,
+        "height": 1280,
+        "media_key": "7_1834285161107914753",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1834285161107914753/pu/img/GjCAY38wdtBWNbuT.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834285161107914753/pu/vid/avc1/320x568/bPHNJbT2DHvG2DCU.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834285161107914753/pu/vid/avc1/480x852/0sLBDc8ib_lqBheH.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1834285161107914753/pu/vid/avc1/720x1280/ljsa89LZpS4s_o90.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1834285161107914753/pu/pl/6wIzN0nDib0cwhCA.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1760222829667360768",
+        "conversation_id": "1833877528462954591",
+        "created_at": "2024-09-11T14:37:29.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-11T15:37:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1833877528462954591"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1833877528462954591",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 165047,
+          "like_count": 42,
+          "quote_count": 0,
+          "reply_count": 153,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "请问\n\n开学军训了，初中喜欢黄毛，高中喜欢体育生，军训爱上教官，大学喜欢rapper的那群妹子在干什么呢？"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "约线下➕ 大号WF20220513DD。聊骚➕微信小号wenfei3748 ➕小号qq2561909745，找女固炮，付费也不玩男，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 146,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13061,
+          "following_count": 361,
+          "like_count": 18,
+          "listed_count": 38,
+          "tweet_count": 1144
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2024-02-21T08:40:10.000Z",
+        "description": "每日大赛每日展示！欢迎跟帖。搜片工具每日https://t.co/EPk9EQ8nqY大片资源搜索群👉 https://t.co/xl6UN41cp0所有资源都能搜。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/jisou?start=a_…",
+                "end": 43,
+                "expanded_url": "http://t.me/jisou?start=a_6840977098",
+                "start": 20,
+                "url": "https://t.co/EPk9EQ8nqY"
+              },
+              {
+                "display_url": "t.me/lvmaoshezhang",
+                "end": 75,
+                "expanded_url": "https://t.me/lvmaoshezhang",
+                "start": 52,
+                "url": "https://t.co/xl6UN41cp0"
+              }
+            ]
+          }
+        },
+        "id": "1760222829667360768",
+        "name": "每日大赛",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1760225402109513728/J_9znHV2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15969,
+          "following_count": 9,
+          "like_count": 33,
+          "listed_count": 38,
+          "tweet_count": 228
+        },
+        "username": "MRdasai1688",
+        "verified": false
+      }
+    ]
+  }
+}

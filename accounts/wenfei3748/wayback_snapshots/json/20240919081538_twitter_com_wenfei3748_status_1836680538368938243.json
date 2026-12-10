@@ -1,0 +1,368 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1836680511789633537"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1673231385111216128",
+    "created_at": "2024-09-19T08:15:38.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-19T09:15:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1836680538368938243"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1466345855783370757",
+          "start": 0,
+          "username": "BeiJingSaoMiao"
+        },
+        {
+          "end": 25,
+          "id": "1522767682881429506",
+          "start": 16,
+          "username": "wdqhc123"
+        },
+        {
+          "end": 39,
+          "id": "1275100564641071105",
+          "start": 26,
+          "username": "riliwanji777"
+        },
+        {
+          "end": 49,
+          "id": "1482158589611737088",
+          "start": 40,
+          "username": "WanJibb_"
+        },
+        {
+          "end": 61,
+          "id": "1534183288541040641",
+          "start": 50,
+          "username": "XiaoWanbb_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/klhvuxg60m",
+          "end": 92,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1836680538368938243/video/1",
+          "media_key": "7_1836680511789633537",
+          "start": 69,
+          "url": "https://t.co/KLHVUXg60m"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1836680538368938243",
+    "in_reply_to_user_id": "1466345855783370757",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1673231385111216128",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BeiJingSaoMiao @wdqhc123 @riliwanji777 @WanJibb_ @XiaoWanbb_ 借楼，现在固 https://t.co/KLHVUXg60m"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1836680538368938243].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1836680538368938243",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1836680538368938243"
+    },
+    {
+      "detail": "User has been suspended: [riliwanji777].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "riliwanji777",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "riliwanji777"
+    },
+    {
+      "detail": "User has been suspended: [WanJibb_].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "WanJibb_",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "WanJibb_"
+    },
+    {
+      "detail": "User has been suspended: [XiaoWanbb_].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "XiaoWanbb_",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "XiaoWanbb_"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8701,
+        "height": 1280,
+        "media_key": "7_1836680511789633537",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1836680511789633537/pu/img/fpqZPWG6a--UMI9U.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836680511789633537/pu/vid/avc1/320x568/aJLBysQRhYrlnyg0.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836680511789633537/pu/vid/avc1/480x852/ka5tszcxR6UJCF-z.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836680511789633537/pu/vid/avc1/720x1280/gyKxvAaMewRwF1Vg.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1836680511789633537/pu/pl/9_Q_OSSfe1nJh7Rl.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1673231278739431424"
+          ]
+        },
+        "author_id": "1466345855783370757",
+        "conversation_id": "1673231385111216128",
+        "created_at": "2023-06-26T07:27:04.000Z",
+        "edit_controls": {
+          "editable_until": "2023-06-26T08:27:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1673231385111216128"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 105,
+              "start": 100,
+              "tag": "淫妻绿帽"
+            },
+            {
+              "end": 111,
+              "start": 106,
+              "tag": "夫妻3P"
+            },
+            {
+              "end": 115,
+              "start": 112,
+              "tag": "内射"
+            },
+            {
+              "end": 163,
+              "start": 158,
+              "tag": "日理万姬"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 130,
+              "id": "1275100564641071105",
+              "start": 117,
+              "username": "riliwanji777"
+            },
+            {
+              "end": 142,
+              "id": "1482158589611737088",
+              "start": 133,
+              "username": "WanJibb_"
+            },
+            {
+              "end": 156,
+              "id": "1534183288541040641",
+              "start": 145,
+              "username": "XiaoWanbb_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/uazyc6yp84",
+              "end": 187,
+              "expanded_url": "https://twitter.com/BeiJingSaoMiao/status/1673231385111216128/video/1",
+              "media_key": "7_1673231278739431424",
+              "start": 164,
+              "url": "https://t.co/UAZyc6YP84"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1673231385111216128",
+        "lang": "zh",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1105,
+          "impression_count": 2669182,
+          "like_count": 5759,
+          "quote_count": 8,
+          "reply_count": 1043,
+          "retweet_count": 904
+        },
+        "reply_settings": "everyone",
+        "text": "无套必然中出，所以再一次被单男内射😍在老公面前低着头看着与陌生人的交合处😂清楚的看着他每一次的抽插😛虽然很羞耻但是好刺激😋看着小穴里流出的精液明显比第一次稀释的多🤣小穴一直在痉挛☺️好淫荡的画面🤭\n\n#淫妻绿帽 #夫妻3P #内射\n\n@riliwanji777  \n@WanJibb_  \n@XiaoWanbb_ \n#日理万姬 https://t.co/UAZyc6YP84"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，看大屌➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（0535青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13315,
+          "following_count": 384,
+          "like_count": 19,
+          "listed_count": 41,
+          "tweet_count": 1291
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2021-12-02T09:58:00.000Z",
+        "description": "010丶优质北京夫妻👫丶年龄：29丶身高：162cm丶体重：53kg丶「❤️忠爱：群P丶轮奸丶内射❤️」「💰反差人妻丶有偿活动丶拒绝白嫖丶嘴炮勿扰💰」「唯一备用小号👉🏻：@YinQiMiaoMiao 」「❗无水印的视频推文均为推广丶真假自辨❗」",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 99,
+                "start": 85,
+                "username": "YinQiMiaoMiao"
+              }
+            ]
+          }
+        },
+        "id": "1466345855783370757",
+        "location": "距离6.8km",
+        "name": "北京淫妻-👫喵喵",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1616250528857751552/vN_j3L7q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 198319,
+          "following_count": 49,
+          "like_count": 41,
+          "listed_count": 591,
+          "tweet_count": 8689
+        },
+        "username": "BeiJingSaoMiao",
+        "verified": true
+      },
+      {
+        "created_at": "2022-05-07T02:38:22.000Z",
+        "description": "1.（只发原创 !!!）2.想入电报群✈️（完整版视频）的私聊我 推特或者电报！！！口令红包🧧388➕姓 3.推特不回的话电报找我 ｜ https://t.co/bsHRFgFbqg 4.小号：@nmsl202 其他id 均为假号！5.预览群：https://t.co/1UeFbhqq0u",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 105,
+                "start": 97,
+                "username": "nmsl202"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/wdqhc2023Bot",
+                "end": 91,
+                "expanded_url": "https://t.me/wdqhc2023Bot",
+                "start": 68,
+                "url": "https://t.co/bsHRFgFbqg"
+              },
+              {
+                "display_url": "t.me/+CE6Bw6g1kr5jM…",
+                "end": 145,
+                "expanded_url": "https://t.me/+CE6Bw6g1kr5jMTQ9",
+                "start": 122,
+                "url": "https://t.co/1UeFbhqq0u"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "umate.me/wdqhc/GNKTGV",
+                "end": 23,
+                "expanded_url": "https://umate.me/wdqhc/GNKTGV",
+                "start": 0,
+                "url": "https://t.co/pjVxFmUYJO"
+              }
+            ]
+          }
+        },
+        "id": "1522767682881429506",
+        "location": "Umate 也可订阅完整版视频，订阅链接👇🏻",
+        "name": "我的枪好长啊",
+        "pinned_tweet_id": "1836369577649029167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1735255143187390464/72mTHbhV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 617540,
+          "following_count": 732,
+          "like_count": 1888,
+          "listed_count": 1638,
+          "tweet_count": 768
+        },
+        "url": "https://t.co/pjVxFmUYJO",
+        "username": "wdqhc123",
+        "verified": true
+      }
+    ]
+  }
+}

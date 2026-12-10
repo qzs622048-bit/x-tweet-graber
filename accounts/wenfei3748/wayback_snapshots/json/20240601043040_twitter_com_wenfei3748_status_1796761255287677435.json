@@ -1,0 +1,199 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1796761190284333056"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1796706981258117221",
+    "created_at": "2024-06-01T04:30:40.000Z",
+    "edit_controls": {
+      "editable_until": "2024-06-01T05:30:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1796761255287677435"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 13,
+          "normalized_text": "真晨勃",
+          "probability": 0.5005,
+          "start": 11,
+          "type": "Person"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1473497386022412289",
+          "start": 0,
+          "username": "lixuanya2"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/bYIAhkTUaw",
+          "end": 38,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1796761255287677435/video/1",
+          "media_key": "7_1796761190284333056",
+          "start": 15,
+          "url": "https://t.co/bYIAhkTUaw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1796761255287677435",
+    "in_reply_to_user_id": "1473497386022412289",
+    "lang": "ja",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1796706981258117221",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lixuanya2 真晨勃 https://t.co/bYIAhkTUaw"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1796761255287677435].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1796761255287677435",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1796761255287677435"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 28576,
+        "height": 720,
+        "media_key": "7_1796761190284333056",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1796761190284333056/pu/img/sdi7w3-7b1h7bOec.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796761190284333056/pu/vid/avc1/480x270/D8UcvdLADnVZ0KWR.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796761190284333056/pu/vid/avc1/640x360/6TtuWzh75gSpJFiV.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796761190284333056/pu/vid/avc1/1280x720/-dVZDWqtEcZj0Y1V.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1796761190284333056/pu/pl/7zu7UzPO_b9GqwsC.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1473497386022412289",
+        "conversation_id": "1796706981258117221",
+        "created_at": "2024-06-01T00:55:00.000Z",
+        "edit_controls": {
+          "editable_until": "2024-06-01T01:55:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1796706981258117221"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1796706981258117221",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 18431,
+          "like_count": 58,
+          "quote_count": 0,
+          "reply_count": 55,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "爸爸们 看看晨勃"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "找女固炮，不操男，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，今年硕士毕业，兼职卖点自录粗口大🐔，qq 2561909745微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，只找固，喜欢无经验的女生，也接语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 154,
+                "start": 144,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8164,
+          "following_count": 162,
+          "like_count": 12,
+          "listed_count": 19,
+          "tweet_count": 504
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2021-12-22T03:35:46.000Z",
+        "description": "纯发泄性欲 日常发情 无脑爆金币的私",
+        "id": "1473497386022412289",
+        "location": "吉林",
+        "name": "母狗轩雅",
+        "pinned_tweet_id": "1780882614250787106",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1474009602777759752/wRFmHjxG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4621,
+          "following_count": 120,
+          "like_count": 421,
+          "listed_count": 7,
+          "tweet_count": 536
+        },
+        "username": "lixuanya2",
+        "verified": false
+      }
+    ]
+  }
+}

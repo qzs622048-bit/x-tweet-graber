@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1831735109113753600"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1831286766059368635",
+    "created_at": "2024-09-05T16:44:25.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-05T17:44:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1831735147546472808"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1699821124182548480",
+          "start": 0,
+          "username": "tiantiandasai7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jgf7qryy6r",
+          "end": 47,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1831735147546472808/video/1",
+          "media_key": "7_1831735109113753600",
+          "start": 24,
+          "url": "https://t.co/JGF7QRYY6R"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1831735147546472808",
+    "in_reply_to_user_id": "1699821124182548480",
+    "lang": "ja",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1831286766059368635",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tiantiandasai7 这根屌想被口爆 https://t.co/JGF7QRYY6R"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1831735147546472808].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1831735147546472808",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1831735147546472808"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10233,
+        "height": 1280,
+        "media_key": "7_1831735109113753600",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1831735109113753600/pu/img/fNsafM4uNwJ0O2bN.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1831735109113753600/pu/vid/avc1/320x568/Bwe8qVUtvwU_FNYc.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1831735109113753600/pu/vid/avc1/480x852/YiWlWiBrt0rOCJVe.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1831735109113753600/pu/vid/avc1/720x1280/JPsxr2SCAhL6vYwK.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1831735109113753600/pu/pl/4sGUZlQjuZAEFiXA.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1699821124182548480",
+        "conversation_id": "1831286766059368635",
+        "created_at": "2024-09-04T11:02:43.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-04T12:02:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1831286766059368635"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1831286766059368635",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 56,
+          "impression_count": 220171,
+          "like_count": 277,
+          "quote_count": 0,
+          "reply_count": 383,
+          "retweet_count": 35
+        },
+        "reply_settings": "everyone",
+        "text": "口爆大赛\n\n谁能拒绝一个，跪下来主动把你裤子脱了\n拎起来你软啪啪的几把就往嘴里送，也不在乎有没有洗\n很享受的吃着像吃美味的冰淇淋一样\n时不时还抬着无辜的眼神看着你，我滴妈\n这画面光想着我几把就硬了\n\n这要是视频发出来还不把裤子撑破！"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉找女固炮，男勿扰，青岛上学，家烟台，身高183腹肌帅哥。98年在读体育研究生，卖点自录粗口大🐔，qq  3934205562 微信：wenfei3748 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 137,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12895,
+          "following_count": 339,
+          "like_count": 17,
+          "listed_count": 37,
+          "tweet_count": 1053
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2023-09-07T16:25:18.000Z",
+        "description": "每日大赛事--收录你珍藏的极品小视频\n#每日大赛  #今日大赛  #每天大赛  #日日大赛",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 24,
+                "start": 19,
+                "tag": "每日大赛"
+              },
+              {
+                "end": 31,
+                "start": 26,
+                "tag": "今日大赛"
+              },
+              {
+                "end": 38,
+                "start": 33,
+                "tag": "每天大赛"
+              },
+              {
+                "end": 45,
+                "start": 40,
+                "tag": "日日大赛"
+              }
+            ]
+          }
+        },
+        "id": "1699821124182548480",
+        "name": "天天大赛",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1825511355086204928/UiUf_8kU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2595,
+          "following_count": 47,
+          "like_count": 21,
+          "listed_count": 3,
+          "tweet_count": 16
+        },
+        "username": "tiantiandasai7",
+        "verified": true
+      }
+    ]
+  }
+}

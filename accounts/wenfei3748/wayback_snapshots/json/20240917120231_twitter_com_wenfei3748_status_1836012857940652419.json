@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1836012689782657024"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1835966828499353872",
+    "created_at": "2024-09-17T12:02:31.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-17T13:02:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1836012857940652419"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "824872336750809088",
+          "start": 0,
+          "username": "liuminribao"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/r0qj2qydtr",
+          "end": 42,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1836012857940652419/video/1",
+          "media_key": "7_1836012689782657024",
+          "start": 19,
+          "url": "https://t.co/r0QJ2QyDTR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1836012857940652419",
+    "in_reply_to_user_id": "824872336750809088",
+    "lang": "ja",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1835966828499353872",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@liuminribao 体育生的屌 https://t.co/r0QJ2QyDTR"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1836012857940652419].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1836012857940652419",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1836012857940652419"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 22835,
+        "height": 1280,
+        "media_key": "7_1836012689782657024",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1836012689782657024/pu/img/5jFh6f5QlYacQSnA.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836012689782657024/pu/vid/avc1/320x568/3nIZhwR2EkjrqMIj.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836012689782657024/pu/vid/avc1/480x852/5tLrmiAiiYdMeY85.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836012689782657024/pu/vid/avc1/720x1280/lERJKfj3er4YBo6Z.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1836012689782657024/pu/pl/c96RCVZuHn7MDoGd.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "824872336750809088",
+        "conversation_id": "1835966828499353872",
+        "created_at": "2024-09-17T08:59:37.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-17T09:59:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1835966828499353872"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1835966828499353872",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 50,
+          "impression_count": 59441,
+          "like_count": 81,
+          "quote_count": 0,
+          "reply_count": 192,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "黑丝包臀裙\n\n黑丝加包臀裙就已经很无敌了，黑丝高跟鞋加肥臀巨乃后妈裙没有人能顶得住吧\nCAWD-789\nNISD-318\nMAID-336\nJUFD-152\nABW-321\nSTARS-109\nSSIS-127\nPPPD-668\nMIDV-578\nADN-569\nJUQ-883\nIPX-671\nJKIY-169\nEYAN-157\nEBOD-623\nDNJR-121\n\n冲吧！起来！无需多言，不信你去看你顶得住吗？"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，聊骚➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 146,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13239,
+          "following_count": 376,
+          "like_count": 19,
+          "listed_count": 41,
+          "tweet_count": 1219
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2017-01-27T06:51:05.000Z",
+        "description": "🥇安妮高端外围全球私人💯@anniwaiwei｜阿斗高端外围全球私人定制💯@Adouwaiwei\n|榴民日报，每日大赛更新\n| 投稿区👉@liumindeshijie \n| 更多比賽👉@liumindasai\n| 接商务推广",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 12,
+                "username": "anniwaiwei"
+              },
+              {
+                "end": 48,
+                "start": 37,
+                "username": "Adouwaiwei"
+              },
+              {
+                "end": 83,
+                "start": 68,
+                "username": "liumindeshijie"
+              },
+              {
+                "end": 104,
+                "start": 92,
+                "username": "liumindasai"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/liuminriB",
+                "end": 23,
+                "expanded_url": "https://t.me/liuminriB",
+                "start": 0,
+                "url": "https://t.co/o9MeL22N9e"
+              }
+            ]
+          }
+        },
+        "id": "824872336750809088",
+        "name": "榴民日報",
+        "pinned_tweet_id": "1819741076313501902",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1623744507576451072/qs9263JX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 478576,
+          "following_count": 34,
+          "like_count": 98,
+          "listed_count": 1177,
+          "tweet_count": 691
+        },
+        "url": "https://t.co/o9MeL22N9e",
+        "username": "liuminribao",
+        "verified": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1838270466034929665"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1838204188809208255",
+    "created_at": "2024-09-23T17:33:51.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-23T18:33:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1838270566421401623"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1252132877409665026",
+          "start": 0,
+          "username": "meiridasai0420"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ve6lxbrspd",
+          "end": 49,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1838270566421401623/video/1",
+          "media_key": "7_1838270466034929665",
+          "start": 26,
+          "url": "https://t.co/Ve6LXbrsPD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1838270566421401623",
+    "in_reply_to_user_id": "1252132877409665026",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1838204188809208255",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@meiridasai0420 有没有山东的学妹啊 https://t.co/Ve6LXbrsPD"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1838270566421401623].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1838270566421401623",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1838270566421401623"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 53836,
+        "height": 1280,
+        "media_key": "7_1838270466034929665",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1838270466034929665/pu/img/3B54ye1oBaeiVU3f.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1838270466034929665/pu/vid/avc1/320x568/dkpqvxjRLt39_zqE.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1838270466034929665/pu/vid/avc1/480x852/Zuhsejq_TbbA-OMZ.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1838270466034929665/pu/vid/avc1/720x1280/yi_WsUZ30tmGgJcR.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1838270466034929665/pu/pl/3DPK9jQyZre15aa_.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1252132877409665026",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for the Chinese New Year for all years. ",
+              "id": "1347140848870334468",
+              "name": "Chinese New Year"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Holidays",
+              "id": "847548225712119808",
+              "name": "Holidays"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for the Chinese New Year for all years. ",
+              "id": "1347140848870334468",
+              "name": "Chinese New Year"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "1838204188809208255",
+        "created_at": "2024-09-23T13:10:05.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-23T14:10:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1838204188809208255"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1838204188809208255",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 100479,
+          "like_count": 302,
+          "quote_count": 0,
+          "reply_count": 373,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "«06年嫩妹»\n\n05年的不适合我，老的都19岁了\n06年的刚刚好，嫩的才18岁\nX上有没有06年的女菩萨\n春节有没有兄弟拿到06年嫩妹的一血？\n\n来吧，展示⬇️"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，看大屌➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（0535青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13539,
+          "following_count": 399,
+          "like_count": 19,
+          "listed_count": 42,
+          "tweet_count": 1414
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2020-04-20T07:12:09.000Z",
+        "description": "",
+        "id": "1252132877409665026",
+        "name": "每日大赛",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1827176488988225536/ssOhw9_t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1118,
+          "following_count": 19,
+          "like_count": 10,
+          "listed_count": 5,
+          "tweet_count": 16
+        },
+        "username": "meiridasai0420",
+        "verified": false
+      }
+    ]
+  }
+}

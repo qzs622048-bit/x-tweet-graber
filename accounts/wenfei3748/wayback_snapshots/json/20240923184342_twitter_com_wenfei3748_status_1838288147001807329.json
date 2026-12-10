@@ -1,0 +1,191 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "828302957514997764",
+    "conversation_id": "1809523305734365326",
+    "created_at": "2024-09-23T18:43:42.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-23T19:43:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1838288147001807329"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1546126647497084928",
+          "start": 0,
+          "username": "cqng_cw88"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1838288147001807329",
+    "in_reply_to_user_id": "1546126647497084928",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1809523305734365326",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cqng_cw88 青岛，私聊啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "828302957514997764",
+        "conversation_id": "1809523305734365326",
+        "created_at": "2024-09-23T18:43:42.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-23T19:43:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1838288147001807329"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1546126647497084928",
+              "start": 0,
+              "username": "cqng_cw88"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1838288147001807329",
+        "in_reply_to_user_id": "1546126647497084928",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1809523305734365326",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cqng_cw88 青岛，私聊啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1546126647497084928",
+        "conversation_id": "1809523305734365326",
+        "created_at": "2024-07-06T09:42:30.000Z",
+        "edit_controls": {
+          "editable_until": "2024-07-06T10:42:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1809523305734365326"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 9,
+              "start": 6,
+              "tag": "青岛"
+            },
+            {
+              "end": 15,
+              "start": 10,
+              "tag": "青岛女大"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1809523305734365326",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1590,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "青岛没人吗😅#青岛 #青岛女大"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，看大屌➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（0535青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13533,
+          "following_count": 403,
+          "like_count": 19,
+          "listed_count": 42,
+          "tweet_count": 1421
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2022-07-10T13:38:23.000Z",
+        "description": "03/可s可m/反差/颜控",
+        "id": "1546126647497084928",
+        "location": "대한민국 서울",
+        "name": "泡芙秋秋.🇰🇷",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1663405201141932038/HnAtbTAi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182,
+          "following_count": 95,
+          "like_count": 171,
+          "listed_count": 0,
+          "tweet_count": 51
+        },
+        "username": "cqng_cw88",
+        "verified": false
+      }
+    ]
+  }
+}

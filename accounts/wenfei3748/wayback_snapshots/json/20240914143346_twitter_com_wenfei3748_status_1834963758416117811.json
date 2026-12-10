@@ -1,0 +1,476 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "828302957514997764",
+    "conversation_id": "1834963758416117811",
+    "created_at": "2024-09-14T14:33:46.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-14T15:33:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1834963758416117811"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 62,
+          "start": 59,
+          "tag": "青岛"
+        },
+        {
+          "end": 66,
+          "start": 63,
+          "tag": "烟台"
+        },
+        {
+          "end": 70,
+          "start": 67,
+          "tag": "济南"
+        },
+        {
+          "end": 74,
+          "start": 71,
+          "tag": "山东"
+        },
+        {
+          "end": 78,
+          "start": 75,
+          "tag": "女高"
+        },
+        {
+          "end": 83,
+          "start": 80,
+          "tag": "反差"
+        },
+        {
+          "end": 90,
+          "start": 85,
+          "tag": "女大学生"
+        },
+        {
+          "end": 97,
+          "start": 93,
+          "tag": "体育生"
+        },
+        {
+          "end": 101,
+          "start": 98,
+          "tag": "反差"
+        },
+        {
+          "end": 107,
+          "start": 102,
+          "tag": "反差女大"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1244274167773454337",
+          "start": 3,
+          "username": "wenfei748"
+        },
+        {
+          "end": 119,
+          "id": "1252372982",
+          "start": 110,
+          "username": "007share"
+        },
+        {
+          "end": 133,
+          "id": "1427499053227466756",
+          "start": 121,
+          "username": "wqganenshi_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1834963758416117811",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "1834960079793405970",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wenfei748: 难道每一段相遇不也是缘分吗，我从来都是把在一起做爱当做了一场恋爱。纪念与固炮的一年多。 #青岛 #烟台 #济南 #山东 #女高  #反差  #女大学生   #体育生 #反差 #反差女大  \n@007share  @wqganenshi_   @RR…"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1834963758416117811].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1834963758416117811",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1834963758416117811"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1834960068078710784",
+            "3_1834960068095492100",
+            "3_1834960068120637440",
+            "3_1834960068087103490"
+          ]
+        },
+        "author_id": "1244274167773454337",
+        "conversation_id": "1834960079793405970",
+        "created_at": "2024-09-14T14:19:09.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-14T15:19:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1834960079793405970"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 47,
+              "start": 44,
+              "tag": "青岛"
+            },
+            {
+              "end": 51,
+              "start": 48,
+              "tag": "烟台"
+            },
+            {
+              "end": 55,
+              "start": 52,
+              "tag": "济南"
+            },
+            {
+              "end": 59,
+              "start": 56,
+              "tag": "山东"
+            },
+            {
+              "end": 63,
+              "start": 60,
+              "tag": "女高"
+            },
+            {
+              "end": 68,
+              "start": 65,
+              "tag": "反差"
+            },
+            {
+              "end": 75,
+              "start": 70,
+              "tag": "女大学生"
+            },
+            {
+              "end": 82,
+              "start": 78,
+              "tag": "体育生"
+            },
+            {
+              "end": 86,
+              "start": 83,
+              "tag": "反差"
+            },
+            {
+              "end": 92,
+              "start": 87,
+              "tag": "反差女大"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 104,
+              "id": "1252372982",
+              "start": 95,
+              "username": "007share"
+            },
+            {
+              "end": 118,
+              "id": "1427499053227466756",
+              "start": 106,
+              "username": "wqganenshi_"
+            },
+            {
+              "end": 130,
+              "id": "1359532608334356483",
+              "start": 121,
+              "username": "RR750918"
+            },
+            {
+              "end": 141,
+              "id": "1606662101275414528",
+              "start": 132,
+              "username": "euteeeee"
+            },
+            {
+              "end": 154,
+              "id": "1083283299756175361",
+              "start": 143,
+              "username": "cuteeeee11"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cf5ottgbcq",
+              "end": 178,
+              "expanded_url": "https://twitter.com/wenfei748/status/1834960079793405970/photo/1",
+              "media_key": "3_1834960068078710784",
+              "start": 155,
+              "url": "https://t.co/Cf5otTGBCQ"
+            },
+            {
+              "display_url": "pic.x.com/cf5ottgbcq",
+              "end": 178,
+              "expanded_url": "https://twitter.com/wenfei748/status/1834960079793405970/photo/1",
+              "media_key": "3_1834960068095492100",
+              "start": 155,
+              "url": "https://t.co/Cf5otTGBCQ"
+            },
+            {
+              "display_url": "pic.x.com/cf5ottgbcq",
+              "end": 178,
+              "expanded_url": "https://twitter.com/wenfei748/status/1834960079793405970/photo/1",
+              "media_key": "3_1834960068120637440",
+              "start": 155,
+              "url": "https://t.co/Cf5otTGBCQ"
+            },
+            {
+              "display_url": "pic.x.com/cf5ottgbcq",
+              "end": 178,
+              "expanded_url": "https://twitter.com/wenfei748/status/1834960079793405970/photo/1",
+              "media_key": "3_1834960068087103490",
+              "start": 155,
+              "url": "https://t.co/Cf5otTGBCQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1834960079793405970",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 44,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "难道每一段相遇不也是缘分吗，我从来都是把在一起做爱当做了一场恋爱。纪念与固炮的一年多。 #青岛 #烟台 #济南 #山东 #女高  #反差  #女大学生   #体育生 #反差 #反差女大  \n@007share  @wqganenshi_   @RR750918 \n@euteeeee \n@cuteeeee11 https://t.co/Cf5otTGBCQ"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "➕微信wenfei3748 ➕小号qq2561909745，找女固炮，付费也不玩男，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 132,
+                "start": 122,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13100,
+          "following_count": 362,
+          "like_count": 18,
+          "listed_count": 41,
+          "tweet_count": 1167
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2020-03-29T14:44:25.000Z",
+        "description": "找女固炮，真诚约线➕大号，撩骚看自拍福利➕ 小号微信：wenfei3748 ➕qq2561909745，接捐精配种，性癖是女大，青岛上学家烟台，身高183腹肌帅哥。98年出生研三体育生，自觉语音视频验证，擅长正装黑袜白袜粗口调教，语音连麦，有体检报告，小号@wenfei3748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 139,
+                "start": 128,
+                "username": "wenfei3748"
+              }
+            ]
+          }
+        },
+        "id": "1244274167773454337",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生小号",
+        "pinned_tweet_id": "1773148558360789136",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1767773478982488064/a-X7JyI-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5714,
+          "following_count": 200,
+          "like_count": 2,
+          "listed_count": 15,
+          "tweet_count": 693
+        },
+        "username": "wenfei748",
+        "verified": false
+      },
+      {
+        "created_at": "2013-03-08T18:00:46.000Z",
+        "description": "#老粉回归 分享美好 🔞#树洞真人搞黄圈子 #关注投稿每日转推 推文中 @007share 就转/投稿私信入群👇 另一个我 @xx007share/代发推荐版 @006share",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 0,
+                "tag": "老粉回归"
+              },
+              {
+                "end": 21,
+                "start": 12,
+                "tag": "树洞真人搞黄圈子"
+              },
+              {
+                "end": 31,
+                "start": 22,
+                "tag": "关注投稿每日转推"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 45,
+                "start": 36,
+                "username": "007share"
+              },
+              {
+                "end": 73,
+                "start": 62,
+                "username": "xx007share"
+              },
+              {
+                "end": 89,
+                "start": 80,
+                "username": "006share"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/gaozhenshe007",
+                "end": 23,
+                "expanded_url": "https://t.me/gaozhenshe007",
+                "start": 0,
+                "url": "https://t.co/FbRUm9ueeh"
+              }
+            ]
+          }
+        },
+        "id": "1252372982",
+        "location": "同好交流电报群",
+        "name": "007𝕏🟡（转推版）",
+        "pinned_tweet_id": "1761031204864999810",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1754128487634411520/eQEHUU7D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28056,
+          "following_count": 64,
+          "like_count": 391,
+          "listed_count": 74,
+          "tweet_count": 11743
+        },
+        "url": "https://t.co/FbRUm9ueeh",
+        "username": "007share",
+        "verified": true
+      },
+      {
+        "created_at": "2021-08-17T05:14:45.000Z",
+        "description": "NSFW18+ ｜接投稿！！！投稿格式：@wqganenshi_中文翻译：wq感恩石_|超1天没转私我｜#进出可关注｜💗每日大賽💗請求出戰@MEIRI_DAZUOZHAN💗 ｜🥇认证线下全国安排👉🏻@jinchencos18｜🏆简介位招商",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 58,
+                "start": 52,
+                "tag": "进出可关注"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 32,
+                "start": 20,
+                "username": "wqganenshi_"
+              },
+              {
+                "end": 85,
+                "start": 69,
+                "username": "MEIRI_DAZUOZHAN"
+              },
+              {
+                "end": 112,
+                "start": 99,
+                "username": "jinchencos18"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+gULO_xwx1Jo0M…",
+                "end": 23,
+                "expanded_url": "https://t.me/+gULO_xwx1Jo0M2Rl",
+                "start": 0,
+                "url": "https://t.co/BLtUTCdvtV"
+              }
+            ]
+          }
+        },
+        "id": "1427499053227466756",
+        "location": "有稿投💨💦小群👇",
+        "name": "有稿投😁（接推广）",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1482978871964225537/zQoKqgXc_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 261970,
+          "following_count": 74,
+          "like_count": 32484,
+          "listed_count": 363,
+          "tweet_count": 26411
+        },
+        "url": "https://t.co/BLtUTCdvtV",
+        "username": "wqganenshi_",
+        "verified": false,
+        "withheld": {
+          "country_codes": [
+            "ID"
+          ]
+        }
+      }
+    ]
+  }
+}

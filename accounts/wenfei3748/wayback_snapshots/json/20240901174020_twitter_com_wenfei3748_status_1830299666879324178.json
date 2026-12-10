@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1830299583429443584"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1829708609711927416",
+    "created_at": "2024-09-01T17:40:20.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-01T18:40:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1830299666879324178"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1753468434216808450",
+          "start": 0,
+          "username": "tiansai25497"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qphqyqelfp",
+          "end": 41,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1830299666879324178/video/1",
+          "media_key": "7_1830299583429443584",
+          "start": 18,
+          "url": "https://t.co/QphQYQeLfP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1830299666879324178",
+    "in_reply_to_user_id": "1753468434216808450",
+    "lang": "ja",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1829708609711927416",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tiansai25497 想被抓 https://t.co/QphQYQeLfP"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1830299666879324178].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1830299666879324178",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1830299666879324178"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 33660,
+        "height": 1280,
+        "media_key": "7_1830299583429443584",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1830299583429443584/pu/img/uTDeuhcfTtDocG11.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1830299583429443584/pu/vid/avc1/320x568/1g-R4sRiSSAP7zKu.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1830299583429443584/pu/vid/avc1/480x852/-FZ730zTGAcRhdKm.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1830299583429443584/pu/vid/avc1/720x1280/MPc8FtV3n18w8FVN.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1830299583429443584/pu/pl/Q0uAo0sq6bzlXALk.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1753468434216808450",
+        "conversation_id": "1829708609711927416",
+        "created_at": "2024-08-31T02:31:41.000Z",
+        "edit_controls": {
+          "editable_until": "2024-08-31T03:31:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1829708609711927416"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1829708609711927416",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 606,
+          "impression_count": 910230,
+          "like_count": 969,
+          "quote_count": 0,
+          "reply_count": 387,
+          "retweet_count": 211
+        },
+        "reply_settings": "everyone",
+        "text": "按摩抓龙根\n\n你想体验升天的感觉，一个是去蹦极，另一个是去抓龙筋，抓龙筋不仅会上瘾，还能让人上天\nFOCS-212 \nJUNY-126 \nYMDS-170 \nROYD-198\nSCOP-847\nMDBK-338 \nDASD-945\nPRED-697 \nDASS-466\nFOCS-214 \nCLUB-846\nYMDD-399 \nSW-965\nKAM-211 \nHUNTC-186 \nDAMX-008 \n\n体验过抓龙筋的人，通常都会上瘾。"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉找女固炮，男勿扰，青岛上学，家烟台，身高183腹肌帅哥。98年在读体育研究生，卖点自录粗口大🐔，qq  3934205562 微信：wenfei3748 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 137,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12822,
+          "following_count": 340,
+          "like_count": 17,
+          "listed_count": 35,
+          "tweet_count": 1045
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2024-02-02T17:20:36.000Z",
+        "description": "🥇已上押金3w，外围质量最高选➡️@yunle999 给你一个最真实的分享。👉番号搜索工具https://t.co/ro5Z2z07XY。番号搜索群👉 https://t.co/vD3LKF54Yp进入暗号群里输入一搜就出来啦！简介接推广。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 17,
+                "username": "yunle999"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/jisou123bot?st…",
+                "end": 68,
+                "expanded_url": "http://t.me/jisou123bot?start=a_6840977098",
+                "start": 45,
+                "url": "https://t.co/ro5Z2z07XY"
+              },
+              {
+                "display_url": "t.me/+-8fuum15jwJkZ…",
+                "end": 99,
+                "expanded_url": "https://t.me/+-8fuum15jwJkZDM1",
+                "start": 76,
+                "url": "https://t.co/vD3LKF54Yp"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/dongjingbure",
+                "end": 23,
+                "expanded_url": "https://t.me/dongjingbure",
+                "start": 0,
+                "url": "https://t.co/G5fPGxrukV"
+              }
+            ]
+          }
+        },
+        "id": "1753468434216808450",
+        "location": "⬇东京热频道，每日给你分享最极致的资源",
+        "name": "东京不太热",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1753469724179271680/nBli4KQr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 200342,
+          "following_count": 6,
+          "like_count": 41,
+          "listed_count": 502,
+          "tweet_count": 222
+        },
+        "url": "https://t.co/G5fPGxrukV",
+        "username": "tiansai25497",
+        "verified": false
+      }
+    ]
+  }
+}

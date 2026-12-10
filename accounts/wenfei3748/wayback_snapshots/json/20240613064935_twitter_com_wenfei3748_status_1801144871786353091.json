@@ -1,0 +1,223 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1801144784725139456"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1800808352722928025",
+    "created_at": "2024-06-13T06:49:35.000Z",
+    "edit_controls": {
+      "editable_until": "2024-06-13T07:49:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1801144871786353091"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1661661834339053570",
+          "start": 0,
+          "username": "meiriavdasai"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/oDB1TsPjhX",
+          "end": 37,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1801144871786353091/video/1",
+          "media_key": "7_1801144784725139456",
+          "start": 14,
+          "url": "https://t.co/oDB1TsPjhX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1801144871786353091",
+    "in_reply_to_user_id": "1661661834339053570",
+    "lang": "qme",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1800808352722928025",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@meiriavdasai https://t.co/oDB1TsPjhX"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1801144871786353091].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1801144871786353091",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1801144871786353091"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 140000,
+        "height": 960,
+        "media_key": "7_1801144784725139456",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1801144784725139456/pu/img/SlXzQztkwyIuuV4J.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1801144784725139456/pu/vid/avc1/320x564/8FfGoGQWSKVIPfIo.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1801144784725139456/pu/vid/avc1/480x846/2weVlzqvRt7ciC9n.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1801144784725139456/pu/vid/avc1/544x960/_nIFCGPe_B4vX7cp.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1801144784725139456/pu/pl/YJwd7ekIHU1Z1VLV.m3u8?tag=12"
+          }
+        ],
+        "width": 544
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1661661834339053570",
+        "conversation_id": "1800808352722928025",
+        "created_at": "2024-06-12T08:32:23.000Z",
+        "edit_controls": {
+          "editable_until": "2024-06-12T09:32:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1800808352722928025"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1800808352722928025",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 81,
+          "impression_count": 458245,
+          "like_count": 169,
+          "quote_count": 0,
+          "reply_count": 404,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "我是真的想看\n\n饥渴的女生是什么样子\n\n有多少人喜欢那种自己把衣服脱了然后洗干净上床的女孩\n\n你如果没有遇到过你就根本没法体会到其中得乐趣\n她白天就想要，一到晚上就暗示你快点，主动的把你裤子脱了，用小嘴含住你原味大几把，还没碰呢，淫水把裤子都弄湿了\n\n口说无凭，主动的女生请发图发视频"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "（接推广版）男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，卖点自录粗口大🐔，qq 2561909745 微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 146,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9860,
+          "following_count": 213,
+          "like_count": 13,
+          "listed_count": 26,
+          "tweet_count": 608
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2023-05-25T09:14:02.000Z",
+        "description": "🥇以上压2w,靠谱不翻车外围兼职@Xixi1102771 希望成为推特热门话题大赛，更多的互动内容！更多的热门话题！更多的新鲜事物！一起加油吧🏅原创投稿请@euteeeee @cuteeeee11",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 16,
+                "username": "Xixi1102771"
+              },
+              {
+                "end": 86,
+                "start": 77,
+                "username": "euteeeee"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "cuteeeee11"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "app.shixi.love/index/invite/i…",
+                "end": 23,
+                "expanded_url": "https://app.shixi.love/index/invite/index/?from=104651",
+                "start": 0,
+                "url": "https://t.co/uysLNWQXKR"
+              }
+            ]
+          }
+        },
+        "id": "1661661834339053570",
+        "location": "不骗人的一对一视频果聊平台",
+        "name": "每日大赛",
+        "pinned_tweet_id": "1768133864277565582",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766734476586143744/DvSq7smU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 78059,
+          "following_count": 13,
+          "like_count": 3,
+          "listed_count": 136,
+          "tweet_count": 99
+        },
+        "url": "https://t.co/uysLNWQXKR",
+        "username": "meiriavdasai",
+        "verified": true
+      }
+    ]
+  }
+}

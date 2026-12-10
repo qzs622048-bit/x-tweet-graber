@@ -1,0 +1,206 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1801673541307535362"
+      ],
+      "media_source_tweet_id": [
+        "1801673573846892656"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1803470210726502637",
+    "created_at": "2024-06-19T16:49:39.000Z",
+    "edit_controls": {
+      "editable_until": "2024-06-19T17:49:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1803470210726502637"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1800536637451177984",
+          "start": 3,
+          "username": "hheibiluobo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/nk9caSsRaE",
+          "end": 54,
+          "expanded_url": "https://twitter.com/hheibiluobo/status/1801673573846892656/video/1",
+          "media_key": "7_1801673541307535362",
+          "start": 31,
+          "url": "https://t.co/nk9caSsRaE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1803470210726502637",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "1801673573846892656",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hheibiluobo: 每次做爱都这个逼样 喜欢吗 https://t.co/nk9caSsRaE"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1803470210726502637].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1803470210726502637",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1803470210726502637"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 23025,
+        "height": 1280,
+        "media_key": "7_1801673541307535362",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1801673541307535362/pu/img/h1is89MiUxMrQ4pB.jpg",
+        "public_metrics": {
+          "view_count": 9524
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1801673541307535362/pu/vid/avc1/320x568/cIMrR9rlz-6e6OMj.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1801673541307535362/pu/vid/avc1/480x852/bLmVV7b-PUCNoCtG.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1801673541307535362/pu/vid/avc1/720x1280/6bLCFJfwuMjjq-YH.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1801673541307535362/pu/pl/giaWByM-rru7Fx9X.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "7_1801673541307535362"
+          ]
+        },
+        "author_id": "1800536637451177984",
+        "conversation_id": "1801673573846892656",
+        "created_at": "2024-06-14T17:50:28.000Z",
+        "edit_controls": {
+          "editable_until": "2024-06-14T18:50:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1801673573846892656"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.twitter.com/nk9caSsRaE",
+              "end": 37,
+              "expanded_url": "https://twitter.com/hheibiluobo/status/1801673573846892656/video/1",
+              "media_key": "7_1801673541307535362",
+              "start": 14,
+              "url": "https://t.co/nk9caSsRaE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1801673573846892656",
+        "lang": "zh",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 32,
+          "impression_count": 35274,
+          "like_count": 295,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "每次做爱都这个逼样 喜欢吗 https://t.co/nk9caSsRaE"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "（接推广版）男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，卖点自录粗口大🐔，qq 2561909745 微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 146,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10082,
+          "following_count": 221,
+          "like_count": 13,
+          "listed_count": 30,
+          "tweet_count": 654
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2024-06-11T14:33:20.000Z",
+        "description": "黑逼萝卜退网版 🚪388",
+        "id": "1800536637451177984",
+        "location": "北京",
+        "name": "萝卜拌生菜加点芝麻酱",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1801192475652202496/-gzNxwTc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 972,
+          "following_count": 7,
+          "like_count": 1,
+          "listed_count": 0,
+          "tweet_count": 25
+        },
+        "username": "hheibiluobo",
+        "verified": false
+      }
+    ]
+  }
+}

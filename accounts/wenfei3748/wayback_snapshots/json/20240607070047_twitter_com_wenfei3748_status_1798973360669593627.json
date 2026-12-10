@@ -1,0 +1,549 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1798973064585400320",
+        "7_1798973064765669376",
+        "7_1798973064849629185",
+        "7_1798973064807682048"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1798973360669593627",
+    "created_at": "2024-06-07T07:00:47.000Z",
+    "edit_controls": {
+      "editable_until": "2024-06-07T08:00:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "1798973360669593627"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 11,
+          "start": 8,
+          "tag": "女高"
+        },
+        {
+          "end": 15,
+          "start": 12,
+          "tag": "女大"
+        },
+        {
+          "end": 19,
+          "start": 16,
+          "tag": "反差"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 28,
+          "id": "1537352275290644481",
+          "start": 20,
+          "username": "MaecOXO"
+        },
+        {
+          "end": 37,
+          "id": "1591137880688144384",
+          "start": 29,
+          "username": "MaecBss"
+        },
+        {
+          "end": 46,
+          "id": "1693216902439718912",
+          "start": 38,
+          "username": "MaecVee"
+        },
+        {
+          "end": 56,
+          "id": "1552529965371236352",
+          "start": 48,
+          "username": "MaecZzz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/LhLicCODLb",
+          "end": 80,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1798973360669593627/video/1",
+          "media_key": "7_1798973064585400320",
+          "start": 57,
+          "url": "https://t.co/LhLicCODLb"
+        },
+        {
+          "display_url": "pic.twitter.com/LhLicCODLb",
+          "end": 80,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1798973360669593627/video/1",
+          "media_key": "7_1798973064765669376",
+          "start": 57,
+          "url": "https://t.co/LhLicCODLb"
+        },
+        {
+          "display_url": "pic.twitter.com/LhLicCODLb",
+          "end": 80,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1798973360669593627/video/1",
+          "media_key": "7_1798973064849629185",
+          "start": 57,
+          "url": "https://t.co/LhLicCODLb"
+        },
+        {
+          "display_url": "pic.twitter.com/LhLicCODLb",
+          "end": 80,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1798973360669593627/video/1",
+          "media_key": "7_1798973064807682048",
+          "start": 57,
+          "url": "https://t.co/LhLicCODLb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1798973360669593627",
+    "lang": "ja",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "女高高考顺利  #女高 #女大 #反差\n@MaecOXO\n@MaecBss\n@MaecVee\n @MaecZzz https://t.co/LhLicCODLb"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1798973360669593627].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1798973360669593627",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1798973360669593627"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 140006,
+        "height": 1280,
+        "media_key": "7_1798973064585400320",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1798973064585400320/pu/img/JX3QqNOI8_pbezQp.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064585400320/pu/vid/avc1/320x568/4tjogQsvpIUy1fNp.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064585400320/pu/vid/avc1/480x852/54EeSFphOwBRjolN.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064585400320/pu/vid/avc1/720x1280/ZAD1vZlp2mFAZQ86.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064585400320/pu/pl/g9ZNXSaaGZI_ePhS.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 106756,
+        "height": 720,
+        "media_key": "7_1798973064765669376",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1798973064765669376/pu/img/TteAGo05_vcILDXI.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064765669376/pu/vid/avc1/480x270/P7nXIwcGNLXyGk-d.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064765669376/pu/vid/avc1/640x360/WgC7HuUlumXNY031.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064765669376/pu/vid/avc1/1280x720/T5YduOaZ-wW1A9wn.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064765669376/pu/pl/jCLIoEVa20egf0VZ.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 79248,
+        "height": 1280,
+        "media_key": "7_1798973064849629185",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1798973064849629185/pu/img/V2TREsNJE44t1pQl.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064849629185/pu/vid/avc1/320x568/BN8W667OtTvpIkl3.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064849629185/pu/vid/avc1/480x852/wMbw1LV6r1I7Wnxq.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064849629185/pu/vid/avc1/720x1280/OSNSmvM9zMmR_QgV.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064849629185/pu/pl/yuWr40rb4TzDK76O.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 120635,
+        "height": 720,
+        "media_key": "7_1798973064807682048",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1798973064807682048/pu/img/-hWW7oacMe1sfmgb.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064807682048/pu/vid/avc1/480x270/FR40BA17ksS1Xc-i.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064807682048/pu/vid/avc1/640x360/nrfr3j4KQaEGB8r_.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064807682048/pu/vid/avc1/1280x720/-DEesr5uC88V_3rS.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1798973064807682048/pu/pl/c2tsGz4YWcct4nGv.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，兼职卖点自录粗口大🐔，qq 2561909745 微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，只找固，喜欢无经验的女生，也接语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 152,
+                "start": 142,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9225,
+          "following_count": 194,
+          "like_count": 12,
+          "listed_count": 20,
+          "tweet_count": 555
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2022-06-16T08:32:00.000Z",
+        "description": "免费转发📥高质量原创投稿 放前排位置// 每日榜单➤@MaecZzz |  🔥花火🔥C圈WW最靠谱负责中介推荐@huahuocos2｜高端外围十年线下资深教兽👉@Alonbgarker1｜全国线下C圈高质量性价比🏆@DarkDarkCos｜嗨皮🌈快乐屋全国外围@HaiPiWW888",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 26,
+                "username": "MaecZzz"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "huahuocos2"
+              },
+              {
+                "end": 93,
+                "start": 80,
+                "username": "Alonbgarker1"
+              },
+              {
+                "end": 119,
+                "start": 107,
+                "username": "DarkDarkCos"
+              },
+              {
+                "end": 141,
+                "start": 130,
+                "username": "HaiPiWW888"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Nvshenjujidi",
+                "end": 23,
+                "expanded_url": "http://t.me/Nvshenjujidi",
+                "start": 0,
+                "url": "https://t.co/HzCWdPKWca"
+              }
+            ]
+          }
+        },
+        "id": "1537352275290644481",
+        "location": "验证通过的漂亮妹妹聊天群📍布莱妮📍未关注的博主谨慎消费",
+        "name": "布尔玛 (原创认证私信💬)",
+        "pinned_tweet_id": "1785378952007328137",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1669019677652303872/_EhVixic_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1031935,
+          "following_count": 124,
+          "like_count": 19,
+          "listed_count": 4044,
+          "tweet_count": 8858
+        },
+        "url": "https://t.co/HzCWdPKWca",
+        "username": "MaecOXO",
+        "verified": true,
+        "withheld": {
+          "country_codes": [
+            "ID"
+          ]
+        }
+      },
+      {
+        "created_at": "2022-11-11T18:36:48.000Z",
+        "description": "高质量原创投稿 📥 放本账号前排位置 // 寄与爱茶人👉全国外围三栖基地 @sixbby11｜全国线下C圈高质量性价比🏅@DarkDarkCos｜最真实💯全国COS外围找@hml_good｜🏅全网最高质量外围@MrV5TR｜🏆老牌最靠谱外围推荐@pkqCos888｜💎多年线下全国高端严选@YLM__002",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 37,
+                "username": "sixbby11"
+              },
+              {
+                "end": 72,
+                "start": 60,
+                "username": "DarkDarkCos"
+              },
+              {
+                "end": 94,
+                "start": 85,
+                "username": "hml_good"
+              },
+              {
+                "end": 111,
+                "start": 104,
+                "username": "MrV5TR"
+              },
+              {
+                "end": 132,
+                "start": 122,
+                "username": "pkqCos888"
+              },
+              {
+                "end": 153,
+                "start": 144,
+                "username": "YLM__002"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Nvshenjujidi",
+                "end": 23,
+                "expanded_url": "http://t.me/Nvshenjujidi",
+                "start": 0,
+                "url": "https://t.co/41CHNp1omq"
+              }
+            ]
+          }
+        },
+        "id": "1591137880688144384",
+        "location": "全网已验证优质原创妹妹💯免门槛入群链接",
+        "name": "川泽森",
+        "pinned_tweet_id": "1750219856446939165",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1735693107424038912/25ukLDZ8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1077935,
+          "following_count": 14,
+          "like_count": 8,
+          "listed_count": 4448,
+          "tweet_count": 5504
+        },
+        "url": "https://t.co/41CHNp1omq",
+        "username": "MaecBss",
+        "verified": true
+      },
+      {
+        "created_at": "2023-08-20T11:02:23.000Z",
+        "description": "❤️‍🔥全网最高质量原创榜单 @MaecZzz 媒体部分❤️‍🔥丨🔝老K高端定制coser约会 @lkcos66688 丨此位不招商",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 15,
+                "username": "MaecZzz"
+              },
+              {
+                "end": 59,
+                "start": 48,
+                "username": "lkcos66688"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Nvshenjujidi",
+                "end": 23,
+                "expanded_url": "https://t.me/Nvshenjujidi",
+                "start": 0,
+                "url": "https://t.co/RoOTWpCpOD"
+              }
+            ]
+          }
+        },
+        "id": "1693216902439718912",
+        "location": "全网 已验证优质小姐姐♥️免门槛入群链接",
+        "name": "布莱妮",
+        "pinned_tweet_id": "1791067241284604395",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1780567206251913217/_T1nqn0K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 697692,
+          "following_count": 371,
+          "like_count": 11,
+          "listed_count": 2469,
+          "tweet_count": 2794
+        },
+        "url": "https://t.co/RoOTWpCpOD",
+        "username": "MaecVee",
+        "verified": true
+      },
+      {
+        "created_at": "2022-07-28T05:42:48.000Z",
+        "description": "约会C圈/外围推荐@Libcoshub｜高质量靠谱C圈约会🎖️@WeilanCOS_｜暗暗Cos圈高质量性价比@DarkDarkCos｜雪羽C圈最高质量线下💗@xueyucos ｜Cos六年千单靠谱推荐@Taiy1Cos666  ｜专业C圈线下靠谱老墙@dalicos111｜多年全国高端严选💎@YLM__002",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 9,
+                "username": "Libcoshub"
+              },
+              {
+                "end": 42,
+                "start": 31,
+                "username": "WeilanCOS_"
+              },
+              {
+                "end": 67,
+                "start": 55,
+                "username": "DarkDarkCos"
+              },
+              {
+                "end": 88,
+                "start": 79,
+                "username": "xueyucos"
+              },
+              {
+                "end": 113,
+                "start": 101,
+                "username": "Taiy1Cos666"
+              },
+              {
+                "end": 137,
+                "start": 126,
+                "username": "dalicos111"
+              },
+              {
+                "end": 156,
+                "start": 147,
+                "username": "YLM__002"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Nvshenjujidi",
+                "end": 23,
+                "expanded_url": "http://t.me/Nvshenjujidi",
+                "start": 0,
+                "url": "https://t.co/2pbxMNyWBe"
+              }
+            ]
+          }
+        },
+        "id": "1552529965371236352",
+        "location": "🟢点击主页媒体有惊喜 全是极品美女🟢《精品优质原创合集》",
+        "name": "布拉尔（原创榜单）",
+        "pinned_tweet_id": "1791066237939962365",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1793488664796041216/DFSGdF07_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 796853,
+          "following_count": 162,
+          "like_count": 2,
+          "listed_count": 3329,
+          "tweet_count": 7852
+        },
+        "url": "https://t.co/2pbxMNyWBe",
+        "username": "MaecZzz",
+        "verified": true,
+        "withheld": {
+          "country_codes": [
+            "ID"
+          ]
+        }
+      }
+    ]
+  }
+}

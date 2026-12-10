@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "828302957514997764",
+    "conversation_id": "1837526589053222934",
+    "created_at": "2024-09-22T01:45:26.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-22T02:45:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1837669503012164092"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1701247260686786560",
+          "start": 0,
+          "username": "Rose34954"
+        },
+        {
+          "end": 19,
+          "id": "1795497104049414144",
+          "start": 11,
+          "username": "hsh6669"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1837669503012164092",
+    "in_reply_to_user_id": "1701247260686786560",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1837589438861623509",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Rose34954 @hsh6669 青岛"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "828302957514997764",
+        "conversation_id": "1837526589053222934",
+        "created_at": "2024-09-22T01:45:26.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-22T02:45:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1837669503012164092"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1701247260686786560",
+              "start": 0,
+              "username": "Rose34954"
+            },
+            {
+              "end": 19,
+              "id": "1795497104049414144",
+              "start": 11,
+              "username": "hsh6669"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1837669503012164092",
+        "in_reply_to_user_id": "1701247260686786560",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1837589438861623509",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rose34954 @hsh6669 青岛"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1701247260686786560",
+        "conversation_id": "1837526589053222934",
+        "created_at": "2024-09-21T20:27:17.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-21T21:27:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1837589438861623509"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "828302957514997764",
+              "start": 0,
+              "username": "wenfei3748"
+            },
+            {
+              "end": 20,
+              "id": "1795497104049414144",
+              "start": 12,
+              "username": "hsh6669"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1837589438861623509",
+        "in_reply_to_user_id": "828302957514997764",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1837556241599811614",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wenfei3748 @hsh6669 烟台的？"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，看大屌➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（0535青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13488,
+          "following_count": 395,
+          "like_count": 19,
+          "listed_count": 41,
+          "tweet_count": 1379
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2023-09-11T14:52:32.000Z",
+        "description": "",
+        "id": "1701247260686786560",
+        "location": "Hong Kong",
+        "name": "Rose",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1798123875110375424/VH8ntjtT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 83,
+          "following_count": 1246,
+          "like_count": 2019,
+          "listed_count": 0,
+          "tweet_count": 979
+        },
+        "username": "Rose34954",
+        "verified": false
+      },
+      {
+        "created_at": "2024-05-28T16:47:37.000Z",
+        "description": "记录网友的发烧日常！",
+        "id": "1795497104049414144",
+        "name": "全是烧杯",
+        "pinned_tweet_id": "1795542752324984901",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1795541690771701760/K-GFG_I7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 71610,
+          "following_count": 0,
+          "like_count": 180,
+          "listed_count": 91,
+          "tweet_count": 258
+        },
+        "username": "hsh6669",
+        "verified": false
+      }
+    ]
+  }
+}

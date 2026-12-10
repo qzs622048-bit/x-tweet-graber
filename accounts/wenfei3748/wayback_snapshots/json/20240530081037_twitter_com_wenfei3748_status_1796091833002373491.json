@@ -1,0 +1,188 @@
+{
+  "data": {
+    "attachments": {
+      "media_keys": [
+        "7_1796091771736465408"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1795483111456944480",
+    "created_at": "2024-05-30T08:10:37.000Z",
+    "edit_controls": {
+      "editable_until": "2024-05-30T09:10:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1796091833002373491"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1203814240462819330",
+          "start": 0,
+          "username": "anon011703"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/uuWO83b8gz",
+          "end": 48,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1796091833002373491/video/1",
+          "media_key": "7_1796091771736465408",
+          "start": 25,
+          "url": "https://t.co/uuWO83b8gz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1796091833002373491",
+    "in_reply_to_user_id": "1203814240462819330",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1795483111456944480",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@anon011703 我这根屌跟黑人的有区别吗 https://t.co/uuWO83b8gz"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1796091833002373491].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1796091833002373491",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1796091833002373491"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 45000,
+        "height": 1280,
+        "media_key": "7_1796091771736465408",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1796091771736465408/pu/img/Bwrwqsv3KgXhlo4I.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796091771736465408/pu/vid/avc1/320x568/2qfPAlNCrk9brzWr.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796091771736465408/pu/vid/avc1/480x852/N4HBS621_kPaKRj_.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1796091771736465408/pu/vid/avc1/720x1280/2V4DNe7KXj1ka69I.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1796091771736465408/pu/pl/7r6QVe5Wkp6rJYXY.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "1203814240462819330",
+        "conversation_id": "1795483111456944480",
+        "created_at": "2024-05-28T15:51:46.000Z",
+        "edit_controls": {
+          "editable_until": "2024-05-28T16:51:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1795483111456944480"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1795483111456944480",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 47,
+          "impression_count": 339328,
+          "like_count": 147,
+          "quote_count": 0,
+          "reply_count": 327,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "福利时间：\n\n国女媚黑人👍\n\n来点媚黑女被黑人塞满大赛，\n被黑人操得身体失禁抽搐瘫软，\n\n越粗暴越喜欢，越变态越兴奋\n老司机们，分享你们的精彩时刻到"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "找女固炮，不操男，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，今年硕士毕业，兼职卖点自录粗口大🐔，qq 2561909745微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，只找固，喜欢无经验的女生，也接语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 154,
+                "start": 144,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7955,
+          "following_count": 156,
+          "like_count": 12,
+          "listed_count": 19,
+          "tweet_count": 482
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2019-12-08T23:11:05.000Z",
+        "description": "每日更新不同的作品与大赛。总有你喜欢的那一款～",
+        "id": "1203814240462819330",
+        "name": "波妞每日大赛（激情版）",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1768284936036089856/nJv70Gn2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9515,
+          "following_count": 35,
+          "like_count": 48,
+          "listed_count": 25,
+          "tweet_count": 74
+        },
+        "username": "anon011703",
+        "verified": false
+      }
+    ]
+  }
+}

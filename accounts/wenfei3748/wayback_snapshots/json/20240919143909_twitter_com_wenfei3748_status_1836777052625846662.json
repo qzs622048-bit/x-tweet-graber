@@ -1,0 +1,580 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1836777015275659264"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1836638213588554171",
+    "created_at": "2024-09-19T14:39:09.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-19T15:39:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1836777052625846662"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1549692164527239168",
+          "start": 0,
+          "username": "PiTaoSss"
+        },
+        {
+          "end": 18,
+          "id": "1232857489747533824",
+          "start": 10,
+          "username": "DaFoer_"
+        },
+        {
+          "end": 29,
+          "id": "1069782809668149248",
+          "start": 19,
+          "username": "Daguidiyi"
+        },
+        {
+          "end": 42,
+          "id": "1238085448032866304",
+          "start": 30,
+          "username": "Fojiangnice"
+        },
+        {
+          "end": 56,
+          "id": "1443261851693768705",
+          "start": 43,
+          "username": "Xiaoxiaofoer"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ryo0p0wyep",
+          "end": 103,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1836777052625846662/video/1",
+          "media_key": "7_1836777015275659264",
+          "start": 80,
+          "url": "https://t.co/RYo0P0wYeP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1836777052625846662",
+    "in_reply_to_user_id": "1549692164527239168",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1836638213588554171",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@PiTaoSss @DaFoer_ @Daguidiyi @Fojiangnice @Xiaoxiaofoer 我也想被揉，我的大龟头，龟责拍出来一定很好看 https://t.co/RYo0P0wYeP"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1836777052625846662].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1836777052625846662",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1836777052625846662"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8701,
+        "height": 1280,
+        "media_key": "7_1836777015275659264",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1836777015275659264/pu/img/qIUcPAjiwIT-cYx2.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836777015275659264/pu/vid/avc1/320x568/UpvK8g2yZSFDsoLb.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836777015275659264/pu/vid/avc1/480x852/1tLb_jgUoaSTh2Tu.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836777015275659264/pu/vid/avc1/720x1280/sH2sgoh7I-3U9m_7.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1836777015275659264/pu/pl/A6y7fa8o2sqbhrI6.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1836637916053016576"
+          ]
+        },
+        "author_id": "1549692164527239168",
+        "conversation_id": "1836638213588554171",
+        "created_at": "2024-09-19T05:27:27.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-19T06:27:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1836638213588554171"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 51,
+              "start": 47,
+              "tag": "龟头责"
+            },
+            {
+              "end": 55,
+              "start": 52,
+              "tag": "足交"
+            },
+            {
+              "end": 59,
+              "start": 56,
+              "tag": "边控"
+            },
+            {
+              "end": 63,
+              "start": 60,
+              "tag": "调教"
+            },
+            {
+              "end": 67,
+              "start": 64,
+              "tag": "榨精"
+            },
+            {
+              "end": 73,
+              "start": 68,
+              "tag": "苏州女s"
+            },
+            {
+              "end": 80,
+              "start": 75,
+              "tag": "北京女s"
+            },
+            {
+              "end": 84,
+              "start": 81,
+              "tag": "山东"
+            },
+            {
+              "end": 88,
+              "start": 85,
+              "tag": "深圳"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 104,
+              "id": "1232857489747533824",
+              "start": 96,
+              "username": "DaFoer_"
+            },
+            {
+              "end": 115,
+              "id": "1069782809668149248",
+              "start": 105,
+              "username": "Daguidiyi"
+            },
+            {
+              "end": 128,
+              "id": "1238085448032866304",
+              "start": 116,
+              "username": "Fojiangnice"
+            },
+            {
+              "end": 142,
+              "id": "1443261851693768705",
+              "start": 129,
+              "username": "Xiaoxiaofoer"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gvomshijzr",
+              "end": 166,
+              "expanded_url": "https://twitter.com/PiTaoSss/status/1836638213588554171/video/1",
+              "media_key": "7_1836637916053016576",
+              "start": 143,
+              "url": "https://t.co/GVOMsHijZR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1836638213588554171",
+        "lang": "zh",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 64,
+          "impression_count": 8353,
+          "like_count": 309,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 40
+        },
+        "reply_settings": "everyone",
+        "text": "我玩🐔的节奏比较慢柔，不会太猛，但是柔中会带技巧，玩的🐔巴都不会有不适感，且喷的都特别高～\n\n#龟头责 #足交 #边控 #调教 #榨精 #苏州女s  #北京女s #山东 #深圳\n\n❤️投稿：\n@DaFoer_\n@Daguidiyi\n@Fojiangnice\n@Xiaoxiaofoer https://t.co/GVOMsHijZR"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，看大屌➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（0535青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13353,
+          "following_count": 388,
+          "like_count": 19,
+          "listed_count": 41,
+          "tweet_count": 1300
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2022-07-20T09:48:13.000Z",
+        "description": "已过大v认证，原创推主 | 常驻深圳/苏州 | 温柔反差女s 160 90 🦶36 | 约足 轻调 🈚性无口舌 | 喜龟责 丝责 榨精 足交 | Vx🚪199 / 私信或qq(505931892)🚪52 | 不卖视频 不接互推 | 小号: @PiPiTaoS",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 129,
+                "start": 120,
+                "username": "PiPiTaoS"
+              }
+            ]
+          }
+        },
+        "id": "1549692164527239168",
+        "location": "电报：t.me//pitaossss",
+        "name": "屁桃S (苏沪,下一站北京）",
+        "pinned_tweet_id": "1816334794349015298",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1693149885854617600/cm9h09sp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39968,
+          "following_count": 40,
+          "like_count": 163,
+          "listed_count": 217,
+          "tweet_count": 251
+        },
+        "username": "PiTaoSss",
+        "verified": false
+      },
+      {
+        "created_at": "2020-02-27T02:38:32.000Z",
+        "description": "Cos圈和WW質量最高找@pkqCos888｜C圈精选真人真照👍@tangdoucos｜约高质量C圈线下找🥇@Cos_xma3｜推特最佳cos外围中介@chacoser01｜独家一手经济全网招妹@rbds110｜靠谱高端c圈中介@rawnutmeg｜外围导师💎七喜中高端娱乐@qqqixiyule",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 12,
+                "username": "pkqCos888"
+              },
+              {
+                "end": 43,
+                "start": 32,
+                "username": "tangdoucos"
+              },
+              {
+                "end": 63,
+                "start": 54,
+                "username": "Cos_xma3"
+              },
+              {
+                "end": 86,
+                "start": 75,
+                "username": "chacoser01"
+              },
+              {
+                "end": 105,
+                "start": 97,
+                "username": "rbds110"
+              },
+              {
+                "end": 124,
+                "start": 114,
+                "username": "rawnutmeg"
+              },
+              {
+                "end": 148,
+                "start": 137,
+                "username": "qqqixiyule"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+t4xdz3fRvfo0N…",
+                "end": 23,
+                "expanded_url": "https://t.me/+t4xdz3fRvfo0NDRh",
+                "start": 0,
+                "url": "https://t.co/S0YFKS7lI7"
+              }
+            ]
+          }
+        },
+        "id": "1232857489747533824",
+        "location": "👇🏻全网首创100%真实无门槛约会内群《桃花源》👇🏻",
+        "name": "大佛的小屋",
+        "pinned_tweet_id": "1829762244105945596",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1460316348832108546/1N52WWZ7_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 1377703,
+          "following_count": 139,
+          "like_count": 14804,
+          "listed_count": 2082,
+          "tweet_count": 28607
+        },
+        "url": "https://t.co/S0YFKS7lI7",
+        "username": "DaFoer_",
+        "verified": true,
+        "withheld": {
+          "country_codes": [
+            "ID"
+          ]
+        }
+      },
+      {
+        "created_at": "2018-12-04T02:37:52.000Z",
+        "description": "全国高端严选基地💎 @YLM__003｜🥇精品外围质量最高@shisan6668｜全网最高质量外围@Amingww1｜最高端外围和Cos找@centartv｜甜甜全国精选外围@tiantian5208｜线下高质量找@qingning_cos3｜寄与爱茶人全国外围@sixbby11｜简介有空位🔥",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 10,
+                "username": "YLM__003"
+              },
+              {
+                "end": 40,
+                "start": 29,
+                "username": "shisan6668"
+              },
+              {
+                "end": 58,
+                "start": 49,
+                "username": "Amingww1"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "centartv"
+              },
+              {
+                "end": 100,
+                "start": 87,
+                "username": "tiantian5208"
+              },
+              {
+                "end": 121,
+                "start": 107,
+                "username": "qingning_cos3"
+              },
+              {
+                "end": 140,
+                "start": 131,
+                "username": "sixbby11"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/TaohuayuanJ",
+                "end": 23,
+                "expanded_url": "https://t.me/TaohuayuanJ",
+                "start": 0,
+                "url": "https://t.co/tqk4Ke82Lp"
+              }
+            ]
+          }
+        },
+        "id": "1069782809668149248",
+        "location": "我未关注一律视为未验证 自行辨别",
+        "name": "大鬼の世界🧊",
+        "pinned_tweet_id": "1832992896771035427",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1633742669561077760/9u3P5nmn_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 1282550,
+          "following_count": 1836,
+          "like_count": 14796,
+          "listed_count": 1877,
+          "tweet_count": 34603
+        },
+        "url": "https://t.co/tqk4Ke82Lp",
+        "username": "Daguidiyi",
+        "verified": false
+      },
+      {
+        "created_at": "2020-03-12T12:53:14.000Z",
+        "description": "原创初次投稿私信@Daguidiyi 验证｜🥇认证线下全国c圈靠谱安排找👉🏻@jinchencos18｜🥇全球外围质量最高选➡️@yunle999｜金牌靠谱中介就选@shigurecoswall｜独家一手经济全网招妹@xiaoji520520｜线下约会质量最高推荐@qingning_cos3｜简介位招租🔥",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "Daguidiyi"
+              },
+              {
+                "end": 51,
+                "start": 38,
+                "username": "jinchencos18"
+              },
+              {
+                "end": 73,
+                "start": 64,
+                "username": "yunle999"
+              },
+              {
+                "end": 97,
+                "start": 82,
+                "username": "shigurecoswall"
+              },
+              {
+                "end": 121,
+                "start": 108,
+                "username": "xiaoji520520"
+              },
+              {
+                "end": 146,
+                "start": 132,
+                "username": "qingning_cos3"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "twitter.com/DaFoer_",
+                "end": 23,
+                "expanded_url": "https://twitter.com/DaFoer_",
+                "start": 0,
+                "url": "https://t.co/MpI0h9QrJV"
+              }
+            ]
+          }
+        },
+        "id": "1238085448032866304",
+        "location": "全网原创黄推聚集地100%无假人👉",
+        "name": "佛酱",
+        "pinned_tweet_id": "1668885220828004352",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1602525160959266816/MlV1c_-F_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 795183,
+          "following_count": 121,
+          "like_count": 7216,
+          "listed_count": 1507,
+          "tweet_count": 22563
+        },
+        "url": "https://t.co/MpI0h9QrJV",
+        "username": "Fojiangnice",
+        "verified": true
+      },
+      {
+        "created_at": "2021-09-29T17:11:14.000Z",
+        "description": "全网首创优质榜单 独家发布🔥全网唯一100%保真优质原创黄推聚集地👉@DaFoer_ @Daguidiyi @Fojiangnice👈｜C圈靠谱高质量找@xiaomaocos01",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 34,
+                "username": "DaFoer_"
+              },
+              {
+                "end": 53,
+                "start": 43,
+                "username": "Daguidiyi"
+              },
+              {
+                "end": 66,
+                "start": 54,
+                "username": "Fojiangnice"
+              },
+              {
+                "end": 89,
+                "start": 76,
+                "username": "xiaomaocos01"
+              }
+            ]
+          }
+        },
+        "id": "1443261851693768705",
+        "name": "小小佛（梦回2022版）",
+        "pinned_tweet_id": "1826834330825752691",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1819708294145204224/DR-vMsO5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 989867,
+          "following_count": 270,
+          "like_count": 261,
+          "listed_count": 3505,
+          "tweet_count": 4016
+        },
+        "username": "Xiaoxiaofoer",
+        "verified": false,
+        "withheld": {
+          "country_codes": [
+            "ID"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "data": {
+    "attachments": {},
+    "author_id": "828302957514997764",
+    "conversation_id": "1802226464873488501",
+    "created_at": "2024-06-18T01:59:14.000Z",
+    "edit_controls": {
+      "editable_until": "2024-06-18T02:59:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1802883740584272346"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1337254085708242947",
+          "start": 0,
+          "username": "rley1066"
+        },
+        {
+          "end": 21,
+          "id": "504330423",
+          "start": 10,
+          "username": "Jasica2023"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1802883740584272346",
+    "in_reply_to_user_id": "1337254085708242947",
+    "lang": "zh",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1802762904326070773",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rley1066 @Jasica2023 来呀来呀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "attachments": {},
+        "author_id": "828302957514997764",
+        "conversation_id": "1802226464873488501",
+        "created_at": "2024-06-18T01:59:14.000Z",
+        "edit_controls": {
+          "editable_until": "2024-06-18T02:59:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1802883740584272346"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1337254085708242947",
+              "start": 0,
+              "username": "rley1066"
+            },
+            {
+              "end": 21,
+              "id": "504330423",
+              "start": 10,
+              "username": "Jasica2023"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1802883740584272346",
+        "in_reply_to_user_id": "1337254085708242947",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1802762904326070773",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rley1066 @Jasica2023 来呀来呀"
+      },
+      {
+        "attachments": {},
+        "author_id": "1337254085708242947",
+        "conversation_id": "1802226464873488501",
+        "created_at": "2024-06-17T17:59:04.000Z",
+        "edit_controls": {
+          "editable_until": "2024-06-17T18:59:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1802762904326070773"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "828302957514997764",
+              "start": 0,
+              "username": "wenfei3748"
+            },
+            {
+              "end": 23,
+              "id": "504330423",
+              "start": 12,
+              "username": "Jasica2023"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1802762904326070773",
+        "in_reply_to_user_id": "828302957514997764",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1802667633369894949",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wenfei3748 @Jasica2023 我好想和公狗爸爸交配"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "（接推广版）男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。可开视频验证，可s可m，研三体育生，卖点自录粗口大🐔，qq 2561909745 微信：1269697553语音验证，口嗨勿加，女粉无门槛。擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 146,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10029,
+          "following_count": 220,
+          "like_count": 13,
+          "listed_count": 28,
+          "tweet_count": 632
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2020-12-11T04:33:32.000Z",
+        "description": "想要腹肌帅daddy羞辱",
+        "id": "1337254085708242947",
+        "name": "八水一分田",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1556389783810625538/Imgk_Utw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65,
+          "following_count": 210,
+          "like_count": 936,
+          "listed_count": 0,
+          "tweet_count": 54
+        },
+        "username": "rley1066",
+        "verified": false
+      },
+      {
+        "created_at": "2012-02-26T10:41:36.000Z",
+        "description": "",
+        "id": "504330423",
+        "name": "Jesica",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1610985523421806594/apkzTaJz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56864,
+          "following_count": 696,
+          "like_count": 7833,
+          "listed_count": 25,
+          "tweet_count": 3662
+        },
+        "username": "Jasica2023",
+        "verified": false
+      }
+    ]
+  }
+}

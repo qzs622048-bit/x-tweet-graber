@@ -1,0 +1,208 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1816403259130855424"
+      ],
+      "media_source_tweet_id": [
+        "1816403340525531242"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1818095010363138155",
+    "created_at": "2024-07-30T01:23:23.000Z",
+    "edit_controls": {
+      "editable_until": "2024-07-30T02:23:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1818095010363138155"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1678161815438610433",
+          "start": 3,
+          "username": "huaner33"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.twitter.com/FjadfOsJqu",
+          "end": 58,
+          "expanded_url": "https://twitter.com/huaner33/status/1816403340525531242/video/1",
+          "media_key": "7_1816403259130855424",
+          "start": 35,
+          "url": "https://t.co/FjadfOsJqu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1818095010363138155",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 844
+    },
+    "referenced_tweets": [
+      {
+        "id": "1816403340525531242",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @huaner33: 抖音上是他们的女神\n在这里是你们的小母狗 https://t.co/FjadfOsJqu"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1818095010363138155].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1818095010363138155",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1818095010363138155"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 34300,
+        "height": 1280,
+        "media_key": "7_1816403259130855424",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1816403259130855424/pu/img/ypfoY3sAwOcO7bVK.jpg",
+        "public_metrics": {
+          "view_count": 68215
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1816403259130855424/pu/vid/avc1/320x568/TTPkpep-pzixsZ8l.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1816403259130855424/pu/vid/avc1/480x852/xhqcmpzM4NIdVJaU.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1816403259130855424/pu/vid/avc1/720x1280/OEQKJRxjt09Tdt_x.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1816403259130855424/pu/pl/mw95sYmG-Vaq7n5b.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1816403259130855424"
+          ]
+        },
+        "author_id": "1678161815438610433",
+        "conversation_id": "1816403340525531242",
+        "created_at": "2024-07-25T09:21:18.000Z",
+        "edit_controls": {
+          "editable_until": "2024-07-25T10:21:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1816403340525531242"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.twitter.com/FjadfOsJqu",
+              "end": 44,
+              "expanded_url": "https://twitter.com/huaner33/status/1816403340525531242/video/1",
+              "media_key": "7_1816403259130855424",
+              "start": 21,
+              "url": "https://t.co/FjadfOsJqu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1816403340525531242",
+        "lang": "zh",
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1106,
+          "impression_count": 244074,
+          "like_count": 3718,
+          "quote_count": 5,
+          "reply_count": 1,
+          "retweet_count": 844
+        },
+        "reply_settings": "following",
+        "text": "抖音上是他们的女神\n在这里是你们的小母狗 https://t.co/FjadfOsJqu"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉（接推广版）男菩萨，找女固炮，男勿扰，青岛，烟台，身高183腹肌帅哥。研三体育生哥哥下学期博一了，卖点自录粗口大🐔，qq 2561909745 微信：zxy20090908yu 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 149,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11535,
+          "following_count": 283,
+          "like_count": 16,
+          "listed_count": 33,
+          "tweet_count": 826
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2023-07-09T21:59:27.000Z",
+        "description": "职业模特 金主爸爸的小母狗",
+        "id": "1678161815438610433",
+        "location": "900米",
+        "name": "焕儿",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1816094612148424704/dcm2JmzE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6427,
+          "following_count": 25,
+          "like_count": 22,
+          "listed_count": 9,
+          "tweet_count": 5
+        },
+        "username": "huaner33",
+        "verified": false
+      }
+    ]
+  }
+}

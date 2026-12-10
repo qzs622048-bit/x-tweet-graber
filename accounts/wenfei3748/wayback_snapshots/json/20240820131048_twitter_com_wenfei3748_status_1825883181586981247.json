@@ -1,0 +1,194 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "828302957514997764",
+    "conversation_id": "1825584095923155084",
+    "created_at": "2024-08-20T13:10:48.000Z",
+    "edit_controls": {
+      "editable_until": "2024-08-20T14:10:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1825883181586981247"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1470222690573160448",
+          "start": 0,
+          "username": "bbpbb0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1825883181586981247",
+    "in_reply_to_user_id": "1470222690573160448",
+    "lang": "ja",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1825584095923155084",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bbpbb0 男同"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "828302957514997764",
+        "conversation_id": "1825584095923155084",
+        "created_at": "2024-08-20T13:10:48.000Z",
+        "edit_controls": {
+          "editable_until": "2024-08-20T14:10:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1825883181586981247"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1470222690573160448",
+              "start": 0,
+              "username": "bbpbb0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1825883181586981247",
+        "in_reply_to_user_id": "1470222690573160448",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1825584095923155084",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bbpbb0 男同"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1825584069381599232"
+          ]
+        },
+        "author_id": "1470222690573160448",
+        "conversation_id": "1825584095923155084",
+        "created_at": "2024-08-19T17:22:20.000Z",
+        "edit_controls": {
+          "editable_until": "2024-08-19T18:22:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1825584095923155084"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yo6wptiwfu",
+              "end": 34,
+              "expanded_url": "https://twitter.com/bbpbb0/status/1825584095923155084/photo/1",
+              "media_key": "3_1825584069381599232",
+              "start": 11,
+              "url": "https://t.co/YO6wptIwfU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1825584095923155084",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 34747,
+          "like_count": 48,
+          "quote_count": 1,
+          "reply_count": 16,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "那些爱乱约的有难了🤓 https://t.co/YO6wptIwfU"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "做爱视频经女主同意才会发，都是推特女粉找女固炮，男勿扰，青岛上学，家烟台，身高183腹肌帅哥。98年在读体育研究生，卖点自录粗口大🐔，qq  3934205562 微信：wenfei3748 擅长正装黑袜白袜粗口调教，健康有体检，喜欢清纯性经验少的女生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 137,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12477,
+          "following_count": 318,
+          "like_count": 18,
+          "listed_count": 36,
+          "tweet_count": 1011
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2021-12-13T02:43:19.000Z",
+        "description": "🇲🇾大反差女|brat|不定时上线 私信随缘回~",
+        "id": "1470222690573160448",
+        "location": "Selangor",
+        "name": "🍙",
+        "pinned_tweet_id": "1742209328084623750",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1700137024731451392/ufmLvwxd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6559,
+          "following_count": 58,
+          "like_count": 438,
+          "listed_count": 4,
+          "tweet_count": 46
+        },
+        "username": "bbpbb0",
+        "verified": false
+      }
+    ]
+  }
+}

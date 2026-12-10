@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1836051442555359232"
+      ]
+    },
+    "author_id": "828302957514997764",
+    "conversation_id": "1835908295535792411",
+    "created_at": "2024-09-17T14:36:57.000Z",
+    "edit_controls": {
+      "editable_until": "2024-09-17T15:36:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1836051722466398218"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2893886738",
+          "start": 0,
+          "username": "bbyk666"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/oqxtnyetdv",
+          "end": 42,
+          "expanded_url": "https://twitter.com/wenfei3748/status/1836051722466398218/video/1",
+          "media_key": "7_1836051442555359232",
+          "start": 19,
+          "url": "https://t.co/OQXtNYeTDv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1836051722466398218",
+    "in_reply_to_user_id": "2893886738",
+    "lang": "zh",
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1835908295535792411",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bbyk666 我的这个硬度怎么样 https://t.co/OQXtNYeTDv"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1836051722466398218].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1836051722466398218",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1836051722466398218"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 49008,
+        "height": 1280,
+        "media_key": "7_1836051442555359232",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1836051442555359232/pu/img/xs-rGxdwQlAVlrbx.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836051442555359232/pu/vid/avc1/320x568/z6AnqgnrfJeGJ0M4.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836051442555359232/pu/vid/avc1/480x852/ubAmakGxdYJHgP_d.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1836051442555359232/pu/vid/avc1/720x1280/6OQDrHYPoMFr5z3k.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1836051442555359232/pu/pl/gku3m4qbiM9dQqn1.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1835908241337024512"
+          ]
+        },
+        "author_id": "2893886738",
+        "conversation_id": "1835908295535792411",
+        "created_at": "2024-09-17T05:07:01.000Z",
+        "edit_controls": {
+          "editable_until": "2024-09-17T06:07:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1835908295535792411"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rjrgs7q7zz",
+              "end": 172,
+              "expanded_url": "https://twitter.com/bbyk666/status/1835908295535792411/video/1",
+              "media_key": "7_1835908241337024512",
+              "start": 149,
+              "url": "https://t.co/rJRGs7q7ZZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1835908295535792411",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 390,
+          "impression_count": 253434,
+          "like_count": 781,
+          "quote_count": 4,
+          "reply_count": 24,
+          "retweet_count": 135
+        },
+        "reply_settings": "everyone",
+        "text": "男性的硬度有几个等级 ？\n \n在长度、粗细和硬度这三个因素中哪一个对于性爱哪个最为重要？\n有人肯定觉得是长度，错！答案其实是硬度。\n\n 那么，究竟什么样的硬度才算是合格的硬度？目前临床上使用广泛的自我测试勃起硬度量表，也叫做勃起硬度评分，将勃起硬度分为 4 个等级：\n\n1 级，阴茎胀大但不硬；… https://t.co/rJRGs7q7ZZ"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2017-02-05T18:03:09.000Z",
+        "description": "男勿扰，只喜女，认真约线下➕微WF20220513DD，聊骚➕小号微信wenfei748 ➕小号qq2561909745，找女固炮，青岛上学，家烟台，身高183腹肌帅哥。98年体育教育研究生，小号出自录粗口大🐔， 擅长正装黑袜白袜粗口调教，健康有体检，性癖是清纯女大学生，接女生语音连麦，大号@wenfei748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 146,
+                "username": "wenfei748"
+              }
+            ]
+          }
+        },
+        "id": "828302957514997764",
+        "location": "山东青岛/烟台",
+        "name": "（青岛烟台）腹肌体育生18cm粗大鸡",
+        "pinned_tweet_id": "1773616209272967650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1766018186699513856/_01Q4UDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13248,
+          "following_count": 378,
+          "like_count": 19,
+          "listed_count": 41,
+          "tweet_count": 1231
+        },
+        "username": "wenfei3748",
+        "verified": false
+      },
+      {
+        "created_at": "2014-11-08T15:19:57.000Z",
+        "description": "欢迎关注YouTube频道：https://t.co/XQRiJuIWBH\n不看病、不卖药，相关资料和视频源自网络，点赞=已阅。不要相信评论区的“诈骗黄推”和各种“非官方”广告。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@bbyk168?si=wH…",
+                "end": 37,
+                "expanded_url": "https://youtube.com/@bbyk168?si=wHK9ZVOdMVrGbHS3",
+                "start": 14,
+                "url": "https://t.co/XQRiJuIWBH"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@bbyk168?si=wH…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@bbyk168?si=wHK9ZVOdMVrGbHS3",
+                "start": 0,
+                "url": "https://t.co/XQRiJuIWBH"
+              }
+            ]
+          }
+        },
+        "id": "2893886738",
+        "location": "地球和火星之间",
+        "name": "背包健客",
+        "pinned_tweet_id": "1835295114589356076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1817918441044807680/hKAVDYHQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 130113,
+          "following_count": 1221,
+          "like_count": 13746,
+          "listed_count": 492,
+          "tweet_count": 6843
+        },
+        "url": "https://t.co/XQRiJuIWBH",
+        "username": "bbyk666",
+        "verified": true
+      }
+    ]
+  }
+}
